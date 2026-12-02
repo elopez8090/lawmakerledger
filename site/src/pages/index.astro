@@ -25,14 +25,24 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'La
       </div>
       <div class="finder-card" id="find">
         <h2>Find my legislators</h2>
-        <p class="muted small" style="margin:0">Enter your home address to see your state senator and representative.</p>
+        <p class="finder-sub">See who represents you in your state senate and house.</p>
         <form class="finder" data-finder>
-          <input type="text" name="address" required autocomplete="street-address"
-                 placeholder="Street address, city, state" aria-label="Your street address" />
-          <button type="submit">Find</button>
+          <label for="address">Your home address</label>
+          <div class="finder-row">
+            <div class="finder-input">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+              <input id="address" type="text" name="address" required autocomplete="street-address"
+                     placeholder="Street, city, state, ZIP" aria-describedby="finder-help" />
+            </div>
+            <button type="submit" data-finder-btn>Find <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="finder-help" id="finder-help">For example: 501 N 3rd St, Harrisburg, PA 17120</p>
         </form>
-        <p class="muted small" style="margin:10px 0 0">Your address goes straight from your browser to the U.S. Census Bureau's free lookup. We never see or store it.</p>
         <div class="results" data-results aria-live="polite"></div>
+        <p class="finder-privacy">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+          Private: your address goes straight to the U.S. Census Bureau's free lookup. We never see or store it.
+        </p>
       </div>
     </div>
   </section>
@@ -82,40 +92,46 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'La
   function personRow(state, r) {
     const img = r.i ? `<img class="portrait sm" src="${esc(r.i)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.visibility='hidden'">` : '<div class="portrait sm"></div>';
     const cls = r.ps === 'D' ? 'dem' : r.ps === 'R' ? 'rep' : 'oth';
-    return `<div class="person-row">${img}<div><a href="/${state}/${esc(r.s)}/"><strong>${esc(r.n)}</strong></a><br><span class="muted small">${esc(r.cn)}, District ${esc(r.d)} · <span class="dot ${cls}"></span>${esc(r.p)}</span></div></div>`;
+    const who = r.c === 'upper' ? 'Your state senator' : r.c === 'legislature' ? 'Your legislator' : 'Your state representative';
+    return `<a class="person-row" href="/${state}/${esc(r.s)}/">${img}<div class="pr-text"><span class="pr-who">${who}</span><strong>${esc(r.n)}</strong><span class="pr-meta"><span class="dot ${cls}"></span>${esc(r.p)} · ${esc(r.cn)}, District ${esc(r.d)}</span></div><span class="pr-go" aria-hidden="true">→</span></a>`;
   }
+  const btn = document.querySelector('[data-finder-btn]');
+  const busy = (on) => { btn.disabled = on; btn.innerHTML = on ? '<span class="spinner" aria-hidden="true"></span> Finding…' : 'Find <span aria-hidden="true">→</span>'; };
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const address = new FormData(form).get('address').trim();
     if (!address) return;
-    out.innerHTML = '<p class="muted">Looking up your districts…</p>';
+    out.innerHTML = '';
+    busy(true);
     try {
       const data = await censusLookup(address);
       const match = data?.result?.addressMatches?.[0];
-      if (!match) { out.innerHTML = '<p>We couldn\'t find that address. Try adding the city and state, or the ZIP code.</p>'; return; }
+      if (!match) { out.innerHTML = '<p class="finder-msg warn">We couldn\'t find that address. Check the spelling and include the city, state and ZIP code.</p>'; return; }
       const g = match.geographies;
       const key = (part) => Object.keys(g).find((k) => k.includes('State Legislative Districts') && k.includes(part));
       const upper = g[key('Upper')]?.[0];
       const lower = g[key('Lower')]?.[0];
       const stFips = (upper || lower || g['States']?.[0])?.STATE;
       const state = fipsToState[stFips];
-      if (!state) { out.innerHTML = '<p>That address is outside the areas we cover.</p>'; return; }
+      if (!state) { out.innerHTML = '<p class="finder-msg warn">That address is outside the areas we cover.</p>'; return; }
       const rows = await (await fetch(`/api/${state}.json`)).json();
       const found = [];
       const pick = (dist, chambers) => dist && rows.filter((r) => chambers.includes(r.c) && norm(r.d) === norm(dist.BASENAME));
       const u = pick(upper, ['upper', 'legislature']) || [];
       const l = pick(lower, ['lower']) || [];
       found.push(...u, ...l);
-      let html = `<p class="muted small">Matched: ${esc(match.matchedAddress)}</p>`;
+      let html = `<p class="finder-matched">Results for <strong>${esc(match.matchedAddress)}</strong></p>`;
       if (found.length) html += found.map((r) => personRow(state, r)).join('');
       const missing = [];
       if (upper && !u.length) missing.push(upper.NAME);
       if (lower && !l.length) missing.push(lower.NAME);
-      if (missing.length) html += `<p class="small">We found your district (${missing.map(esc).join(', ')}) but couldn't match it to a member automatically. <a href="/${state}/">Browse ${state.toUpperCase()} legislators</a>.</p>`;
+      if (missing.length) html += `<p class="finder-msg">We found your district (${missing.map(esc).join(', ')}) but couldn't match it to a member automatically. <a href="/${state}/">Browse ${state.toUpperCase()} legislators</a>.</p>`;
       out.innerHTML = html;
     } catch (err) {
-      out.innerHTML = '<p>The Census lookup service didn\'t respond. Please try again in a moment, or browse by state below.</p>';
+      out.innerHTML = '<p class="finder-msg warn">The Census lookup service didn\'t respond. Please try again in a moment, or pick your state below.</p>';
+    } finally {
+      busy(false);
     }
   });
 </script>
