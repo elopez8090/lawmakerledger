@@ -39,6 +39,9 @@ DAYS_BACK = 1        # keep yesterday's events, in case of time-zone edges
 DAYS_AHEAD = 60
 MIN_EVENTS = 3       # a state needs this many upcoming events to get a calendar page
 MAX_PAGES = 15       # safety cap per state
+# Feeds left out on purpose because they aren't legislative hearings.
+# az: the feed is the Capitol building's general events calendar (checked 2026-12-02).
+EXCLUDE = {"az"}
 
 
 # ---------------------------------------------------------------- fetching
@@ -93,8 +96,71 @@ def fetch_all(key: str) -> dict:
 
 
 # ---------------------------------------------------------------- shaping
+from zoneinfo import ZoneInfo  # noqa: E402
+
+# Time zone of each state capitol. Open States sends times in UTC; we show capitol time.
+TZ = {
+    "al": "America/Chicago", "ak": "America/Juneau", "az": "America/Phoenix", "ar": "America/Chicago",
+    "ca": "America/Los_Angeles", "co": "America/Denver", "ct": "America/New_York", "de": "America/New_York",
+    "dc": "America/New_York", "fl": "America/New_York", "ga": "America/New_York", "hi": "Pacific/Honolulu",
+    "id": "America/Boise", "il": "America/Chicago", "in": "America/Indiana/Indianapolis", "ia": "America/Chicago",
+    "ks": "America/Chicago", "ky": "America/New_York", "la": "America/Chicago", "me": "America/New_York",
+    "md": "America/New_York", "ma": "America/New_York", "mi": "America/Detroit", "mn": "America/Chicago",
+    "ms": "America/Chicago", "mo": "America/Chicago", "mt": "America/Denver", "ne": "America/Chicago",
+    "nv": "America/Los_Angeles", "nh": "America/New_York", "nj": "America/New_York", "nm": "America/Denver",
+    "ny": "America/New_York", "nc": "America/New_York", "nd": "America/Chicago", "oh": "America/New_York",
+    "ok": "America/Chicago", "or": "America/Los_Angeles", "pa": "America/New_York", "pr": "America/Puerto_Rico",
+    "ri": "America/New_York", "sc": "America/New_York", "sd": "America/Chicago", "tn": "America/Chicago",
+    "tx": "America/Chicago", "ut": "America/Denver", "vt": "America/New_York", "va": "America/New_York",
+    "wa": "America/Los_Angeles", "wv": "America/New_York", "wi": "America/Chicago", "wy": "America/Denver",
+}
+
+
+def to_local(iso: str, state: str, end_is_next_midnight: bool = False):
+    """Return (local ISO string, has_time). Midnight timestamps mean 'date only'."""
+    if not iso:
+        return "", False
+    if "T" not in iso and " " not in iso:
+        return iso[:10], False
+    try:
+        t = dt.datetime.fromisoformat(iso.replace("Z", "+00:00").replace(" ", "T"))
+    except ValueError:
+        return iso[:10], False
+    if t.tzinfo is None:
+        return t.isoformat(timespec="minutes"), not (t.hour == 0 and t.minute == 0)
+    if t.utcoffset() == dt.timedelta(0) and t.hour == 0 and t.minute == 0:
+        return t.date().isoformat(), False          # a bare date stored as UTC midnight
+    if t.utcoffset() == dt.timedelta(0) and t.hour == 12 and t.minute == 0 and end_is_next_midnight:
+        return t.date().isoformat(), False          # all-day event stored as UTC noon
+    local = t.astimezone(ZoneInfo(TZ.get(state, "America/New_York")))
+    if local.hour == 0 and local.minute == 0:
+        return local.date().isoformat(), False      # local midnight: no real time posted
+    return local.isoformat(timespec="minutes"), True
+
+
 def norm(s: str) -> str:
-    return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
+    s = (s or "").lower().replace("&", " and ")
+    s = re.sub(r"==.*?==", " ", s)
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+
+CHAMBER_WORDS = {"house": "lower", "assembly": "lower", "senate": "upper", "joint": "joint"}
+
+
+def base_name(name: str):
+    """Strip the standard prefixes/suffixes legislatures put around a committee's name.
+    Returns (chamber hint or None, core name)."""
+    n = norm(name)
+    hint = None
+    words = n.split()
+    while words and words[0] in set(CHAMBER_WORDS) | {"the", "interim", "standing", "select"}:
+        if words[0] in CHAMBER_WORDS and hint is None:
+            hint = CHAMBER_WORDS[words[0]]
+        words = words[1:]
+    n = " ".join(words)
+    n = re.sub(r"^(committee|commission) on ", "", n)
+    n = re.sub(r" (standing )?committee( meeting)?$", "", n)
+    return hint, n.strip()
 
 
 def load_people_and_committees():
@@ -102,31 +168,62 @@ def load_people_and_committees():
     people = {r[0]: {"state": r[1], "slug": r[2], "name": r[3]}
               for r in con.execute("SELECT id, state, slug, name FROM legislators")}
     committees, by_name = {}, {}
-    for cid, state, name in con.execute("SELECT id, state, name FROM committees"):
+    for cid, state, chamber, name in con.execute("SELECT id, state, chamber, name FROM committees"):
         committees[cid] = {"state": state, "name": name}
-        by_name.setdefault((state, norm(name)), []).append(cid)
+        by_name.setdefault(("full", state, norm(name)), []).append(cid)
+        hint, core = base_name(name)
+        by_name.setdefault(("core", state, core), []).append((cid, chamber or hint))
     members = {}
     for cid, pid, role in con.execute("SELECT committee_id, legislator_id, role FROM memberships"):
         members.setdefault(cid, []).append((pid, role))
     return people, committees, by_name, members
 
 
+def match_committee(name, eid, state, committees, by_name):
+    """Exact matches only: the official ID, the exact full name, or the exact core name
+    (after removing House/Senate/Committee wording) when that is unique in the state
+    and the chamber agrees. Returns None rather than guess."""
+    if eid in committees:
+        return eid
+    full = by_name.get(("full", state, norm(name)), [])
+    if len(full) == 1:
+        return full[0]
+    hint, core = base_name(name)
+    if not core:
+        return None
+    cands = by_name.get(("core", state, core), [])
+    if hint in ("lower", "upper"):
+        cands = [c for c in cands if c[1] in (hint, None, "")]
+    elif hint == "joint":
+        cands = [c for c in cands if c[1] in ("legislature", "joint", None, "")] or cands
+    ids = {c[0] for c in cands}
+    return ids.pop() if len(ids) == 1 else None
+
+
+def clean(text: str) -> str:
+    text = re.sub(r"==.*?==", " ", text or "")
+    text = re.sub(r"-\s*opens in a new tab", " ", text, flags=re.I)
+    return re.sub(r"\s+", " ", text).strip(" -")
+
+
 def shape_event(e: dict, state: str, people, committees, by_name):
-    start = e.get("start_date") or ""
+    raw_end = e.get("end_date") or ""
+    start, has_time = to_local(e.get("start_date") or "", state,
+                               end_is_next_midnight=raw_end[11:16] == "00:00")
     if not start:
         return None
+    end, _ = to_local(e.get("end_date") or "", state)
     cmte_ids, person_ids, unmatched = [], [], []
     for p in e.get("participants", []) or []:
         eid = p.get("entity_id") or (p.get("organization") or {}).get("id") or (p.get("person") or {}).get("id")
-        if p.get("entity_type") == "organization":
-            if eid in committees:
-                cmte_ids.append(eid)
+        if p.get("entity_type") in ("organization", "committee"):
+            cid = match_committee(p.get("name"), eid, state, committees, by_name)
+            if cid:
+                cmte_ids.append(cid)
             else:
-                exact = by_name.get((state, norm(p.get("name"))), [])
-                if len(exact) == 1:          # one exact name match in this state: safe
-                    cmte_ids.append(exact[0])
-                else:
-                    unmatched.append(p.get("name"))
+                nm = clean(p.get("name"))
+                if len(nm) > 3 and nm.lower() not in ("house", "senate", "assembly", "joint"):
+                    unmatched.append(nm)
         elif p.get("entity_type") == "person" and eid in people:
             person_ids.append(eid)
     bills = []
@@ -144,12 +241,12 @@ def shape_event(e: dict, state: str, people, committees, by_name):
     loc = e.get("location") or {}
     return {
         "id": e.get("id"),
-        "name": (e.get("name") or "Legislative event").strip(),
-        "start": start, "end": e.get("end_date") or "",
-        "all_day": bool(e.get("all_day")),
+        "name": clean(e.get("name")) or "Legislative event",
+        "start": start, "end": end if has_time else "",
+        "all_day": bool(e.get("all_day")) or not has_time,
         "status": e.get("status") or "",
         "classification": e.get("classification") or "",
-        "location": (loc.get("name") or "").strip(),
+        "location": clean(loc.get("name")),
         "description": (e.get("description") or "").strip()[:400],
         "committees": sorted(set(cmte_ids)),
         "committee_names": sorted({committees[c]["name"] for c in cmte_ids} | {u for u in unmatched if u}),
@@ -164,6 +261,8 @@ def build(raw: dict) -> dict:
     today = dt.date.today().isoformat()
     out_states, by_person = {}, {}
     for state, events in raw.get("states", {}).items():
+        if state in EXCLUDE:
+            continue
         shaped = []
         for e in events:
             s = shape_event(e, state, people, committees, by_name)

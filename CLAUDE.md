@@ -51,7 +51,7 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 - Cloudflare free plan: 20,000 files max. Currently ~15,100 (half are Pagefind search files). Adding bill pages will need the paid plan or fewer search fragments.
 - Corrections email corrections@lawmakerledger.com needs Cloudflare Email Routing set up.
 
-- Events calendar: Open States event data is uneven (reports/events_coverage.md, 2026-12-02). Strong history: AK, CT, IN, NJ, SD, UT, WV, WI. Upcoming schedules now: AZ, VA, WA, NH, CO, MT, OH, AR, MN. Near-empty: PA, NY, TX, CA, FL, IL, GA, NC. Plan: show calendar only where data exists; big states need their official legislature calendars scraped individually. OPENSTATES_API_KEY secret is set in GitHub.
+- Events calendar: Open States event data is uneven (reports/events_coverage.md, 2026-12-02). Strong history: AK, CT, IN, NJ, SD, UT, WV, WI. Upcoming schedules now: AZ, VA, WA, NH, CO, MT, OH, AR, MN. Near-empty: PA, NY, TX, CA, FL, IL, GA, NC. Built 2026-12-02: 21 states live. Open States sends UTC times (converted to capitol time; midnight = date only). Committee IDs are usually missing, so matching uses exact full name or exact core name (House/Senate/Committee wording stripped), unique within state+chamber. AZ excluded (feed is the Capitol building's general events, not hearings). Shows calendar only where data exists; big states need their official legislature calendars scraped individually. OPENSTATES_API_KEY secret is set in GitHub.
 
 ## Next up
 1. ~~Deploy to Cloudflare + connect GitHub~~ (code on GitHub: elopez8090/lawmakerledger; Cloudflare secrets added 2026-12-02). Then: connect lawmakerledger.com, redirect lawmakersledger.com, set up Email Routing.
