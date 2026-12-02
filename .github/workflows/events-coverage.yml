@@ -1,0 +1,32 @@
+# Checks which states have legislative event data in Open States.
+# Runs when reports/run-events-check.txt changes, or by hand from the Actions tab.
+name: Events coverage check
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["reports/run-events-check.txt"]
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Count events per state
+        env:
+          OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
+        run: python pipeline/events_coverage.py
+      - name: Save the report
+        run: |
+          cat reports/events_coverage.md >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "ledger-bot"
+          git config user.email "ledger-bot@users.noreply.github.com"
+          git add reports/events_coverage.md
+          git diff --cached --quiet || (git commit -m "Events coverage report" && git pull --rebase && git push)
