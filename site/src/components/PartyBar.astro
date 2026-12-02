@@ -1,0 +1,13 @@
+---
+import { partyCounts } from '../lib/data.js';
+const { members } = Astro.props;
+const counts = partyCounts(members);
+const total = members.length;
+const cls = (p) => (p.startsWith('Democratic') ? 'dem' : p.startsWith('Republican') ? 'rep' : 'oth');
+---
+<div class="bar" role="img" aria-label={counts.map(([p, n]) => `${n} ${p}`).join(', ')}>
+  {counts.map(([p, n]) => <span class={cls(p)} style={`width:${(100 * n) / total}%`}></span>)}
+</div>
+<div class="legend">
+  {counts.map(([p, n]) => <span><span class={`dot ${cls(p)}`}></span>{p} <span class="num">{n}</span></span>)}
+</div>

@@ -1,0 +1,58 @@
+---
+import '../styles/global.css';
+import { updatedLabel } from '../lib/data.js';
+
+const { title, description, jsonld = null, noindex = false, image = null } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const fullTitle = title.includes('LawmakerLedger') ? title : `${title} | LawmakerLedger`;
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex" />}
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LawmakerLedger" />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  {image && <meta property="og:image" content={image} />}
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+  {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">Lawmaker<span>Ledger</span></a>
+      <nav class="nav" aria-label="Main">
+        <a class="hide-sm" href="/#states">States</a>
+        <a class="hide-sm" href="/#find">Find yours</a>
+        <a class="hide-sm" href="/about/">About</a>
+        <form class="header-search" action="/search/" method="get" role="search">
+          <input type="search" name="q" placeholder="Search legislators" aria-label="Search legislators" />
+        </form>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <slot />
+  </main>
+  <footer class="site-footer">
+    <div class="wrap cols">
+      <div>
+        <strong>LawmakerLedger</strong> is an independent, nonpartisan record of America's state legislators.<br />
+        Data updated {updatedLabel}. Every fact links to its source.
+      </div>
+      <div>
+        <a href="/about/">About</a> · <a href="/methodology/">Methodology</a> · <a href="/corrections/">Corrections</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

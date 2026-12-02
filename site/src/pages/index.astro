@@ -1,0 +1,106 @@
+---
+import Base from '../layouts/Base.astro';
+import { states, legislators } from '../lib/data.js';
+
+const total = legislators.length.toLocaleString('en-US');
+const fips = { al:'01',ak:'02',az:'04',ar:'05',ca:'06',co:'08',ct:'09',de:'10',dc:'11',fl:'12',ga:'13',hi:'15',id:'16',il:'17',in:'18',ia:'19',ks:'20',ky:'21',la:'22',me:'23',md:'24',ma:'25',mi:'26',mn:'27',ms:'28',mo:'29',mt:'30',ne:'31',nv:'32',nh:'33',nj:'34',nm:'35',ny:'36',nc:'37',nd:'38',oh:'39',ok:'40',or:'41',pa:'42',ri:'44',sc:'45',sd:'46',tn:'47',tx:'48',ut:'49',vt:'50',va:'51',wa:'53',wv:'54',wi:'55',wy:'56',pr:'72' };
+const fipsToState = Object.fromEntries(Object.entries(fips).map(([k, v]) => [v, k]));
+const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'LawmakerLedger', url: Astro.site.href,
+  potentialAction: { '@type': 'SearchAction', target: new URL('/search/?q={query}', Astro.site).href, 'query-input': 'required name=query' } };
+---
+<Base title="LawmakerLedger: Every State Legislator in America"
+      description={`Look up any of America's ${total} state legislators: party, district, committees and contact details, with votes, donors and financial disclosures coming state by state. Free and nonpartisan.`}
+      jsonld={jsonld}>
+  <section class="hero">
+    <h1>Know who writes your state's laws.</h1>
+    <p class="lede">A free, nonpartisan record of all {total} state legislators in America. Every fact links to its official source.</p>
+  </section>
+
+  <section id="find">
+    <h2 style="border:0;margin-top:0">Find my legislators</h2>
+    <form class="finder" data-finder>
+      <input type="text" name="address" required autocomplete="street-address"
+             placeholder="Your street address, city and state" aria-label="Your street address" />
+      <button type="submit">Find</button>
+    </form>
+    <p class="muted small">Your address goes straight from your browser to the U.S. Census Bureau's free lookup service to find your districts. We never see or store it.</p>
+    <div class="results" data-results aria-live="polite"></div>
+  </section>
+
+  <section id="states">
+    <h2>Browse by state</h2>
+    <div class="state-grid">
+      {states.map((s) => <a href={`/${s.code}/`}><span>{s.name}</span><span class="muted num small">{s.total}</span></a>)}
+    </div>
+  </section>
+
+  <section>
+    <h2>What's here, and what's coming</h2>
+    <div class="grid two">
+      <div class="card"><h3>Now</h3><p class="muted" style="margin:0">Profiles for every sitting state legislator: party, district, years in office, committees and contact details.</p></div>
+      <div class="card"><h3>Next</h3><p class="muted" style="margin:0">Voting records, bills sponsored, campaign donors and financial disclosures, rolled out state by state.</p></div>
+    </div>
+  </section>
+</Base>
+
+<script define:vars={{ fipsToState }}>
+  const form = document.querySelector('[data-finder]');
+  const out = document.querySelector('[data-results]');
+  const norm = (s) => String(s).toLowerCase().replace(/district|no\.|#/g, '').replace(/[^a-z0-9]/g, '').replace(/^0+(?=\d)/, '');
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  function censusLookup(address) {
+    return new Promise((resolve, reject) => {
+      const cb = 'll_cb_' + Date.now();
+      const s = document.createElement('script');
+      const t = setTimeout(() => { cleanup(); reject(new Error('timeout')); }, 15000);
+      function cleanup() { clearTimeout(t); delete window[cb]; s.remove(); }
+      window[cb] = (data) => { cleanup(); resolve(data); };
+      s.onerror = () => { cleanup(); reject(new Error('network')); };
+      s.src = 'https://geocoding.geo.census.gov/geocoder/geographies/onelineaddress?' + new URLSearchParams({
+        address, benchmark: 'Public_AR_Current', vintage: 'Current_Current', layers: 'all', format: 'jsonp', callback: cb,
+      });
+      document.head.appendChild(s);
+    });
+  }
+
+  function personRow(state, r) {
+    const img = r.i ? `<img class="portrait sm" src="${esc(r.i)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.style.visibility='hidden'">` : '<div class="portrait sm"></div>';
+    const cls = r.ps === 'D' ? 'dem' : r.ps === 'R' ? 'rep' : 'oth';
+    return `<div class="person-row">${img}<div><a href="/${state}/${esc(r.s)}/"><strong>${esc(r.n)}</strong></a><br><span class="muted small">${esc(r.cn)}, District ${esc(r.d)} · <span class="dot ${cls}"></span>${esc(r.p)}</span></div></div>`;
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const address = new FormData(form).get('address').trim();
+    if (!address) return;
+    out.innerHTML = '<p class="muted">Looking up your districts…</p>';
+    try {
+      const data = await censusLookup(address);
+      const match = data?.result?.addressMatches?.[0];
+      if (!match) { out.innerHTML = '<p>We couldn\'t find that address. Try adding the city and state, or the ZIP code.</p>'; return; }
+      const g = match.geographies;
+      const key = (part) => Object.keys(g).find((k) => k.includes('State Legislative Districts') && k.includes(part));
+      const upper = g[key('Upper')]?.[0];
+      const lower = g[key('Lower')]?.[0];
+      const stFips = (upper || lower || g['States']?.[0])?.STATE;
+      const state = fipsToState[stFips];
+      if (!state) { out.innerHTML = '<p>That address is outside the areas we cover.</p>'; return; }
+      const rows = await (await fetch(`/api/${state}.json`)).json();
+      const found = [];
+      const pick = (dist, chambers) => dist && rows.filter((r) => chambers.includes(r.c) && norm(r.d) === norm(dist.BASENAME));
+      const u = pick(upper, ['upper', 'legislature']) || [];
+      const l = pick(lower, ['lower']) || [];
+      found.push(...u, ...l);
+      let html = `<p class="muted small">Matched: ${esc(match.matchedAddress)}</p>`;
+      if (found.length) html += found.map((r) => personRow(state, r)).join('');
+      const missing = [];
+      if (upper && !u.length) missing.push(upper.NAME);
+      if (lower && !l.length) missing.push(lower.NAME);
+      if (missing.length) html += `<p class="small">We found your district (${missing.map(esc).join(', ')}) but couldn't match it to a member automatically. <a href="/${state}/">Browse ${state.toUpperCase()} legislators</a>.</p>`;
+      out.innerHTML = html;
+    } catch (err) {
+      out.innerHTML = '<p>The Census lookup service didn\'t respond. Please try again in a moment, or browse by state below.</p>';
+    }
+  });
+</script>

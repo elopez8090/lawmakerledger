@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import PartyBar from '../../components/PartyBar.astro';
+import MemberTable from '../../components/MemberTable.astro';
+import { states, byState } from '../../lib/data.js';
+
+export function getStaticPaths() {
+  return states.map((s) => ({ params: { state: s.code }, props: { st: s } }));
+}
+const { st } = Astro.props;
+const members = byState[st.code];
+const single = st.chambers.length === 1;
+const bodyName = st.code === 'dc' ? 'Council of the District of Columbia' : `${st.name} Legislature`;
+const title = `${st.name} State Legislators: All ${st.total} Members`;
+const description = `Every member of the ${bodyName}: ${st.chambers.map((c) => `${c.seats} in the ${c.name}`).join(' and ')}. Party, district, committees and contact details, with sources.`;
+const jsonld = {
+  '@context': 'https://schema.org', '@type': 'GovernmentOrganization',
+  name: bodyName, url: new URL(`/${st.code}/`, Astro.site).href,
+  areaServed: st.name,
+};
+---
+<Base title={title} description={description} jsonld={jsonld}>
+  <nav class="crumbs"><a href="/">Home</a> › {st.name}</nav>
+  <h1>{st.name} {st.code === 'dc' ? 'Council' : 'legislators'}</h1>
+  <p class="muted">All {st.total} current members of the {bodyName}{single ? '' : `, across ${st.chambers.length} chambers`}.</p>
+
+  <div class="grid two" style="margin-top:18px">
+    {st.chambers.map((c) => (
+      <a class="card" href={`/${st.code}/${c.slug}/`} style="text-decoration:none;color:inherit">
+        <h3>{c.name} <span class="muted num" style="font-weight:400">· {c.seats} seats</span></h3>
+        <PartyBar members={members.filter((m) => m.chamber_slug === c.slug)} />
+      </a>
+    ))}
+  </div>
+
+  <h2>All members</h2>
+  <MemberTable members={members} showChamber={!single} />
+
+  <h2>Coming soon for {st.name}</h2>
+  <p class="notice">Voting records, bills sponsored, campaign donors and financial disclosures are being added state by state. Each will link to the official filing it comes from.</p>
+</Base>

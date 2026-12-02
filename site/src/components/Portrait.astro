@@ -1,0 +1,20 @@
+---
+// Official photo, loaded from the legislature's own site (we link rather than copy).
+// Falls back to initials if there's no photo or it fails to load.
+const { person, size = 'lg' } = Astro.props;
+const initials = (person.given_name?.[0] || person.name[0]) + (person.family_name?.[0] || '');
+const sm = size === 'sm';
+---
+{person.image ? (
+  <img
+    class:list={['portrait', { sm }]}
+    src={person.image}
+    alt={sm ? '' : `Official photo of ${person.name}`}
+    loading={sm ? 'lazy' : 'eager'}
+    referrerpolicy="no-referrer"
+    data-initials={initials}
+    onerror="this.outerHTML='<div class=&quot;portrait initials'+(this.classList.contains('sm')?' sm':'')+'&quot; aria-hidden=&quot;true&quot;>'+this.dataset.initials+'</div>'"
+  />
+) : (
+  <div class:list={['portrait', 'initials', { sm }]} aria-hidden="true">{initials}</div>
+)}

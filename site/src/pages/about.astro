@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { legislators } from '../lib/data.js';
+---
+<Base title="About LawmakerLedger" description="LawmakerLedger is a free, independent and nonpartisan record of America's state legislators, built entirely from public data.">
+  <div class="prose">
+    <h1 style="margin-top:28px">About LawmakerLedger</h1>
+    <p>About {legislators.length.toLocaleString('en-US')} state legislators write the laws on taxes, schools, housing, health care and elections for most Americans. Yet few people can name theirs, and the public records about them are scattered across dozens of state websites.</p>
+    <p>LawmakerLedger puts those records in one place: who each legislator is, what they do, and, as we add each state, how they vote, who funds their campaigns and what financial interests they disclose.</p>
+    <h2>Our principles</h2>
+    <ul>
+      <li><strong>Public records only.</strong> Everything comes from official sources and public-domain datasets.</li>
+      <li><strong>Every fact is sourced.</strong> Each page links to the record it came from.</li>
+      <li><strong>Same rules for everyone.</strong> We treat every legislator identically, regardless of party. We don't rate, grade, endorse or oppose anyone.</li>
+      <li><strong>Facts, not conclusions.</strong> We show what the records say and leave judgments to you.</li>
+      <li><strong>Mistakes get fixed fast.</strong> See our <a href="/corrections/">corrections policy</a>.</li>
+    </ul>
+    <p>Read how the data is collected and checked on our <a href="/methodology/">methodology page</a>.</p>
+  </div>
+</Base>

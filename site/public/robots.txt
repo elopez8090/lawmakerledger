@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lawmakerledger.com/sitemap-index.xml

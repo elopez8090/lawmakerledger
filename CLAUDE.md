@@ -1,0 +1,52 @@
+# LawmakerLedger — notes for Claude
+
+## What this is
+A free, nonpartisan website with a page for every US state legislator (~7,400): who they are, what they do, and — added state by state — how they vote, who funds them and what they disclose. Owner: Eduardo (no coding experience; explain changes in plain English and keep requests small).
+
+Full plan: "LawmakerLedger — Production Blueprint" (claude.ai doc). Roadmap: Phase 1 Foundations (Dec 2026) → Phase 2 nationwide profiles (Jan–Feb 2027) → Phase 3 first deep-data state (Mar–May 2027) → Grow → 2028 election year.
+
+## Non-negotiable rules
+- **Facts only, every fact sourced.** Every number links to the official record or dataset it came from.
+- **Same rules for every legislator.** Never rate, grade, endorse, or label (no "corrupt", "conflict of interest"). Overlaps are shown as neutral side-by-side facts.
+- **Donor data:** names, cities and amounts only — never street addresses. Never sell/bulk-export individual donor data. Check each state's commercial-use rule before adding its donors; keep individual donors off ad-carrying pages until a lawyer approves.
+- **Never guess a data match.** Unsure matches go to a review list.
+- **Photos:** hotlink official legislature photos; don't copy them into the repo.
+- **Never commit secrets** (API keys go in GitHub Actions secrets / Cloudflare settings).
+
+## How it works
+```
+openstates/people (GitHub, public domain)
+   └─ pipeline/build_db.py   → data/ledger.sqlite + site/src/data/*.json
+   └─ pipeline/checks.py     → blocks publishing if data looks wrong
+site/ (Astro static site)    → npm run build → site/dist (+ Pagefind search index)
+   └─ pipeline/check_site.py → every legislator has a page with a title
+.github/workflows/nightly.yml runs all of the above daily, then deploys to Cloudflare
+```
+
+## Commands
+```bash
+git clone --depth 1 https://github.com/openstates/people.git ../people   # source data
+cd pipeline && python build_db.py --people ../../people --out ../data --site-data ../site/src/data && cd ..
+python pipeline/checks.py
+cd site && npm install && npm run build && cd ..
+python pipeline/check_site.py
+cd site && npx astro preview      # look at it locally: http://localhost:4321
+```
+
+## Page addresses (permanent — don't change without redirects)
+- `/` home · `/{state}/` state · `/{state}/{chamber}/` chamber (senate, house, assembly, legislature, council)
+- `/{state}/{name-slug}/` legislator (duplicate names get `-hd12` / `-sd4`)
+- `/api/{state}.json` data for "Find my legislators"
+- `/about/`, `/methodology/`, `/corrections/`, `/search/`
+
+## Known gaps / decisions
+- Members-elect are hidden until their term starts (pipeline skips future start dates).
+- 795 legislators have earlier service without a start date → shown as "since before …" and "N+" years.
+- "Find my legislators" uses the US Census geocoder (JSONP, browser → Census directly). Districts with non-numeric names may not auto-match; page falls back to the state list.
+- Cloudflare free plan: 20,000 files max. Currently ~15,100 (half are Pagefind search files). Adding bill pages will need the paid plan or fewer search fragments.
+- Corrections email corrections@lawmakerledger.com needs Cloudflare Email Routing set up.
+
+## Next up
+1. Deploy to Cloudflare + connect GitHub (owner creates accounts).
+2. Choose first deep-data state; survey its campaign finance and disclosure portals.
+3. Bills and votes for that state via Open States API (key needed).

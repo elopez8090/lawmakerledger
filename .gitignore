@@ -1,0 +1,8 @@
+data/
+site/node_modules/
+site/dist/
+site/.astro/
+site/src/data/
+__pycache__/
+.env
+.DS_Store

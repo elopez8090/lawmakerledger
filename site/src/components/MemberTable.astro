@@ -1,0 +1,85 @@
+---
+import Portrait from './Portrait.astro';
+import { byDistrict, partyClass, legislatorUrl } from '../lib/data.js';
+const { members, showChamber = false } = Astro.props;
+const rows = [...members].sort(byDistrict);
+const parties = [...new Set(rows.map((m) => m.party))].sort();
+const chambers = [...new Set(rows.map((m) => m.chamber_name))];
+---
+<div class="member-table" data-member-table>
+  <div class="table-tools">
+    <input type="search" placeholder="Filter by name or district" aria-label="Filter members" data-filter />
+    {showChamber && chambers.length > 1 && (
+      <select aria-label="Chamber" data-chamber>
+        <option value="">Both chambers</option>
+        {chambers.map((c) => <option value={c}>{c}</option>)}
+      </select>
+    )}
+    <select aria-label="Party" data-party>
+      <option value="">All parties</option>
+      {parties.map((p) => <option value={p}>{p}</option>)}
+    </select>
+    <span class="muted small" data-count>{rows.length} members</span>
+  </div>
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th data-sort="name">Name</th>
+          {showChamber && <th data-sort="chamber">Chamber</th>}
+          <th data-sort="district">District</th>
+          <th data-sort="party">Party</th>
+          <th data-sort="since">Since</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((m) => (
+          <tr data-name={m.name.toLowerCase()} data-district={m.district} data-party={m.party} data-chamber={m.chamber_name} data-since={m.first_start || ''}>
+            <td>
+              <div style="display:flex;gap:10px;align-items:center">
+                <Portrait person={m} size="sm" />
+                <a href={legislatorUrl(m)}>{m.name}</a>
+              </div>
+            </td>
+            {showChamber && <td>{m.chamber_name}</td>}
+            <td>{m.district}</td>
+            <td><span class={`dot ${partyClass(m.party_short)}`}></span>{m.party}</td>
+            <td class="num">{m.first_start ? (m.first_start_exact ? m.first_start.slice(0, 4) : `<${m.first_start.slice(0, 4)}`) : '—'}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+  const coll = new Intl.Collator('en', { numeric: true, sensitivity: 'base' });
+  document.querySelectorAll('[data-member-table]').forEach((root) => {
+    const rows = [...root.querySelectorAll('tbody tr')];
+    const tbody = root.querySelector('tbody');
+    const q = root.querySelector('[data-filter]');
+    const party = root.querySelector('[data-party]');
+    const chamber = root.querySelector('[data-chamber]');
+    const count = root.querySelector('[data-count]');
+    const apply = () => {
+      const term = q.value.trim().toLowerCase();
+      let n = 0;
+      for (const r of rows) {
+        const show = (!term || r.dataset.name.includes(term) || r.dataset.district.toLowerCase().includes(term))
+          && (!party.value || r.dataset.party === party.value)
+          && (!chamber || !chamber.value || r.dataset.chamber === chamber.value);
+        r.hidden = !show;
+        if (show) n++;
+      }
+      count.textContent = `${n} member${n === 1 ? '' : 's'}`;
+    };
+    [q, party, chamber].forEach((el) => el && el.addEventListener('input', apply));
+    let dir = 1, last = null;
+    root.querySelectorAll('th[data-sort]').forEach((th) => th.addEventListener('click', () => {
+      const key = th.dataset.sort;
+      dir = last === key ? -dir : 1; last = key;
+      rows.sort((a, b) => dir * coll.compare(a.dataset[key] || '', b.dataset[key] || ''));
+      rows.forEach((r) => tbody.appendChild(r));
+    }));
+  });
+</script>

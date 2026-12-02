@@ -1,0 +1,177 @@
+---
+// One route for two kinds of page under a state:
+//   /pa/senate/      a chamber page
+//   /pa/jane-doe/    a legislator profile
+import Base from '../../layouts/Base.astro';
+import Portrait from '../../components/Portrait.astro';
+import PartyBar from '../../components/PartyBar.astro';
+import MemberTable from '../../components/MemberTable.astro';
+import {
+  states, byState, stateByCode, byDistrict, partyClass, legislatorUrl,
+  districtLabel, yearsSince, formatDate, updatedLabel, meta,
+} from '../../lib/data.js';
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const st of states) {
+    for (const c of st.chambers) paths.push({ params: { state: st.code, page: c.slug }, props: { kind: 'chamber', chamber: c } });
+    for (const l of byState[st.code]) paths.push({ params: { state: st.code, page: l.slug }, props: { kind: 'person', person: l } });
+  }
+  return paths;
+}
+
+const { kind, chamber, person } = Astro.props;
+const st = stateByCode[Astro.params.state];
+const members = byState[st.code];
+
+// ---------- chamber page data ----------
+let chamberMembers = [];
+if (kind === 'chamber') chamberMembers = members.filter((m) => m.chamber_slug === chamber.slug);
+
+// ---------- person page data ----------
+let p, sameChamber, colleagues, neighbors, years, chairs, otherCommittees, title, description, jsonld, offices;
+if (kind === 'person') {
+  p = person;
+  sameChamber = members.filter((m) => m.chamber_slug === p.chamber_slug).sort(byDistrict);
+  colleagues = sameChamber.filter((m) => m.district === p.district && m.id !== p.id);
+  const i = sameChamber.findIndex((m) => m.id === p.id);
+  neighbors = sameChamber.slice(Math.max(0, i - 3), i + 4).filter((m) => m.id !== p.id && m.district !== p.district).slice(0, 6);
+  years = yearsSince(p.first_start);
+  const top = p.committees.filter((c) => !c.sub);
+  chairs = top.filter((c) => /chair/i.test(c.role) && !/vice/i.test(c.role));
+  otherCommittees = p.committees.filter((c) => !chairs.includes(c));
+  offices = p.offices.filter((o) => o.address || o.phone);
+  const seat = `${st.name} ${p.chamber_name} ${districtLabel(p)}`;
+  title = `${p.name} (${p.party_short}), ${seat}`;
+  description = `${p.title} ${p.name} (${p.party}) represents ${districtLabel(p)} in the ${st.name} ${p.chamber_name}` +
+    (p.first_start ? `, serving since ${p.first_start_exact ? '' : 'before '}${p.first_start.slice(0, 4)}` : '') +
+    `. Committees, contact details and official sources.`;
+  jsonld = {
+    '@context': 'https://schema.org', '@type': 'Person', name: p.name,
+    givenName: p.given_name || undefined, familyName: p.family_name || undefined,
+    jobTitle: `${p.title}, ${seat}`, affiliation: { '@type': 'Organization', name: `${p.party} Party` },
+    memberOf: { '@type': 'GovernmentOrganization', name: `${st.name} ${p.chamber_name}` },
+    image: p.image || undefined, email: p.email || undefined,
+    url: new URL(legislatorUrl(p), Astro.site).href,
+    sameAs: [p.website, p.source_url, ...p.social.map((s) => s.url)].filter(Boolean),
+  };
+} else {
+  title = `${st.name} ${chamber.name}: All ${chamber.seats} Members`;
+  description = `Every current member of the ${st.name} ${chamber.name}, with party, district, years in office and links to each member's profile.`;
+  jsonld = { '@context': 'https://schema.org', '@type': 'GovernmentOrganization', name: `${st.name} ${chamber.name}`, url: new URL(`/${st.code}/${chamber.slug}/`, Astro.site).href };
+}
+const officeLabel = (k) => ({ capitol: 'Capitol office', district: 'District office', primary: 'Office' }[k] || 'Office');
+const socialLabel = { twitter: 'X (Twitter)', facebook: 'Facebook', instagram: 'Instagram', youtube: 'YouTube' };
+---
+{kind === 'chamber' ? (
+  <Base title={title} description={description} jsonld={jsonld}>
+    <nav class="crumbs"><a href="/">Home</a> › <a href={`/${st.code}/`}>{st.name}</a> › {chamber.name}</nav>
+    <h1>{st.name} {chamber.name}</h1>
+    <p class="muted">{chamber.seats} current members.</p>
+    <div class="card" style="max-width:560px;margin:14px 0 6px"><PartyBar members={chamberMembers} /></div>
+    <h2>Members</h2>
+    <MemberTable members={chamberMembers} />
+  </Base>
+) : (
+  <Base title={title} description={description} jsonld={jsonld} image={p.image}>
+    <nav class="crumbs">
+      <a href="/">Home</a> › <a href={`/${st.code}/`}>{st.name}</a> › <a href={`/${st.code}/${p.chamber_slug}/`}>{p.chamber_name}</a> › {p.name}
+    </nav>
+
+    <article data-pagefind-body>
+      <div class="profile-head">
+        <Portrait person={p} />
+        <div>
+          <h1 data-pagefind-meta="title">{p.name}</h1>
+          <p class="role">{p.title}, {st.name} {p.chamber_name} · {districtLabel(p)}</p>
+          <div class="meta">
+            <span class={`party ${partyClass(p.party_short)}`} data-pagefind-filter="party">{p.party}</span>
+            <span data-pagefind-filter="state">{st.name}</span>
+            {p.first_start && (p.first_start_exact
+              ? <span>In the legislature since {formatDate(p.first_start)}</span>
+              : <span>In the legislature since before {formatDate(p.first_start)}</span>)}
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="k">Chamber</div><div class="v">{p.chamber_name}</div></div>
+        <div class="stat"><div class="k">District</div><div class="v">{p.district}</div></div>
+        <div class="stat"><div class="k">Years in legislature</div><div class="v num">{years == null ? '—' : p.first_start_exact ? years : `${years}+`}</div></div>
+        <div class="stat"><div class="k">Committees</div><div class="v num">{p.committees.filter((c) => !c.sub).length}</div></div>
+      </div>
+
+      <h2>Committees</h2>
+      {p.committees.length === 0 ? (
+        <p class="muted">No committee assignments are listed in our source data yet.</p>
+      ) : (
+        <ul class="list-plain">
+          {[...chairs, ...otherCommittees].map((c) => (
+            <li>
+              {c.url ? <a href={c.url} rel="nofollow noopener">{c.name}</a> : c.name}
+              {c.sub && <span class="muted small"> (subcommittee)</span>}
+              {c.role && c.role !== 'member' && <span class="role-tag">{c.role}</span>}
+            </li>
+          ))}
+        </ul>
+      )}
+
+      <h2>Contact</h2>
+      <div class="grid two">
+        {(p.email || p.website || p.social.length > 0) && (
+          <div class="card">
+            <h3>Online</h3>
+            <ul class="list-plain">
+              {p.email && <li>Email: <a href={`mailto:${p.email}`}>{p.email}</a></li>}
+              {p.website && <li><a href={p.website} rel="nofollow noopener">Official website</a></li>}
+              {p.social.map((s) => <li>{socialLabel[s.network]}: <a href={s.url} rel="nofollow noopener">@{s.handle}</a></li>)}
+            </ul>
+          </div>
+        )}
+        {offices.map((o) => (
+          <div class="card">
+            <h3>{officeLabel(o.kind)}</h3>
+            {o.address && <p style="margin:0 0 6px">{o.address}</p>}
+            {o.phone && <p style="margin:0">Phone: <a href={`tel:${o.phone.replace(/[^\d+]/g, '')}`}>{o.phone}</a></p>}
+          </div>
+        ))}
+      </div>
+
+      <h2>Votes, bills, donors and disclosures</h2>
+      <p class="notice">
+        We're adding {p.name}'s voting record, bills sponsored, campaign donors and financial disclosures for {st.name}.
+        Each will link to the official record it comes from.
+      </p>
+    </article>
+
+    {colleagues.length > 0 && (
+      <>
+        <h2>Also representing {districtLabel(p)}</h2>
+        <ul class="list-plain">
+          {colleagues.map((m) => <li><span class={`dot ${partyClass(m.party_short)}`}></span><a href={legislatorUrl(m)}>{m.name}</a> <span class="muted">· {m.party}</span></li>)}
+        </ul>
+      </>
+    )}
+
+    <h2>The {st.name} {p.chamber_name}</h2>
+    <div class="card">
+      <p style="margin:0">{p.name} is one of {sameChamber.length} members. <a href={`/${st.code}/${p.chamber_slug}/`}>See all members</a></p>
+      <PartyBar members={sameChamber} />
+    </div>
+    {neighbors.length > 0 && (
+      <>
+        <h3 style="margin-top:18px">Members from nearby district numbers</h3>
+        <ul class="list-plain">
+          {neighbors.map((m) => <li><span class={`dot ${partyClass(m.party_short)}`}></span><a href={legislatorUrl(m)}>{m.name}</a> <span class="muted">· {districtLabel(m)}</span></li>)}
+        </ul>
+      </>
+    )}
+
+    <h2>Sources</h2>
+    <ul class="sources">
+      {p.source_url && <li>Official legislature page: <a href={p.source_url} rel="nofollow noopener">{new URL(p.source_url).hostname}</a></li>}
+      <li>Open States record (public domain): <a href={p.record_url} rel="nofollow noopener">view the data</a>, updated {updatedLabel}</li>
+      <li>Spotted an error? <a href="/corrections/">Request a correction</a>.</li>
+    </ul>
+  </Base>
+)}

@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import { updatedLabel } from '../lib/data.js';
+---
+<Base title="Methodology: Where Our Data Comes From" description="How LawmakerLedger collects, checks and updates its data on state legislators.">
+  <div class="prose">
+    <h1 style="margin-top:28px">Methodology</h1>
+    <p>Data last updated: <strong>{updatedLabel}</strong>.</p>
+
+    <h2>Legislator profiles</h2>
+    <p>Names, parties, districts, start dates, committee assignments, contact details and official links come from the <a href="https://github.com/openstates/people">Open States people dataset</a>, a public-domain record maintained from official state legislature websites. Each profile links to its original Open States record and the legislature's own page.</p>
+    <p>A legislator appears on the site while their term is active. Members-elect appear on the day their term begins.</p>
+
+    <h2>What the numbers mean</h2>
+    <ul>
+      <li><strong>Years in legislature:</strong> whole years since the earliest start date recorded for the member in that state's legislature, in either chamber. Breaks in service aren't subtracted.</li>
+      <li><strong>Committees:</strong> full committees the member sits on, according to the official record. Subcommittees are listed but not counted.</li>
+      <li><strong>Party:</strong> the member's current party as listed by the legislature.</li>
+    </ul>
+
+    <h2>How we check the data</h2>
+    <p>Every update runs automated checks before anything is published: every member must have a name, party, chamber and district; no two pages may share an address; and if any state's member count changes by more than 10% from the last update, publishing stops until a person reviews it.</p>
+
+    <h2>Photos</h2>
+    <p>Official photos are displayed from each legislature's own website.</p>
+
+    <h2>Coming next</h2>
+    <p>Voting records, bills, campaign finance and financial disclosure data will be added state by state. Each addition will be documented here before it goes live.</p>
+  </div>
+</Base>
