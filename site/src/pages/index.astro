@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import TileMap from '../components/TileMap.astro';
+import { eventStates } from '../lib/events.js';
+import { stateByCode } from '../lib/data.js';
+const calStates = Object.keys(eventStates).map((c) => stateByCode[c]).sort((a, b) => a.name.localeCompare(b.name));
 import { states, legislators } from '../lib/data.js';
 
 const total = legislators.length.toLocaleString('en-US');
@@ -57,6 +60,16 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'La
       </div>
     </div>
   </section>
+
+  {calStates.length > 0 && (
+    <section>
+      <h2>Upcoming hearings and sessions</h2>
+      <p class="muted">Legislative calendars for {calStates.length} states with published schedules. Subscribe in Google Calendar or Outlook.</p>
+      <div class="state-list" style="justify-content:flex-start">
+        {calStates.map((s) => <a href={`/${s.code}/calendar/`}>{s.name} <span class="muted num">· {eventStates[s.code].length}</span></a>)}
+      </div>
+    </section>
+  )}
 
   <section>
     <h2>What's here, and what's coming</h2>

@@ -18,6 +18,10 @@ Full plan: "LawmakerLedger — Production Blueprint" (claude.ai doc). Roadmap: P
 openstates/people (GitHub, public domain)
    └─ pipeline/build_db.py   → data/ledger.sqlite + site/src/data/*.json
    └─ pipeline/checks.py     → blocks publishing if data looks wrong
+Open States events API (key: OPENSTATES_API_KEY)
+   └─ pipeline/fetch_events.py → pipeline/cache/events_raw.json (committed nightly) + site/src/data/events.json
+      (links events to committees/people by exact ID or exact committee name only; reuses cache if the API fails;
+       on code pushes it reuses the cache instead of refetching)
 site/ (Astro static site)    → npm run build → site/dist (+ Pagefind search index)
    └─ pipeline/check_site.py → every legislator has a page with a title
 .github/workflows/nightly.yml runs all of the above daily, then deploys to Cloudflare
@@ -36,6 +40,7 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 ## Page addresses (permanent — don't change without redirects)
 - `/` home · `/{state}/` state · `/{state}/{chamber}/` chamber (senate, house, assembly, legislature, council)
 - `/{state}/{name-slug}/` legislator (duplicate names get `-hd12` / `-sd4`)
+- `/{state}/calendar/` + `/{state}/calendar.ics` upcoming hearings (only states with >=3 upcoming events)
 - `/api/{state}.json` data for "Find my legislators"
 - `/about/`, `/methodology/`, `/corrections/`, `/search/`
 

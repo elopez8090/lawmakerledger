@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import PartyBar from '../../components/PartyBar.astro';
 import MemberTable from '../../components/MemberTable.astro';
 import SectionTitle from '../../components/SectionTitle.astro';
+import { hasCalendar, eventStates } from '../../lib/events.js';
 import { states, byState } from '../../lib/data.js';
 
 export function getStaticPaths() {
@@ -12,6 +13,7 @@ const { st } = Astro.props;
 const members = byState[st.code];
 const single = st.chambers.length === 1;
 const bodyName = st.code === 'dc' ? 'Council of the District of Columbia' : `${st.name} Legislature`;
+const cal = hasCalendar(st.code) ? eventStates[st.code] : null;
 const title = `${st.name} State Legislators: All ${st.total} Members`;
 const description = `Every member of the ${bodyName}: ${st.chambers.map((c) => `${c.seats} in the ${c.name}`).join(' and ')}. Party, district, committees and contact details, with sources.`;
 const jsonld = {
@@ -27,6 +29,7 @@ const jsonld = {
       <span class="kicker">{st.code === 'dc' ? 'City council' : 'State legislature'}</span>
       <h1>{st.name} {st.code === 'dc' ? 'Council' : 'legislators'}</h1>
       <p>All {st.total} current members of the {bodyName}{single ? '' : `, across ${st.chambers.length} chambers`}.</p>
+      {cal && <p style="margin-top:14px"><a class="btn" href={`/${st.code}/calendar/`}>Calendar: {cal.length} upcoming hearings and sessions →</a></p>}
     </div>
   </header>
 

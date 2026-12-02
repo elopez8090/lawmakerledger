@@ -28,7 +28,7 @@ if dupes:
     failures.append(f"duplicate page addresses: {dupes[:5]}")
 
 # 2b. No legislator page may collide with a chamber page (/pa/senate/ etc.).
-reserved = ("senate", "house", "assembly", "legislature", "council")
+reserved = ("senate", "house", "assembly", "legislature", "council", "calendar")
 clash = q(f"SELECT state, slug FROM legislators WHERE slug IN ({','.join('?' * len(reserved))})", *reserved)
 if clash:
     failures.append(f"legislator page addresses clash with chamber pages: {clash}")

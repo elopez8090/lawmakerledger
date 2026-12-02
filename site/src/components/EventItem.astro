@@ -1,0 +1,23 @@
+---
+import { timeOf, kindLabel, shortDate } from '../lib/events.js';
+const { e, showDate = false } = Astro.props;
+const kind = kindLabel(e);
+const tone = kind === 'Floor session' ? 'gold' : kind === 'Committee hearing' ? 'mint' : 'sky';
+---
+<li class="event">
+  <div class="event-when">
+    {showDate && <span class="event-date">{shortDate(e.start)}</span>}
+    <span class="event-time">{timeOf(e)}</span>
+  </div>
+  <div class="event-body">
+    <span class={`event-kind ${tone}`}>{kind}</span>
+    {e.status === 'tentative' && <span class="event-kind clay">Tentative</span>}
+    {e.role && /chair/i.test(e.role) && <span class="role-tag">{e.role.replace(/\b\w/g, (ch) => ch.toUpperCase())}</span>}
+    <h3>{e.url ? <a href={e.url} rel="nofollow noopener">{e.name}</a> : e.name}</h3>
+    {e.committee_names?.length > 0 && e.committee_names.join(', ') !== e.name && <p class="event-meta">{e.committee_names.join(' · ')}</p>}
+    {e.location && <p class="event-meta"><span class="muted">Where:</span> {e.location}</p>}
+    {e.bills?.length > 0 && (
+      <p class="event-bills">On the agenda: {e.bills.slice(0, 12).map((b) => <span class="bill">{b}</span>)}{e.bills.length > 12 && <span class="muted"> +{e.bills.length - 12} more</span>}</p>
+    )}
+  </div>
+</li>

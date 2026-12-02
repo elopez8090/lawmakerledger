@@ -1,0 +1,55 @@
+---
+import Base from '../../layouts/Base.astro';
+import EventItem from '../../components/EventItem.astro';
+import SectionTitle from '../../components/SectionTitle.astro';
+import { stateByCode } from '../../lib/data.js';
+import { eventStates, groupByDay, eventsFetchedAt } from '../../lib/events.js';
+
+export function getStaticPaths() {
+  return Object.keys(eventStates).map((state) => ({ params: { state } }));
+}
+const st = stateByCode[Astro.params.state];
+const events = eventStates[st.code];
+const days = groupByDay(events);
+const first = events[0], last = events.at(-1);
+const bodyName = st.code === 'dc' ? 'DC Council' : `${st.name} Legislature`;
+const feed = `/${st.code}/calendar.ics`;
+const webcal = new URL(feed, Astro.site).href.replace(/^https?:/, 'webcal:');
+const google = `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcal)}`;
+const updated = eventsFetchedAt ? new Date(eventsFetchedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }) : '';
+---
+<Base title={`${st.name} Legislature Calendar: Upcoming Hearings and Sessions`}
+      description={`${events.length} upcoming committee hearings and floor sessions in the ${bodyName}, with times, locations and bills on the agenda. Subscribe in Google Calendar or Outlook.`}>
+  <header class="page-head bleed">
+    <div class="wrap">
+      <nav class="crumbs"><a href="/">Home</a> › <a href={`/${st.code}/`}>{st.name}</a> › Calendar</nav>
+      <span class="kicker">Calendar</span>
+      <h1>{st.name} legislative calendar</h1>
+      <p>{events.length} upcoming hearings and sessions in the {bodyName}. Times are local to the capitol.</p>
+      <div class="cal-actions">
+        <a class="btn" href={google} rel="nofollow noopener">Add to Google Calendar</a>
+        <a class="btn ghost" href={webcal}>Subscribe (Apple, Outlook)</a>
+        <a class="btn ghost" href={feed} download>Download .ics</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="cal-layout">
+    <div>
+      {days.map((d) => (
+        <section class="cal-day">
+          <h2 class="cal-day-title">{d.label}</h2>
+          <ul class="event-list">{d.events.map((e) => <EventItem e={e} />)}</ul>
+        </section>
+      ))}
+    </div>
+    <aside class="cal-side">
+      <div class="card">
+        <SectionTitle icon="book" tone="gold" level={3}>About this calendar</SectionTitle>
+        <p class="small">Hearings, meetings and floor sessions as posted by the legislature and collected by <a href="https://open.pluralpolicy.com/data/">Open States</a> (public domain). Schedules change often: always confirm on the legislature's own page, linked from each event.</p>
+        <p class="small muted">Covers {first && first.start.slice(0, 10)} to {last && last.start.slice(0, 10)}. Updated {updated}.</p>
+        <p class="small"><a href={`/${st.code}/`}>See all {st.name} legislators →</a></p>
+      </div>
+    </aside>
+  </div>
+</Base>

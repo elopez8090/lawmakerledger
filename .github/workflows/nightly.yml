@@ -34,6 +34,13 @@ jobs:
       - name: Check the data
         run: python pipeline/checks.py
 
+      - name: Get upcoming hearings and sessions
+        # Fetches fresh events on the nightly run (about 8 minutes). On a code push it
+        # reuses the saved copy, unless there isn't one yet.
+        env:
+          OPENSTATES_API_KEY: ${{ (github.event_name != 'push' || hashFiles('pipeline/cache/events_raw.json') == '') && secrets.OPENSTATES_API_KEY || '' }}
+        run: python pipeline/fetch_events.py
+
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm, cache-dependency-path: site/package-lock.json }
       - name: Build the website
@@ -54,10 +61,11 @@ jobs:
             npx wrangler@latest pages project create lawmakerledger --production-branch=main
           npx wrangler@latest pages deploy site/dist --project-name=lawmakerledger --branch=main
 
-      - name: Save the member counts as the new baseline
+      - name: Save the member counts and events snapshot
         if: success()
         run: |
           git config user.name "ledger-bot"
           git config user.email "ledger-bot@users.noreply.github.com"
           git add pipeline/baseline_counts.json
-          git diff --cached --quiet || (git commit -m "Update member-count baseline" && git push)
+          [ -f pipeline/cache/events_raw.json ] && git add pipeline/cache/events_raw.json
+          git diff --cached --quiet || (git commit -m "Nightly data snapshot" && git pull --rebase && git push)
