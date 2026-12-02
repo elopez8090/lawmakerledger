@@ -47,6 +47,6 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 - Corrections email corrections@lawmakerledger.com needs Cloudflare Email Routing set up.
 
 ## Next up
-1. Deploy to Cloudflare + connect GitHub (owner creates accounts).
+1. ~~Deploy to Cloudflare + connect GitHub~~ (code on GitHub: elopez8090/lawmakerledger; Cloudflare secrets added 2026-12-02). Then: connect lawmakerledger.com, redirect lawmakersledger.com, set up Email Routing.
 2. Choose first deep-data state; survey its campaign finance and disclosure portals.
 3. Bills and votes for that state via Open States API (key needed).
