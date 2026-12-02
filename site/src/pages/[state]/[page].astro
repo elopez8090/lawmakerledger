@@ -6,6 +6,7 @@ import Base from '../../layouts/Base.astro';
 import Portrait from '../../components/Portrait.astro';
 import PartyBar from '../../components/PartyBar.astro';
 import MemberTable from '../../components/MemberTable.astro';
+import SectionTitle from '../../components/SectionTitle.astro';
 import {
   states, byState, stateByCode, byDistrict, partyClass, legislatorUrl,
   districtLabel, yearsSince, formatDate, updatedLabel, meta,
@@ -65,49 +66,57 @@ const socialLabel = { twitter: 'X (Twitter)', facebook: 'Facebook', instagram: '
 ---
 {kind === 'chamber' ? (
   <Base title={title} description={description} jsonld={jsonld}>
-    <nav class="crumbs"><a href="/">Home</a> › <a href={`/${st.code}/`}>{st.name}</a> › {chamber.name}</nav>
-    <h1>{st.name} {chamber.name}</h1>
-    <p class="muted">{chamber.seats} current members.</p>
-    <div class="card" style="max-width:560px;margin:14px 0 6px"><PartyBar members={chamberMembers} /></div>
-    <h2>Members</h2>
+    <header class="page-head bleed">
+      <div class="wrap">
+        <nav class="crumbs"><a href="/">Home</a> › <a href={`/${st.code}/`}>{st.name}</a> › {chamber.name}</nav>
+        <span class="kicker">{st.name}</span>
+        <h1>{st.name} {chamber.name}</h1>
+        <p>{chamber.seats} current members.</p>
+        <div class="card" style="max-width:560px;margin-top:16px"><PartyBar members={chamberMembers} /></div>
+      </div>
+    </header>
+    <SectionTitle icon="people">Members</SectionTitle>
     <MemberTable members={chamberMembers} />
   </Base>
 ) : (
   <Base title={title} description={description} jsonld={jsonld} image={p.image}>
-    <nav class="crumbs">
-      <a href="/">Home</a> › <a href={`/${st.code}/`}>{st.name}</a> › <a href={`/${st.code}/${p.chamber_slug}/`}>{p.chamber_name}</a> › {p.name}
-    </nav>
-
     <article data-pagefind-body>
-      <div class="profile-head">
-        <Portrait person={p} />
-        <div>
-          <h1 data-pagefind-meta="title">{p.name}</h1>
-          <p class="role">{p.title}, {st.name} {p.chamber_name} · {districtLabel(p)}</p>
-          <div class="meta">
-            <span class={`party ${partyClass(p.party_short)}`} data-pagefind-filter="party">{p.party}</span>
-            <span data-pagefind-filter="state">{st.name}</span>
-            {p.first_start && (p.first_start_exact
-              ? <span>In the legislature since {formatDate(p.first_start)}</span>
-              : <span>In the legislature since before {formatDate(p.first_start)}</span>)}
+      <header class="page-head bleed">
+        <div class="wrap">
+          <nav class="crumbs">
+            <a href="/">Home</a> › <a href={`/${st.code}/`}>{st.name}</a> › <a href={`/${st.code}/${p.chamber_slug}/`}>{p.chamber_name}</a> › {p.name}
+          </nav>
+          <div class="profile-head">
+            <Portrait person={p} />
+            <div>
+              <span class="kicker">{p.title} · {st.name}</span>
+              <h1 data-pagefind-meta="title">{p.name}</h1>
+              <p class="role">{st.name} {p.chamber_name} · {districtLabel(p)}</p>
+              <div class="meta">
+                <span class={`party ${partyClass(p.party_short)}`} data-pagefind-filter="party">{p.party}</span>
+                <span data-pagefind-filter="state" hidden>{st.name}</span>
+                {p.first_start && (p.first_start_exact
+                  ? <span>In the legislature since {formatDate(p.first_start)}</span>
+                  : <span>In the legislature since before {formatDate(p.first_start)}</span>)}
+              </div>
+            </div>
+          </div>
+          <div class="stats">
+            <div class="stat"><div class="k">Chamber</div><div class="v">{p.chamber_name}</div></div>
+            <div class="stat"><div class="k">District</div><div class="v">{p.district}</div></div>
+            <div class="stat"><div class="k">Years in legislature</div><div class="v num">{years == null ? '—' : p.first_start_exact ? years : `${years}+`}</div></div>
+            <div class="stat"><div class="k">Committees</div><div class="v num">{p.committees.filter((c) => !c.sub).length}</div></div>
           </div>
         </div>
-      </div>
+      </header>
 
-      <div class="stats">
-        <div class="stat"><div class="k">Chamber</div><div class="v">{p.chamber_name}</div></div>
-        <div class="stat"><div class="k">District</div><div class="v">{p.district}</div></div>
-        <div class="stat"><div class="k">Years in legislature</div><div class="v num">{years == null ? '—' : p.first_start_exact ? years : `${years}+`}</div></div>
-        <div class="stat"><div class="k">Committees</div><div class="v num">{p.committees.filter((c) => !c.sub).length}</div></div>
-      </div>
-
-      <h2>Committees</h2>
+      <SectionTitle icon="columns">Committees</SectionTitle>
       {p.committees.length === 0 ? (
         <p class="muted">No committee assignments are listed in our source data yet.</p>
       ) : (
-        <ul class="list-plain">
+        <ul class="chip-list">
           {[...chairs, ...otherCommittees].map((c) => (
-            <li>
+            <li class:list={{ lead: chairs.includes(c) }}>
               {c.url ? <a href={c.url} rel="nofollow noopener">{c.name}</a> : c.name}
               {c.sub && <span class="muted small"> (subcommittee)</span>}
               {c.role && c.role !== 'member' && <span class="role-tag">{c.role}</span>}
@@ -116,7 +125,7 @@ const socialLabel = { twitter: 'X (Twitter)', facebook: 'Facebook', instagram: '
         </ul>
       )}
 
-      <h2>Contact</h2>
+      <SectionTitle icon="phone" tone="gold">Contact</SectionTitle>
       <div class="grid two">
         {(p.email || p.website || p.social.length > 0) && (
           <div class="card">
@@ -137,23 +146,24 @@ const socialLabel = { twitter: 'X (Twitter)', facebook: 'Facebook', instagram: '
         ))}
       </div>
 
-      <h2>Votes, bills, donors and disclosures</h2>
-      <p class="notice">
-        We're adding {p.name}'s voting record, bills sponsored, campaign donors and financial disclosures for {st.name}.
+      <SectionTitle icon="ballot" tone="sky">Votes, bills, donors and disclosures</SectionTitle>
+      <div class="notice">
+        <strong>Coming soon for {st.name}</strong>
+        We're adding {p.name}'s voting record, bills sponsored, campaign donors and financial disclosures.
         Each will link to the official record it comes from.
-      </p>
+      </div>
     </article>
 
     {colleagues.length > 0 && (
       <>
-        <h2>Also representing {districtLabel(p)}</h2>
+        <SectionTitle icon="map" tone="clay">{`Also representing ${districtLabel(p)}`}</SectionTitle>
         <ul class="list-plain">
           {colleagues.map((m) => <li><span class={`dot ${partyClass(m.party_short)}`}></span><a href={legislatorUrl(m)}>{m.name}</a> <span class="muted">· {m.party}</span></li>)}
         </ul>
       </>
     )}
 
-    <h2>The {st.name} {p.chamber_name}</h2>
+    <SectionTitle icon="people">{`The ${st.name} ${p.chamber_name}`}</SectionTitle>
     <div class="card">
       <p style="margin:0">{p.name} is one of {sameChamber.length} members. <a href={`/${st.code}/${p.chamber_slug}/`}>See all members</a></p>
       <PartyBar members={sameChamber} />
@@ -167,7 +177,7 @@ const socialLabel = { twitter: 'X (Twitter)', facebook: 'Facebook', instagram: '
       </>
     )}
 
-    <h2>Sources</h2>
+    <SectionTitle icon="book" tone="gold">Sources</SectionTitle>
     <ul class="sources">
       {p.source_url && <li>Official legislature page: <a href={p.source_url} rel="nofollow noopener">{new URL(p.source_url).hostname}</a></li>}
       <li>Open States record (public domain): <a href={p.record_url} rel="nofollow noopener">view the data</a>, updated {updatedLabel}</li>

@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PartyBar from '../../components/PartyBar.astro';
 import MemberTable from '../../components/MemberTable.astro';
+import SectionTitle from '../../components/SectionTitle.astro';
 import { states, byState } from '../../lib/data.js';
 
 export function getStaticPaths() {
@@ -20,22 +21,28 @@ const jsonld = {
 };
 ---
 <Base title={title} description={description} jsonld={jsonld}>
-  <nav class="crumbs"><a href="/">Home</a> › {st.name}</nav>
-  <h1>{st.name} {st.code === 'dc' ? 'Council' : 'legislators'}</h1>
-  <p class="muted">All {st.total} current members of the {bodyName}{single ? '' : `, across ${st.chambers.length} chambers`}.</p>
+  <header class="page-head bleed">
+    <div class="wrap">
+      <nav class="crumbs"><a href="/">Home</a> › {st.name}</nav>
+      <span class="kicker">{st.code === 'dc' ? 'City council' : 'State legislature'}</span>
+      <h1>{st.name} {st.code === 'dc' ? 'Council' : 'legislators'}</h1>
+      <p>All {st.total} current members of the {bodyName}{single ? '' : `, across ${st.chambers.length} chambers`}.</p>
+    </div>
+  </header>
 
-  <div class="grid two" style="margin-top:18px">
+  <div class="grid two" style="margin-top:24px">
     {st.chambers.map((c) => (
       <a class="card" href={`/${st.code}/${c.slug}/`} style="text-decoration:none;color:inherit">
-        <h3>{c.name} <span class="muted num" style="font-weight:400">· {c.seats} seats</span></h3>
+        <h3>{c.name}</h3>
+        <p class="muted" style="margin:0"><strong class="num" style="color:var(--ink);font-size:1.4rem;font-family:var(--display)">{c.seats}</strong> seats · see all members →</p>
         <PartyBar members={members.filter((m) => m.chamber_slug === c.slug)} />
       </a>
     ))}
   </div>
 
-  <h2>All members</h2>
+  <SectionTitle icon="people">All members</SectionTitle>
   <MemberTable members={members} showChamber={!single} />
 
-  <h2>Coming soon for {st.name}</h2>
-  <p class="notice">Voting records, bills sponsored, campaign donors and financial disclosures are being added state by state. Each will link to the official filing it comes from.</p>
+  <SectionTitle icon="ballot" tone="sky">{`Coming soon for ${st.name}`}</SectionTitle>
+  <div class="notice"><strong>Votes, bills, donors and disclosures</strong>We're adding these state by state. Each will link to the official filing it comes from.</div>
 </Base>

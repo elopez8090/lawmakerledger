@@ -1,0 +1,19 @@
+---
+// A section heading with a small colored icon chip.
+const { icon = 'people', tone = '', level = 2 } = Astro.props;
+const paths = {
+  people: 'M8 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.2A5 5 0 0 1 22 18.5V20',
+  phone: 'M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z',
+  ballot: 'M4 12h16v8H4zM8 12V4h8v8M10 8l1.5 1.5L14 7',
+  map: 'M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14',
+  book: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Zm0 16a2 2 0 0 1 2-2h13v2',
+  columns: 'M3 9 12 4l9 5H3Zm2 2v7m4.7-7v7m4.6-7v7M19 11v7M3 20h18',
+};
+const Tag = `h${level}`;
+---
+<Tag class="sec">
+  <span class:list={['ico', tone]} aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d={paths[icon]} /></svg>
+  </span>
+  <span><slot /></span>
+</Tag>

@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import TileMap from '../components/TileMap.astro';
 import { states, legislators } from '../lib/data.js';
 
 const total = legislators.length.toLocaleString('en-US');
@@ -11,34 +12,48 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'La
 <Base title="LawmakerLedger: Every State Legislator in America"
       description={`Look up any of America's ${total} state legislators: party, district, committees and contact details, with votes, donors and financial disclosures coming state by state. Free and nonpartisan.`}
       jsonld={jsonld}>
-  <section class="hero">
-    <h1>Know who writes your state's laws.</h1>
-    <p class="lede">A free, nonpartisan record of all {total} state legislators in America. Every fact links to its official source.</p>
+  <section class="hero bleed">
+    <div class="wrap">
+      <div>
+        <h1>Know who writes <em>your state's laws.</em></h1>
+        <p class="lede">A free, nonpartisan record of every state legislator in America. Who they are, what they do, and where every fact comes from.</p>
+        <div class="hero-figures">
+          <div><strong class="num">{total}</strong><span>legislators</span></div>
+          <div><strong>52</strong><span>states, DC &amp; Puerto Rico</span></div>
+          <div><strong>100%</strong><span>sourced public records</span></div>
+        </div>
+      </div>
+      <div class="finder-card" id="find">
+        <h2>Find my legislators</h2>
+        <p class="muted small" style="margin:0">Enter your home address to see your state senator and representative.</p>
+        <form class="finder" data-finder>
+          <input type="text" name="address" required autocomplete="street-address"
+                 placeholder="Street address, city, state" aria-label="Your street address" />
+          <button type="submit">Find</button>
+        </form>
+        <p class="muted small" style="margin:10px 0 0">Your address goes straight from your browser to the U.S. Census Bureau's free lookup. We never see or store it.</p>
+        <div class="results" data-results aria-live="polite"></div>
+      </div>
+    </div>
   </section>
 
-  <section id="find">
-    <h2 style="border:0;margin-top:0">Find my legislators</h2>
-    <form class="finder" data-finder>
-      <input type="text" name="address" required autocomplete="street-address"
-             placeholder="Your street address, city and state" aria-label="Your street address" />
-      <button type="submit">Find</button>
-    </form>
-    <p class="muted small">Your address goes straight from your browser to the U.S. Census Bureau's free lookup service to find your districts. We never see or store it.</p>
-    <div class="results" data-results aria-live="polite"></div>
-  </section>
-
-  <section id="states">
-    <h2>Browse by state</h2>
-    <div class="state-grid">
-      {states.map((s) => <a href={`/${s.code}/`}><span>{s.name}</span><span class="muted num small">{s.total}</span></a>)}
+  <section class="band mint bleed" id="states">
+    <div class="wrap">
+      <h2 class="band-title">Pick a state</h2>
+      <p class="band-sub">Every state legislature, plus DC and Puerto Rico.</p>
+      <TileMap />
+      <div class="state-list">
+        {states.map((s) => <a href={`/${s.code}/`}>{s.name}</a>)}
+      </div>
     </div>
   </section>
 
   <section>
     <h2>What's here, and what's coming</h2>
-    <div class="grid two">
-      <div class="card"><h3>Now</h3><p class="muted" style="margin:0">Profiles for every sitting state legislator: party, district, years in office, committees and contact details.</p></div>
-      <div class="card"><h3>Next</h3><p class="muted" style="margin:0">Voting records, bills sponsored, campaign donors and financial disclosures, rolled out state by state.</p></div>
+    <div class="grid three">
+      <div class="feature mint"><span class="tag">Live now</span><h3>Every legislator</h3><p>Party, district, years in office, committees and how to reach them, for all {total} members.</p></div>
+      <div class="feature gold"><span class="tag">Coming next</span><h3>Votes and bills</h3><p>How each legislator votes and what they sponsor, linked to the official roll calls.</p></div>
+      <div class="feature sky"><span class="tag">Coming next</span><h3>Money and interests</h3><p>Campaign donors and financial disclosures, state by state, each linked to the original filing.</p></div>
     </div>
   </section>
 </Base>

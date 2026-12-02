@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { updatedLabel } from '../lib/data.js';
+import Logo from '../components/Logo.astro';
 
 const { title, description, jsonld = null, noindex = false, image = null } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -24,12 +25,16 @@ const fullTitle = title.includes('LawmakerLedger') ? title : `${title} | Lawmake
   <meta name="twitter:card" content="summary" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <meta name="theme-color" content="#0e3b2e" />
   {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="/">Lawmaker<span>Ledger</span></a>
+      <Logo />
       <nav class="nav" aria-label="Main">
         <a class="hide-sm" href="/#states">States</a>
         <a class="hide-sm" href="/#find">Find yours</a>
@@ -46,8 +51,9 @@ const fullTitle = title.includes('LawmakerLedger') ? title : `${title} | Lawmake
   <footer class="site-footer">
     <div class="wrap cols">
       <div>
-        <strong>LawmakerLedger</strong> is an independent, nonpartisan record of America's state legislators.<br />
-        Data updated {updatedLabel}. Every fact links to its source.
+        <Logo size={36} />
+        <p style="margin:12px 0 0;max-width:46ch"><strong>LawmakerLedger</strong> is an independent, nonpartisan record of America's state legislators.<br />
+        Data updated {updatedLabel}. Every fact links to its source.</p>
       </div>
       <div>
         <a href="/about/">About</a> · <a href="/methodology/">Methodology</a> · <a href="/corrections/">Corrections</a>
