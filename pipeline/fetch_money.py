@@ -9,14 +9,17 @@ Source: NYS Board of Elections data on data.ny.gov (updated daily)
   transactions  e9ss-239a   (Campaign Finance Disclosure Reports Data: Beginning 1999)
   filers        7x2g-h32p   (Campaign Finance Filer Data: Beginning 1974)
 
-Matching committees to legislators (the BOE data doesn't link them):
-  A committee counts for a legislator only if (1) it is a single-candidate or public
-  campaign finance committee, (2) it had contributions in the cycle, (3) its name
-  contains the legislator's last name AND first name (or a listed nickname) as whole
-  words, and (4) it matches no other current legislator. Anything else goes to
-  reports/ny_committee_review.md. Manual fixes go in pipeline/overrides/ny_committees.csv.
+Matching committees to legislators:
+  A committee counts for a legislator only if it is a single-candidate or public
+  campaign finance committee with contributions in the cycle, AND either
+  (a) the Board of Elections itself links it to the legislator (its "Disclosure Reported
+      By" list, copied by hand into pipeline/overrides/ny_committees.csv; shared party /
+      multi-candidate committees are left out), or
+  (b) its name contains the legislator's last name AND first name (or nickname) as whole
+      words and matches no other current legislator.
+  reports/ny_committee_review.md lists anything to check by hand.
 
-Writes pipeline/cache/money_ny.json (aggregates only, committed) and
+Writes pipeline/cache/money_ny.json (aggregates only; kept in the GitHub Actions cache) and
 site/src/data/money/ny.json. If the API fails, the last good copy is reused.
 """
 
@@ -155,49 +158,37 @@ def chamber_hint(name_words):
 def match_committees(legislators, committees, candidates):
     """Return {legislator_id: [filer_id,...]}, plus review notes.
 
-    Rule A: the committee name has the legislator's last name AND first name (or nickname).
-    Rule B: the committee name has only the last name. Look at every active candidate for
-            State Senate or Assembly in New York with that last name (only candidates for
-            the chamber named in the committee, if it names one). They must all be one
-            person, and that person must be this legislator (same first name; same district
-            when running for the same chamber).
-    Everything else is left for human review."""
+    A committee counts for a legislator if either:
+    1. The Board of Elections itself links it to them (pipeline/overrides/ny_committees.csv,
+       copied by hand from the BOE "Disclosure Reported By" list), or
+    2. Rule A: the committee name has both their last name and first name (or nickname),
+       and no other legislator also matches it. (The BOE list misses some newer
+       public-financing committees, e.g. "Stirpe for Assembly", so rule A fills that gap.)
+    A surname-only rule was tried and removed: it attached other people's committees
+    (e.g. "Judy Kim for Supreme Court" to Ron Kim). Only own-committee types with money
+    in the cycle are kept (checked in fetch())."""
     by_leg, claims = defaultdict(list), defaultdict(list)
-    office = {"upper": "State Senator", "lower": "Member of Assembly"}
+    adds, removes = load_overrides()
+    slug_to_id = {l["slug"]: l["id"] for l in legislators}
 
     def surname(leg):
         return words(leg["family_name"] or leg["name"].split()[-1])
 
     for c in committees:
         cw = words(c["filer_name"])
-        hint = chamber_hint(cw)
         for leg in legislators:
             last = surname(leg)
-            if not last or not last <= cw:
-                continue
-            firsts = first_names(leg["given_name"] or leg["name"])
-            if firsts & cw:
+            if last and last <= cw and first_names(leg["given_name"] or leg["name"]) & cw:
                 claims[c["filer_id"]].append(leg["id"])              # rule A
-                continue
-            pool = [x for x in candidates if last <= words(x["filer_name"]) and (hint is None or x.get("office_desc") == hint)]
-            if not pool:
-                continue
-            all_this_person = all(firsts & words(x["filer_name"]) for x in pool)
-            district_ok = all(str(x.get("district") or "").lstrip("0") == str(leg["district"]).lstrip("0")
-                              for x in pool if x.get("office_desc") == office.get(leg["chamber"]))
-            if all_this_person and district_ok:
-                claims[c["filer_id"]].append(leg["id"])              # rule B
     review = []
     for fid, legs in claims.items():
         if len(legs) == 1:
             by_leg[legs[0]].append(fid)
         else:
             review.append((fid, legs))
-    adds, removes = load_overrides()
-    slug_to_id = {l["slug"]: l["id"] for l in legislators}
     for slug, fids in adds.items():
         if slug in slug_to_id:
-            by_leg[slug_to_id[slug]].extend(f for f in fids if f not in by_leg[slug_to_id[slug]])
+            by_leg[slug_to_id[slug]].extend(f for f in sorted(fids) if f not in by_leg[slug_to_id[slug]])
     for slug, fids in removes.items():
         if slug in slug_to_id:
             by_leg[slug_to_id[slug]] = [f for f in by_leg[slug_to_id[slug]] if f not in fids]
@@ -375,7 +366,14 @@ def write_review(raw_all, legislators):
         fh.write(f"\n## Legislators with no committee found ({len(missing)})\n\n")
         for l in sorted(missing, key=lambda x: (x["chamber"], x["name"])):
             fh.write(f"- {l['name']} — {l['chamber']} district {l['district']} — slug `{l['slug']}`\n")
-        fh.write("\n## Matches (for spot checks)\n\n")
+        adds = load_overrides()[0]
+        official = {l["id"]: adds.get(l["slug"], set()) for l in legislators}
+        fh.write("\n## Committees counted by name match only (not on the BOE candidate list) - spot check these\n\n")
+        for lid, fids in sorted(raw_all["legislators"].items(), key=lambda kv: names.get(kv[0], "")):
+            extra = [f for f in fids if f not in official.get(lid, set())]
+            if extra:
+                fh.write(f"- {names.get(lid, lid)}: " + "; ".join(f"{raw_all['committees'].get(f, {}).get('name', f)} ({f})" for f in extra) + "\n")
+        fh.write("\n## All matches\n\n")
         for lid, fids in sorted(raw_all["legislators"].items(), key=lambda kv: names.get(kv[0], "")):
             fh.write(f"- {names.get(lid, lid)}: " + "; ".join(f"{raw_all['committees'].get(f, {}).get('name', f)} ({f})" for f in fids) + "\n")
 
