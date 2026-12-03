@@ -22,7 +22,7 @@ jobs:
         env:
           NY_OPENLEG_API_KEY: ${{ secrets.NY_OPENLEG_API_KEY }}
           OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
-        run: python pipeline/probe_ny.py
+        run: python pipeline/probe_ny2.py
       - name: Save the samples
         run: |
           git config user.name "ledger-bot"
