@@ -1,5 +1,7 @@
 # Hand-checked links from the NY Board of Elections Candidate/Committee Disclosures search
 # (publicreporting.elections.ny.gov, 'Disclosure Reported By' list), checked 2026-12-03.
+# Rows marked "PCFB payment notice" come from the Public Campaign Finance Board matching-funds
+# payment notices (pcfb.ny.gov), which list candidate, office, district and committee filer ID.
 # Shared committees (party, multi-candidate) are deliberately left out.
 legislator_slug,filer_id,action,note
 alec-brook-krasny,21887,add,Brook-Krasny For Assembly (BOE candidate link)
@@ -399,3 +401,21 @@ yudelka-tapia,16117,add,Yudelka Tapia For Assembly (BOE candidate link)
 yudelka-tapia,216658,add,Tapia for the Bronx (BOE candidate link)
 yudelka-tapia,382593,add,Tapia for the Bronx (BOE candidate link)
 yudelka-tapia,6130,add,Committee To Elect Yudelka Tapia (BOE candidate link)
+al-stirpe,382388,add,Stirpe for Assembly (PCFB payment notice)
+anil-beephan,371915,add,Beephan 4 NY (PCFB payment notice)
+ari-brown,456206,add,Eric Ari Brown for Assembly 2026 (PCFB payment notice)
+dean-murray,496633,add,Murray for New York (PCFB payment notice)
+jeffrey-dinowitz,456111,add,Assemblyman Jeffrey Dinowitz 2026 (PCFB payment notice)
+jeremy-zellner,580615,add,Friends of Jeremy Zellner (PCFB payment notice)
+lea-webb,456058,add,Webb For State Senate (PCFB payment notice)
+michelle-hinchey,506858,add,Hinchey for NY (PCFB payment notice)
+mike-tannousis,591048,add,Tannousis 2026 (PCFB payment notice)
+pete-harckham,445743,add,Pete Harckham for NY 26 (PCFB payment notice)
+phil-steck,456368,add,Steck For Assembly 2026 (PCFB payment notice)
+tom-o-mara,496619,add,Friends of Tom O'Mara 2026 (PCFB payment notice)
+tony-palumbo,496416,add,Palumbo for Senate 2026 (PCFB payment notice)
+jack-martins,217459,add,Friends of Senator Jack Martins (BOE candidate link)
+jack-martins,10871,add,Friends Of Senator Jack Martins (BOE candidate link)
+jack-martins,414591,add,Martins For Senate 2024 (BOE candidate link)
+jack-martins,591471,add,Friends of Senator Martins 2026 (BOE candidate link)
+jack-martins,851,add,Martins For Senate (BOE candidate link)
