@@ -1,0 +1,2993 @@
+{
+ "legislators": [
+  {
+   "slug": "alec-brook-krasny",
+   "name": "Alec Brook-Krasny",
+   "given_name": "Alec",
+   "family_name": "Brook-Krasny",
+   "chamber": "lower",
+   "district": "46",
+   "search": "KRASNY",
+   "filers": [
+    {
+     "filer_id": "17086",
+     "filer_name": "Friends Of Alec Brook-Krasny",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "217100",
+     "filer_name": "KRASNYGOP",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2023": 275.0,
+      "2024": 100.0
+     }
+    },
+    {
+     "filer_id": "25719",
+     "filer_name": "Alec  Brook-Krasny",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "46",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "andrea-bailey",
+   "name": "Andrea Bailey",
+   "given_name": "Andrea",
+   "family_name": "Bailey",
+   "chamber": "lower",
+   "district": "133",
+   "search": "BAILEY",
+   "filers": [
+    {
+     "filer_id": "144599",
+     "filer_name": "Andrea  K. Bailey",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "133",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "14797",
+     "filer_name": "Friends Of Jamaal T. Bailey",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 89850.0,
+      "2024": 176230.0,
+      "2025": 141686.1,
+      "2026": 346331.11
+     }
+    },
+    {
+     "filer_id": "23962",
+     "filer_name": "John W. Bailey",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "104",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27357",
+     "filer_name": "Jamaal T. Bailey",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "36",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27829",
+     "filer_name": "Bailey  Spahn",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "4",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "569221",
+     "filer_name": "Michael  Bailey, II. Esq.",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "56",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "569225",
+     "filer_name": "Committee to elect Michael Bailey for State Assembly",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2026": 7108.46
+     }
+    }
+   ]
+  },
+  {
+   "slug": "catalina-cruz",
+   "name": "Catalina Cruz",
+   "given_name": "Catalina",
+   "family_name": "Cruz",
+   "chamber": "lower",
+   "district": "39",
+   "search": "CRUZ",
+   "filers": [
+    {
+     "filer_id": "216878",
+     "filer_name": "Edwin  De La Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "72",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "22591",
+     "filer_name": "Elizabeth Frances Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "77",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "227636",
+     "filer_name": "Jasinta  De La Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "72",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24449",
+     "filer_name": "Israel  Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "75",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25194",
+     "filer_name": "Frankie  Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "79",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25933",
+     "filer_name": "William R. Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "54",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27755",
+     "filer_name": "Catalina  Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "39",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28843",
+     "filer_name": "Israel  Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "32",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29235",
+     "filer_name": "Israel  Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "85",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29983",
+     "filer_name": "Jose  Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "137",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "445556",
+     "filer_name": "Ruben  Cruz",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "24",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "635",
+     "filer_name": "People For Catalina Cruz",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2023": 1011.29
+     }
+    }
+   ]
+  },
+  {
+   "slug": "claire-valdez",
+   "name": "Claire Valdez",
+   "given_name": "Claire",
+   "family_name": "Valdez",
+   "chamber": "lower",
+   "district": "37",
+   "search": "VALDEZ",
+   "filers": [
+    {
+     "filer_id": "371807",
+     "filer_name": "Claire  Valdez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "37",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "crystal-peoples-stokes",
+   "name": "Crystal Peoples-Stokes",
+   "given_name": "Crystal",
+   "family_name": "Peoples-Stokes",
+   "chamber": "lower",
+   "district": "141",
+   "search": "PEOPLES",
+   "filers": [
+    {
+     "filer_id": "14122",
+     "filer_name": "PeopleS City Council Nyc",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Political Action Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2023": 274.75
+     }
+    },
+    {
+     "filer_id": "25735",
+     "filer_name": "Crystal D Peoples",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "141",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "414748",
+     "filer_name": "Troy Peoples Fund",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Political Action Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2024": 2734.08,
+      "2025": 3124.0,
+      "2026": 4195.37
+     }
+    },
+    {
+     "filer_id": "517314",
+     "filer_name": "Peoples Voice",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2026": 6368.04
+     }
+    },
+    {
+     "filer_id": "580664",
+     "filer_name": "IshtiaqThePeoplesFighter",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2026": 6365.0
+     }
+    },
+    {
+     "filer_id": "580676",
+     "filer_name": "Peoples Voices United PAC",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Political Action Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2026": 47.34
+     }
+    },
+    {
+     "filer_id": "7485",
+     "filer_name": "Friends Of Crystal D Peoples (Focp)",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 36725.0,
+      "2024": 171236.8,
+      "2025": 139982.99,
+      "2026": 165725.0
+     }
+    }
+   ]
+  },
+  {
+   "slug": "dana-levenberg",
+   "name": "Dana Levenberg",
+   "given_name": "Dana",
+   "family_name": "Levenberg",
+   "chamber": "lower",
+   "district": "95",
+   "search": "LEVENBERG",
+   "filers": [
+    {
+     "filer_id": "32254",
+     "filer_name": "Dana  Levenberg",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "95",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "danny-norber",
+   "name": "Danny Norber",
+   "given_name": "Danny",
+   "family_name": "Norber",
+   "chamber": "lower",
+   "district": "16",
+   "search": "NORBER",
+   "filers": [
+    {
+     "filer_id": "414637",
+     "filer_name": "Daniel  Norber",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "16",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "414638",
+     "filer_name": "Norber For Assembly",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2024": 98942.33,
+      "2025": 16010.16,
+      "2026": 250.0
+     }
+    }
+   ]
+  },
+  {
+   "slug": "dave-mcdonough",
+   "name": "Dave McDonough",
+   "given_name": "Dave",
+   "family_name": "McDonough",
+   "chamber": "lower",
+   "district": "14",
+   "search": "MCDONOUGH",
+   "filers": [
+    {
+     "filer_id": "22330",
+     "filer_name": "Friends for Dave McDonough",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 500.0,
+      "2024": 9500.0
+     }
+    },
+    {
+     "filer_id": "26122",
+     "filer_name": "David G. McDonough",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "14",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27419",
+     "filer_name": "Suzanne  Mcdonough",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "94",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28923",
+     "filer_name": "David G Mcdonough",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "19",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "dean-murray",
+   "name": "Dean Murray",
+   "given_name": "Dean",
+   "family_name": "Murray",
+   "chamber": "upper",
+   "district": "3",
+   "search": "MURRAY",
+   "filers": [
+    {
+     "filer_id": "16711",
+     "filer_name": "Friends Of Dean Murray",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "186206",
+     "filer_name": "Friends for Linda Murray",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 328.5
+     }
+    },
+    {
+     "filer_id": "1986",
+     "filer_name": "Friends Of Dean Murray",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "227550",
+     "filer_name": "Murray for NY Senate",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2023": 23245.0,
+      "2024": 250.0
+     }
+    },
+    {
+     "filer_id": "22796",
+     "filer_name": "Martha S. Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "5",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "22823",
+     "filer_name": "Yvonne  Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "21",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23724",
+     "filer_name": "Yvonne  Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "20",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24335",
+     "filer_name": "Murray  Dubin",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "9",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25186",
+     "filer_name": "Kathleen P. Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "19",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25351",
+     "filer_name": "Katherine A. Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "31",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26440",
+     "filer_name": "E. Christopher  Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "1",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26958",
+     "filer_name": "Leonard Dean Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "1",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27370",
+     "filer_name": "Scherie S. Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "29",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27985",
+     "filer_name": "Thomas Edmund Murray III",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "7",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28509",
+     "filer_name": "Eugene  Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "11",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29187",
+     "filer_name": "James Murray Staudenraus",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "1",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29393",
+     "filer_name": "Dean  Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "3",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29722",
+     "filer_name": "Dean  Murray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "3",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "32823",
+     "filer_name": "Nathan Douglas McMurray",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "145",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "371938",
+     "filer_name": "Murray 2024",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2024": 55879.0
+     }
+    },
+    {
+     "filer_id": "496633",
+     "filer_name": "Murray for New York",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2025": 12700.0,
+      "2026": 77126.0
+     }
+    },
+    {
+     "filer_id": "591064",
+     "filer_name": "Vote Nate McMurray",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2026": 45200.73
+     }
+    },
+    {
+     "filer_id": "591082",
+     "filer_name": "Chris Murray for State Senate",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2026": 60337.27
+     }
+    }
+   ]
+  },
+  {
+   "slug": "diana-moreno",
+   "name": "Diana Moreno",
+   "given_name": "Diana",
+   "family_name": "Moreno",
+   "chamber": "lower",
+   "district": "36",
+   "search": "MORENO",
+   "filers": [
+    {
+     "filer_id": "22972",
+     "filer_name": "Catherine W. Moreno",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "33",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "569387",
+     "filer_name": "Diana   Moreno",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "36",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "doug-smith",
+   "name": "Doug Smith",
+   "given_name": "Doug",
+   "family_name": "Smith",
+   "chamber": "lower",
+   "district": "5",
+   "search": "SMITH",
+   "filers": [
+    {
+     "filer_id": "164997",
+     "filer_name": "Yvette Valdes Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "39",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "21209",
+     "filer_name": "William Smith For Ny",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 774.14,
+      "2025": 96.39,
+      "2024": 149.41
+     }
+    },
+    {
+     "filer_id": "227699",
+     "filer_name": "Silvia  Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "72",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "22877",
+     "filer_name": "Leonard J. Smith, Jr.",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "50",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "22904",
+     "filer_name": "Allen M. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "1",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23160",
+     "filer_name": "Gary C. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "137",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23411",
+     "filer_name": "Malcolm A. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "10",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23749",
+     "filer_name": "Leonard J. Smith, Jr.",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "53",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23832",
+     "filer_name": "Jennifer A. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "3",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24712",
+     "filer_name": "Ada L. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "10",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24717",
+     "filer_name": "Richard A Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "146",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24945",
+     "filer_name": "Willard E. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "112",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24950",
+     "filer_name": "Leonard J. Smith, Jr.",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "126",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25445",
+     "filer_name": "Amelia  Smith-Parker",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "40",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25477",
+     "filer_name": "William J. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "29",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25684",
+     "filer_name": "Ronald  Smith-Bey",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "40",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25698",
+     "filer_name": "Malcolm A Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "14",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25940",
+     "filer_name": "Gary  Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "57",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26313",
+     "filer_name": "Nancy W. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "123",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26459",
+     "filer_name": "Ada L Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "10",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26640",
+     "filer_name": "Rusty  Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "137",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26729",
+     "filer_name": "Michael A. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "34",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27095",
+     "filer_name": "Dell  Smitherman",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "19",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27137",
+     "filer_name": "Ken  Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "146",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27295",
+     "filer_name": "Cornelius  Todd Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "18",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27317",
+     "filer_name": "Cornelius Todd  Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "18",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27602",
+     "filer_name": "R. M.  Curry-Smithson",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "44",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27692",
+     "filer_name": "James  Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "5",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27782",
+     "filer_name": "Doug M. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "5",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27961",
+     "filer_name": "Yomaris M. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "72",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28039",
+     "filer_name": "Rona  Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "2",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28278",
+     "filer_name": "Kimberly  Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "61",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28344",
+     "filer_name": "Laura  Jens-Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "2",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28526",
+     "filer_name": "William P. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "68",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28602",
+     "filer_name": "Elizabeth M. Bishop-Goldsmith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "10",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28839",
+     "filer_name": "Malcolm A Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "14",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28961",
+     "filer_name": "Malcolm A. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "14",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29035",
+     "filer_name": "Jonathan B. Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "102",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "382194",
+     "filer_name": "Smith for New York",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2025": 2500.0,
+      "2026": 71902.23,
+      "2024": 53705.04
+     }
+    },
+    {
+     "filer_id": "414439",
+     "filer_name": "Committee To Elect William Smith",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2026": 6884.0,
+      "2024": 2915.0
+     }
+    },
+    {
+     "filer_id": "4857",
+     "filer_name": "Friends Of Doug Smith",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2023": 500.0,
+      "2024": 250.0
+     }
+    },
+    {
+     "filer_id": "591574",
+     "filer_name": "Denise  Smith",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "80",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "jabari-brisport",
+   "name": "Jabari Brisport",
+   "given_name": "Jabari",
+   "family_name": "Brisport",
+   "chamber": "upper",
+   "district": "25",
+   "search": "BRISPORT",
+   "filers": [
+    {
+     "filer_id": "28264",
+     "filer_name": "Jabari  Brisport",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "25",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "jaime-williams",
+   "name": "Jaime Williams",
+   "given_name": "Jaime",
+   "family_name": "Williams",
+   "chamber": "lower",
+   "district": "59",
+   "search": "WILLIAMS",
+   "filers": [
+    {
+     "filer_id": "186074",
+     "filer_name": "Kaegan Marie Mays-Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "17",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "22705",
+     "filer_name": "Milton  Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "40",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23013",
+     "filer_name": "James E. Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "54",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23712",
+     "filer_name": "Earl L. Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "40",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23864",
+     "filer_name": "Robert L. Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "31",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23874",
+     "filer_name": "James E. Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "40",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24166",
+     "filer_name": "Jeffrey D. Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "57",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24827",
+     "filer_name": "Gladys  Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "76",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24836",
+     "filer_name": "Leona  Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "43",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24991",
+     "filer_name": "Milton  Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "40",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25311",
+     "filer_name": "Gary L. Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "112",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25745",
+     "filer_name": "Yolanda  Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "31",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25889",
+     "filer_name": "Dorothy  Williams-Pereira",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "15",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26410",
+     "filer_name": "Taffy Lee  Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "35",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27187",
+     "filer_name": "Tammie  Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "9",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27259",
+     "filer_name": "Karl Ross Williams Sr.",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "122",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27281",
+     "filer_name": "Matthew  Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "42",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27451",
+     "filer_name": "Jaime R. Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "59",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27488",
+     "filer_name": "Nantasha  Mone Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "33",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27646",
+     "filer_name": "Nantasha  Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "33",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27843",
+     "filer_name": "Adrienne R. Craig-Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "74",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28067",
+     "filer_name": "Jeremy G. Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "10",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28406",
+     "filer_name": "Jennifer Anna Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "92",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28752",
+     "filer_name": "Karl R Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "122",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29842",
+     "filer_name": "L. Joy Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "56",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "414503",
+     "filer_name": "Friends of Marcus C. Williams",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2024": 7615.11
+     }
+    },
+    {
+     "filer_id": "414616",
+     "filer_name": "Friends of Colleen Walsh-Williams",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2024": 6085.0
+     }
+    },
+    {
+     "filer_id": "414704",
+     "filer_name": "Committee to Elect Racquel A. Williams",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2024": 10433.02,
+      "2026": 100.0
+     }
+    },
+    {
+     "filer_id": "580194",
+     "filer_name": "Marvin Williams for Governor 2026",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2026": 1000.0
+     }
+    },
+    {
+     "filer_id": "590886",
+     "filer_name": "Victoria A Guite-Williams",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "57",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "591429",
+     "filer_name": "Committee for Akel Williams",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2026": 5782.0
+     }
+    }
+   ]
+  },
+  {
+   "slug": "jessica-gonzalez-rojas",
+   "name": "Jessica Gonz\u00e1lez-Rojas",
+   "given_name": "Jessica",
+   "family_name": "Gonz\u00e1lez-Rojas",
+   "chamber": "lower",
+   "district": "34",
+   "search": "ROJAS",
+   "filers": [
+    {
+     "filer_id": "27231",
+     "filer_name": "Blanca  Rojas",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "85",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28210",
+     "filer_name": "Jessica  Gonzalez-Rojas",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "13",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "jessica-scarcella-spanton",
+   "name": "Jessica Scarcella-Spanton",
+   "given_name": "Jessica",
+   "family_name": "Scarcella-Spanton",
+   "chamber": "upper",
+   "district": "23",
+   "search": "SCARCELLA",
+   "filers": [
+    {
+     "filer_id": "217050",
+     "filer_name": "Jessica  Scarcella-Spanton",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "23",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "jo-anne-simon",
+   "name": "Jo Anne Simon",
+   "given_name": "Jo Anne",
+   "family_name": "Simon",
+   "chamber": "lower",
+   "district": "52",
+   "search": "SIMON",
+   "filers": [
+    {
+     "filer_id": "216875",
+     "filer_name": "Tony  Simone",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "75",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26285",
+     "filer_name": "Alan M. Simon",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "95",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26918",
+     "filer_name": "Charles A Simon",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "67",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27150",
+     "filer_name": "Jo  Anne Simon",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "52",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27867",
+     "filer_name": "Simon Henry Minching",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "11",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29113",
+     "filer_name": "Roy D. Simon",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "9",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "3781",
+     "filer_name": "Friends Of Jo Anne Simon",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2024": 2000.0
+     }
+    },
+    {
+     "filer_id": "569329",
+     "filer_name": "Tony  Simone",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "75",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "karl-brabenec",
+   "name": "Karl Brabenec",
+   "given_name": "Karl",
+   "family_name": "Brabenec",
+   "chamber": "lower",
+   "district": "98",
+   "search": "BRABENEC",
+   "filers": [
+    {
+     "filer_id": "20000",
+     "filer_name": "Brabenec For Assembly",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2023": 10710.0
+     }
+    },
+    {
+     "filer_id": "27032",
+     "filer_name": "Karl  Brabenec",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "98",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "kevin-parker",
+   "name": "Kevin Parker",
+   "given_name": "Kevin",
+   "family_name": "Parker",
+   "chamber": "upper",
+   "district": "21",
+   "search": "PARKER",
+   "filers": [
+    {
+     "filer_id": "227702",
+     "filer_name": "Kevin Parker for District Leader",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25445",
+     "filer_name": "Amelia  Smith-Parker",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "40",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26218",
+     "filer_name": "Kevin S. Parker",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "21",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26896",
+     "filer_name": "Kevin S. Parker",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "21",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28020",
+     "filer_name": "Clyde E. Parker",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "3",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "3303",
+     "filer_name": "Friends Of Kevin Parker 2004",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "40736",
+     "filer_name": "Lynn  Parker",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "123",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "445496",
+     "filer_name": "Friends of Judge Matthew Parker-Raso for Supreme Court",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2024": 15926.24
+     }
+    },
+    {
+     "filer_id": "591079",
+     "filer_name": "Parker for Assembly",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2026": 42578.21
+     }
+    },
+    {
+     "filer_id": "8843",
+     "filer_name": "Friends Of Kevin Parker",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 78333.0,
+      "2024": 100130.0
+     }
+    }
+   ]
+  },
+  {
+   "slug": "khaleel-anderson",
+   "name": "Khaleel Anderson",
+   "given_name": "Khaleel",
+   "family_name": "Anderson",
+   "chamber": "lower",
+   "district": "31",
+   "search": "ANDERSON",
+   "filers": [
+    {
+     "filer_id": "18676",
+     "filer_name": "Khaleel Anderson For The People Kaftp",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2023": 12940.0
+     }
+    },
+    {
+     "filer_id": "23051",
+     "filer_name": "Arlene  Anderson",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "76",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23169",
+     "filer_name": "Richard R. Anderson",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "142",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24410",
+     "filer_name": "Anderson  Barnes",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "31",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24853",
+     "filer_name": "Brian G. Anderson",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "81",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24881",
+     "filer_name": "Anderson  Barnes",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "12",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25935",
+     "filer_name": "Edwin  Anderson",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "55",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27273",
+     "filer_name": "Jonathan H Anderson",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "18",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28183",
+     "filer_name": "Khaleel M. Anderson",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "31",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28842",
+     "filer_name": "Arlene  Anderson",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "32",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29271",
+     "filer_name": "Jonathan H Anderson",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "55",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "kristen-gonzalez",
+   "name": "Kristen Gonzalez",
+   "given_name": "Kristen",
+   "family_name": "Gonzalez",
+   "chamber": "upper",
+   "district": "59",
+   "search": "GONZALEZ",
+   "filers": [
+    {
+     "filer_id": "216864",
+     "filer_name": "Kristen S Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "59",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "22592",
+     "filer_name": "Jose M Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "77",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23297",
+     "filer_name": "Efrain  Gonzalez, Jr.",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "32",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23557",
+     "filer_name": "George  Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "17",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23820",
+     "filer_name": "Efrain  Gonzalez, Jr.",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "31",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23889",
+     "filer_name": "Miguel A. Gonzalez, Sr.",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "53",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24429",
+     "filer_name": "Miguel M. Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "54",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24907",
+     "filer_name": "Efrain  Gonzalez, Jr.",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "33",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26838",
+     "filer_name": "Sigfredo  Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "79",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26985",
+     "filer_name": "Charvey  Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "53",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27040",
+     "filer_name": "Jesus  Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "39",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27484",
+     "filer_name": "Jesus  Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "13",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28210",
+     "filer_name": "Jessica  Gonzalez-Rojas",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "13",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28736",
+     "filer_name": "Steve  Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "13",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28958",
+     "filer_name": "Efrain  Gonzalez, Jr.",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "33",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29741",
+     "filer_name": "Jesus  Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "54",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "30004",
+     "filer_name": "Samuel J. Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "6",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "372082",
+     "filer_name": "Gonzalez for New York",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2024": 127075.64
+     }
+    },
+    {
+     "filer_id": "382324",
+     "filer_name": "Friends of Diana Gonzalez",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2024": 17087.0,
+      "2025": 175.0,
+      "2026": 8645.0
+     }
+    },
+    {
+     "filer_id": "445624",
+     "filer_name": "Gonzalez for New York 2026",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2025": 67690.0,
+      "2026": 130393.53
+     }
+    },
+    {
+     "filer_id": "591002",
+     "filer_name": "Veronica  I. Gonzalez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "74",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "kwani-o-pharrow",
+   "name": "Kwani O'Pharrow",
+   "given_name": "Kwani",
+   "family_name": "O'Pharrow",
+   "chamber": "lower",
+   "district": "11",
+   "search": "PHARROW",
+   "filers": [
+    {
+     "filer_id": "414893",
+     "filer_name": "Kwani B. O'Pharrow",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "11",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "larinda-hooks",
+   "name": "Larinda Hooks",
+   "given_name": "Larinda",
+   "family_name": "Hooks",
+   "chamber": "lower",
+   "district": "35",
+   "search": "HOOKS",
+   "filers": []
+  },
+  {
+   "slug": "lester-chang",
+   "name": "Lester Chang",
+   "given_name": "Lester",
+   "family_name": "Chang",
+   "chamber": "lower",
+   "district": "49",
+   "search": "CHANG",
+   "filers": [
+    {
+     "filer_id": "175636",
+     "filer_name": "Brooklyn Republicans for Change",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Multi-Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2024": 35.0
+     }
+    },
+    {
+     "filer_id": "2189",
+     "filer_name": "Courage To Change",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Political Action Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 93196.69,
+      "2024": 155215.48,
+      "2025": 166699.27,
+      "2026": 169749.52
+     }
+    },
+    {
+     "filer_id": "27444",
+     "filer_name": "Lester  Chang",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "49",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28407",
+     "filer_name": "Lester  Chang",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "26",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "319574",
+     "filer_name": "ReElect Lester Chang",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2023": 10725.0,
+      "2024": 5350.0
+     }
+    },
+    {
+     "filer_id": "425250",
+     "filer_name": "Change for a Stronger Bronx",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2025": 300.0
+     }
+    },
+    {
+     "filer_id": "591713",
+     "filer_name": "Downtown for Change",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Independent Expenditure Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2026": 250000.0
+     }
+    },
+    {
+     "filer_id": "591957",
+     "filer_name": "Welson  Chang",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "24",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "9386",
+     "filer_name": "DLC Delivering Leadership for Change Political Action Committee",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Political Action Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 53900.0,
+      "2024": 1184.0,
+      "2025": 4400.0,
+      "2026": 1600.0
+     }
+    }
+   ]
+  },
+  {
+   "slug": "marcela-mitaynes",
+   "name": "Marcela Mitaynes",
+   "given_name": "Marcela",
+   "family_name": "Mitaynes",
+   "chamber": "lower",
+   "district": "51",
+   "search": "MITAYNES",
+   "filers": [
+    {
+     "filer_id": "28245",
+     "filer_name": "Marcela  Mitaynes",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "51",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "misha-novakhov",
+   "name": "Misha Novakhov",
+   "given_name": "Misha",
+   "family_name": "Novakhov",
+   "chamber": "lower",
+   "district": "45",
+   "search": "NOVAKHOV",
+   "filers": [
+    {
+     "filer_id": "217381",
+     "filer_name": "Michael  Novakhov",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "45",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "monica-martinez",
+   "name": "Monica Martinez",
+   "given_name": "Monica",
+   "family_name": "Martinez",
+   "chamber": "upper",
+   "district": "4",
+   "search": "MARTINEZ",
+   "filers": [
+    {
+     "filer_id": "15878",
+     "filer_name": "Friends Of Monica Martinez",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2023": 74145.0,
+      "2024": 55480.0
+     }
+    },
+    {
+     "filer_id": "216667",
+     "filer_name": "Emmanuel Martinez for the Bronx",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 7948.5,
+      "2024": 2250.0
+     }
+    },
+    {
+     "filer_id": "22728",
+     "filer_name": "Israel  Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "79",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23932",
+     "filer_name": "Josephine  Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "76",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24824",
+     "filer_name": "Yocasto  Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "74",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26402",
+     "filer_name": "Mildred R Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "74",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26424",
+     "filer_name": "Ricardo  Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "80",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27519",
+     "filer_name": "Pamela  Stewart-Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "87",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27803",
+     "filer_name": "Pamela  Stewart-Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "32",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27978",
+     "filer_name": "Monica R. Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "4",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28292",
+     "filer_name": "Antonio C. Martinez Ii",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "38",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28587",
+     "filer_name": "Dustin  Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "33",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "29227",
+     "filer_name": "Miguel  Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "72",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "30088",
+     "filer_name": "Ricardo  Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "78",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "30118",
+     "filer_name": "Jaime L Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "4",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "37365",
+     "filer_name": "Emmanuel A. Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "78",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "414509",
+     "filer_name": "Luis A Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "55",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "414511",
+     "filer_name": "Friends of Luis Martinez",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2024": 27848.28
+     }
+    },
+    {
+     "filer_id": "591215",
+     "filer_name": "Patrick  Martinez",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "30",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "591219",
+     "filer_name": "Martinez for Queens",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2026": 251268.0
+     }
+    }
+   ]
+  },
+  {
+   "slug": "monique-chandler-waterman",
+   "name": "Monique Chandler-Waterman",
+   "given_name": "Monique",
+   "family_name": "Chandler-Waterman",
+   "chamber": "lower",
+   "district": "58",
+   "search": "CHANDLER",
+   "filers": [
+    {
+     "filer_id": "35751",
+     "filer_name": "Monique  Chandler-Waterman",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "58",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "nily-rozic",
+   "name": "Nily Rozic",
+   "given_name": "Nily",
+   "family_name": "Rozic",
+   "chamber": "lower",
+   "district": "25",
+   "search": "ROZIC",
+   "filers": [
+    {
+     "filer_id": "29910",
+     "filer_name": "Nily D Rozic",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "25",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "pat-carroll",
+   "name": "Pat Carroll",
+   "given_name": "Pat",
+   "family_name": "Carroll",
+   "chamber": "lower",
+   "district": "96",
+   "search": "CARROLL",
+   "filers": [
+    {
+     "filer_id": "23143",
+     "filer_name": "Charlotte M. Carroll",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "128",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25981",
+     "filer_name": "Edmund G. Carroll",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "8",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27523",
+     "filer_name": "Robert C. Carroll",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "44",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "34564",
+     "filer_name": "Patrick J Carroll",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "96",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "414359",
+     "filer_name": "Carroll for Assembly",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2024": 67817.0,
+      "2025": 660.0
+     }
+    },
+    {
+     "filer_id": "527726",
+     "filer_name": "Carroll for Assembly 2026",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2025": 6000.0,
+      "2026": 93906.0
+     }
+    },
+    {
+     "filer_id": "8345",
+     "filer_name": "Friends Of Robert Carroll",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 1500.0,
+      "2024": 62076.0,
+      "2025": 240.0,
+      "2026": 87748.77
+     }
+    }
+   ]
+  },
+  {
+   "slug": "paul-bologna",
+   "name": "Paul Bologna",
+   "given_name": "Paul",
+   "family_name": "Bologna",
+   "chamber": "lower",
+   "district": "144",
+   "search": "BOLOGNA",
+   "filers": [
+    {
+     "filer_id": "425439",
+     "filer_name": "Palmo A. Bologna",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "144",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "425440",
+     "filer_name": "Bologna for Assembly",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2024": 138419.29,
+      "2025": 11157.43
+     }
+    },
+    {
+     "filer_id": "528387",
+     "filer_name": "Palmo A Bologna",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "144",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "528388",
+     "filer_name": "Bologna for Assembly 2026",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2025": 12354.0,
+      "2026": 79177.04
+     }
+    }
+   ]
+  },
+  {
+   "slug": "phara-souffrant-forrest",
+   "name": "Phara Souffrant Forrest",
+   "given_name": "Phara",
+   "family_name": "Souffrant Forrest",
+   "chamber": "lower",
+   "district": "57",
+   "search": "SOUFFRANT",
+   "filers": [
+    {
+     "filer_id": "28277",
+     "filer_name": "Phara  Souffrant Forrest",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "57",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "rodneyse-bichotte-hermelyn",
+   "name": "Rodneyse Bichotte Hermelyn",
+   "given_name": "Rodneyse",
+   "family_name": "Bichotte Hermelyn",
+   "chamber": "lower",
+   "district": "42",
+   "search": "BICHOTTE",
+   "filers": [
+    {
+     "filer_id": "13626",
+     "filer_name": "Bichotte For Assembly",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 218000.0,
+      "2024": 27600.0
+     }
+    },
+    {
+     "filer_id": "29846",
+     "filer_name": "Rodneyse  Bichotte",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "42",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "403936",
+     "filer_name": "Bichotte For New York",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2024": 44575.0,
+      "2025": 108640.0,
+      "2026": 38675.0
+     }
+    },
+    {
+     "filer_id": "414747",
+     "filer_name": "Bichotte Equity Leadership PAC",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Political Action Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2024": 90000.0,
+      "2025": 6000.0,
+      "2026": 25802.5
+     }
+    }
+   ]
+  },
+  {
+   "slug": "sarahana-shrestha",
+   "name": "Sarahana Shrestha",
+   "given_name": "Sarahana",
+   "family_name": "Shrestha",
+   "chamber": "lower",
+   "district": "103",
+   "search": "SHRESTHA",
+   "filers": [
+    {
+     "filer_id": "216483",
+     "filer_name": "Sarahana  Shrestha",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "103",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "siela-bynoe",
+   "name": "Siela Bynoe",
+   "given_name": "Siela",
+   "family_name": "Bynoe",
+   "chamber": "upper",
+   "district": "6",
+   "search": "BYNOE",
+   "filers": [
+    {
+     "filer_id": "31660",
+     "filer_name": "Siela A Bynoe",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "6",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "simcha-eichenstein",
+   "name": "Simcha Eichenstein",
+   "given_name": "Simcha",
+   "family_name": "Eichenstein",
+   "chamber": "lower",
+   "district": "48",
+   "search": "EICHENSTEIN",
+   "filers": [
+    {
+     "filer_id": "27919",
+     "filer_name": "Simcha  Eichenstein",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "48",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "tom-o-mara",
+   "name": "Tom O'Mara",
+   "given_name": "Tom",
+   "family_name": "O'Mara",
+   "chamber": "upper",
+   "district": "58",
+   "search": "MARA",
+   "filers": [
+    {
+     "filer_id": "14250",
+     "filer_name": "Friends Of Tom OMara",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2023": 32750.0,
+      "2024": 9050.0
+     }
+    },
+    {
+     "filer_id": "22998",
+     "filer_name": "Jess J. Montemarano",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "47",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23253",
+     "filer_name": "Jerry F. Cammarata",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "59",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25283",
+     "filer_name": "Luigi R. Marano",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "49",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26653",
+     "filer_name": "Thomas F. O'Mara",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "58",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "26952",
+     "filer_name": "Karim  Camara",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "43",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28435",
+     "filer_name": "Tamara  Lashchyk",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "66",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28710",
+     "filer_name": "Joseph F Cammarata",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "60",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "371991",
+     "filer_name": "Friends of Tom OMara",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {
+      "2024": 73829.97,
+      "2025": 9000.0
+     }
+    },
+    {
+     "filer_id": "496619",
+     "filer_name": "Friends of Tom OMara 2026",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Public Campaign Finance Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2025": 27550.0,
+      "2026": 81541.13
+     }
+    }
+   ]
+  },
+  {
+   "slug": "tommy-john-schiavoni",
+   "name": "Tommy John Schiavoni",
+   "given_name": "Tommy John",
+   "family_name": "Schiavoni",
+   "chamber": "lower",
+   "district": "1",
+   "search": "SCHIAVONI",
+   "filers": [
+    {
+     "filer_id": "28283",
+     "filer_name": "Thomas John Schiavoni",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "1",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "tony-simone",
+   "name": "Tony Simone",
+   "given_name": "Tony",
+   "family_name": "Simone",
+   "chamber": "lower",
+   "district": "75",
+   "search": "SIMONE",
+   "filers": [
+    {
+     "filer_id": "216875",
+     "filer_name": "Tony  Simone",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "75",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "569329",
+     "filer_name": "Tony  Simone",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "75",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  },
+  {
+   "slug": "vivian-cook",
+   "name": "Vivian Cook",
+   "given_name": "Vivian",
+   "family_name": "Cook",
+   "chamber": "lower",
+   "district": "32",
+   "search": "COOK",
+   "filers": [
+    {
+     "filer_id": "22702",
+     "filer_name": "Vivian E. Cook",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "32",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "22861",
+     "filer_name": "Charles D. Cook",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "40",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23261",
+     "filer_name": "Robert L. Cook",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "135",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23806",
+     "filer_name": "Kenneth E. Cook",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "20",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "23988",
+     "filer_name": "Vivian E. Cook",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "32",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24432",
+     "filer_name": "Carolyn  Cook",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "56",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24835",
+     "filer_name": "Kenneth E Cook",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "43",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "24984",
+     "filer_name": "Vivian E Cook",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "32",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25431",
+     "filer_name": "Carolyn  Cook",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "17",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "25434",
+     "filer_name": "Una M. Cook",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "20",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "27439",
+     "filer_name": "Edward P. Cooke",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "Member of Assembly",
+     "district": "94",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "28345",
+     "filer_name": "Thomas  Cooke",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "11",
+     "filer_status": "TERMINATED",
+     "contrib_by_year": {}
+    },
+    {
+     "filer_id": "549",
+     "filer_name": "Friends Of Vivian E. Cook",
+     "compliance_type_desc": "COMMITTEE",
+     "committee_type_desc": "Authorized Single Candidate Committee",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {
+      "2023": 1100.0,
+      "2024": 4750.0
+     }
+    }
+   ]
+  },
+  {
+   "slug": "zellnor-myrie",
+   "name": "Zellnor Myrie",
+   "given_name": "Zellnor",
+   "family_name": "Myrie",
+   "chamber": "upper",
+   "district": "20",
+   "search": "MYRIE",
+   "filers": [
+    {
+     "filer_id": "27773",
+     "filer_name": "Zellnor  Myrie",
+     "compliance_type_desc": "CANDIDATE",
+     "office_desc": "State Senator",
+     "district": "20",
+     "filer_status": "ACTIVE",
+     "contrib_by_year": {}
+    }
+   ]
+  }
+ ],
+ "link_files": {
+  "https://publicreporting.elections.ny.gov/DownloadCampaignFinanceData/DownloadZipFile?lstDateType=--lstDateType--&lstUCYearType=&lstFilingDesc=-+Select+-&dtFrom=&dtTo=&lstElectionYear=&ddlFilerType=&strFileName=Commcand.zip": {
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "https://cfapp.elections.ny.gov/NYSBOE/download/ZipDataFiles/commcand.zip": {
+   "error": "HTTP Error 403: Forbidden"
+  }
+ }
+}
