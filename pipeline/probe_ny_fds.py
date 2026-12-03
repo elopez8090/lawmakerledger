@@ -35,24 +35,20 @@ def get(url, raw=False):
     return (b"", "") if raw else ""
 
 
-first = get(f"{BASE}/financial-disclosure-statements-elected-officials?f%5B0%5D={LISTS['senate']}")
-year_filters = sorted(set(re.findall(r'href="[^"]*?(f%5B\d%5D=[a-z_]*%3A\d+)[^"]*"[^>]*>\s*(?:<[^>]+>\s*)*(20\d\d)', first)))
-print("year filters:", year_filters[:30], flush=True)
-open(os.path.join(OUT, "fds_listing_sample.html"), "w").write(first) if os.path.isdir(OUT) else None
+YEARS = {2025: 2786, 2024: 2661, 2023: 2656, 2022: 2591, 2021: 2531, 2020: 2441, 2019: 2371,
+         2018: 2241, 2017: 2216, 2016: 1886, 2015: 1881, 2014: 1876, 2013: 1871, 2012: 1866}
 links = {}
 for chamber, f in LISTS.items():
-    seen_empty = 0
-    for page in range(0, 200):
-        doc = get(f"{BASE}/financial-disclosure-statements-elected-officials?f%5B0%5D={f}&page={page}")
-        found = set(re.findall(r'href="(/[a-z0-9-]+-fds-(\d{4})[a-z0-9-]*)"', doc))
-        new = {u for u, _ in found} - set(links)
-        for u, y in found:
-            links.setdefault(u, {"chamber": chamber, "year": int(y), "url": BASE + u})
-        if not new:
-            seen_empty += 1
-            if seen_empty >= 2:
+    for year, term in YEARS.items():
+        for page in range(0, 30):
+            doc = get(f"{BASE}/financial-disclosure-statements-elected-officials?f%5B0%5D={f}&f%5B1%5D=filter_term%3A{term}&page={page}")
+            found = set(re.findall(r'href="(/[a-z0-9-]+-fds-\d{4}[a-z0-9-]*)"', doc))
+            new = found - set(links)
+            for u in found:
+                links.setdefault(u, {"chamber": chamber, "year": year, "url": BASE + u})
+            if not new:
                 break
-        time.sleep(0.3)
+            time.sleep(0.3)
     print(chamber, "statements so far:", len(links), flush=True)
 
 by_year = {}
