@@ -1,0 +1,224 @@
+# New York committee matching review (2026-12-03)
+
+Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer_id,action[add|remove],note).
+
+## Committees matching more than one legislator (0)
+
+
+## Legislators with no committee found (101)
+
+- Al Stirpe — lower district 127 — slug `al-stirpe`
+- Alec Brook-Krasny — lower district 46 — slug `alec-brook-krasny`
+- Andrea Bailey — lower district 133 — slug `andrea-bailey`
+- Andrew Hevesi — lower district 28 — slug `andrew-hevesi`
+- Angelo Santabarbara — lower district 111 — slug `angelo-santabarbara`
+- Anil Beephan — lower district 105 — slug `anil-beephan`
+- Bill Magnarelli — lower district 129 — slug `bill-magnarelli`
+- Brian Cunningham — lower district 43 — slug `brian-cunningham`
+- Catalina Cruz — lower district 39 — slug `catalina-cruz`
+- Charles Lavine — lower district 13 — slug `charles-lavine`
+- Chris Eachus — lower district 99 — slug `chris-eachus`
+- Chris Friend — lower district 124 — slug `chris-friend`
+- Claire Valdez — lower district 37 — slug `claire-valdez`
+- Clyde Vanel — lower district 33 — slug `clyde-vanel`
+- Crystal Peoples-Stokes — lower district 141 — slug `crystal-peoples-stokes`
+- Dana Levenberg — lower district 95 — slug `dana-levenberg`
+- Danny Norber — lower district 16 — slug `danny-norber`
+- Dave DiPietro — lower district 147 — slug `dave-dipietro`
+- Dave McDonough — lower district 14 — slug `dave-mcdonough`
+- David Weprin — lower district 24 — slug `david-weprin`
+- Diana Moreno — lower district 36 — slug `diana-moreno`
+- Doug Smith — lower district 5 — slug `doug-smith`
+- Ed Braunstein — lower district 26 — slug `ed-braunstein`
+- Emérita Torres — lower district 85 — slug `emerita-torres`
+- Jaime Williams — lower district 59 — slug `jaime-williams`
+- Jarett Gandolfo — lower district 7 — slug `jarett-gandolfo`
+- Jessica González-Rojas — lower district 34 — slug `jessica-gonzalez-rojas`
+- Jo Anne Simon — lower district 52 — slug `jo-anne-simon`
+- Joe Angelino — lower district 121 — slug `joe-angelino`
+- John McDonald — lower district 108 — slug `john-mcdonald`
+- John Zaccaro — lower district 80 — slug `john-zaccaro`
+- Jordan Wright — lower district 70 — slug `jordan-wright`
+- Josh Jensen — lower district 134 — slug `josh-jensen`
+- Karl Brabenec — lower district 98 — slug `karl-brabenec`
+- Keith Powers — lower district 74 — slug `keith-powers`
+- Khaleel Anderson — lower district 31 — slug `khaleel-anderson`
+- Kwani O'Pharrow — lower district 11 — slug `kwani-o-pharrow`
+- Larinda Hooks — lower district 35 — slug `larinda-hooks`
+- Lester Chang — lower district 49 — slug `lester-chang`
+- Marcela Mitaynes — lower district 51 — slug `marcela-mitaynes`
+- MaryJane Shimsky — lower district 92 — slug `maryjane-shimsky`
+- Michael Benedetto — lower district 82 — slug `michael-benedetto`
+- Michael Cashman — lower district 115 — slug `michael-cashman`
+- Mike Fitzpatrick — lower district 8 — slug `mike-fitzpatrick`
+- Mike Reilly — lower district 62 — slug `mike-reilly`
+- Mike Tannousis — lower district 64 — slug `mike-tannousis`
+- Misha Novakhov — lower district 45 — slug `misha-novakhov`
+- Monique Chandler-Waterman — lower district 58 — slug `monique-chandler-waterman`
+- Nily Rozic — lower district 25 — slug `nily-rozic`
+- Pat Burke — lower district 142 — slug `pat-burke`
+- Pat Carroll — lower district 96 — slug `pat-carroll`
+- Paul Bologna — lower district 144 — slug `paul-bologna`
+- Phara Souffrant Forrest — lower district 57 — slug `phara-souffrant-forrest`
+- Phil Palmesano — lower district 132 — slug `phil-palmesano`
+- Phil Steck — lower district 110 — slug `phil-steck`
+- Rebecca Kassay — lower district 4 — slug `rebecca-kassay`
+- Rodneyse Bichotte Hermelyn — lower district 42 — slug `rodneyse-bichotte-hermelyn`
+- Sarahana Shrestha — lower district 103 — slug `sarahana-shrestha`
+- Simcha Eichenstein — lower district 48 — slug `simcha-eichenstein`
+- Stefani Zinerman — lower district 56 — slug `stefani-zinerman`
+- Steve Hawley — lower district 139 — slug `steve-hawley`
+- Steven Raga — lower district 30 — slug `steven-raga`
+- Tommy John Schiavoni — lower district 1 — slug `tommy-john-schiavoni`
+- Tony Simone — lower district 75 — slug `tony-simone`
+- Vivian Cook — lower district 32 — slug `vivian-cook`
+- Yudelka Tapia — lower district 86 — slug `yudelka-tapia`
+- Cordell Cleare — upper district 30 — slug `cordell-cleare`
+- Dan Stec — upper district 45 — slug `dan-stec`
+- Dean Murray — upper district 3 — slug `dean-murray`
+- Erik Bottcher — upper district 47 — slug `erik-bottcher`
+- George Borrello — upper district 57 — slug `george-borrello`
+- Jabari Brisport — upper district 25 — slug `jabari-brisport`
+- Jack Martins — upper district 7 — slug `jack-martins`
+- James Sanders — upper district 10 — slug `james-sanders`
+- James Skoufis — upper district 42 — slug `james-skoufis`
+- Jeremy Cooney — upper district 56 — slug `jeremy-cooney`
+- Jessica Ramos — upper district 13 — slug `jessica-ramos`
+- Jessica Scarcella-Spanton — upper district 23 — slug `jessica-scarcella-spanton`
+- Jim Tedisco — upper district 44 — slug `jim-tedisco`
+- Joe Addabbo — upper district 15 — slug `joe-addabbo`
+- Jose Serrano — upper district 29 — slug `jose-serrano`
+- Julia Salazar — upper district 18 — slug `julia-salazar`
+- Kevin Parker — upper district 21 — slug `kevin-parker`
+- Kristen Gonzalez — upper district 59 — slug `kristen-gonzalez`
+- Lea Webb — upper district 52 — slug `lea-webb`
+- Liz Krueger — upper district 28 — slug `liz-krueger`
+- Luis Sepúlveda — upper district 32 — slug `luis-sepulveda`
+- Mark Walczyk — upper district 49 — slug `mark-walczyk`
+- Michelle Hinchey — upper district 41 — slug `michelle-hinchey`
+- Monica Martinez — upper district 4 — slug `monica-martinez`
+- Nathalia Fernández — upper district 34 — slug `nathalia-fernandez`
+- Pat Fahy — upper district 46 — slug `pat-fahy`
+- Patrick Gallivan — upper district 60 — slug `patrick-gallivan`
+- Rob Ortt — upper district 62 — slug `rob-ortt`
+- Rob Rolison — upper district 39 — slug `rob-rolison`
+- Robert Jackson — upper district 31 — slug `robert-jackson`
+- Roxanne Persaud — upper district 19 — slug `roxanne-persaud`
+- Siela Bynoe — upper district 6 — slug `siela-bynoe`
+- Tom O'Mara — upper district 58 — slug `tom-o-mara`
+- Tony Palumbo — upper district 1 — slug `tony-palumbo`
+- Zellnor Myrie — upper district 20 — slug `zellnor-myrie`
+
+## Matches (for spot checks)
+
+- Al Taylor (lower, district 71): Friends of Al Taylor (414251)
+- Alex Bores (lower, district 73): ALEX BORES 2026 (445946); Alex Bores for New York (308704)
+- Alexis Weik (upper, district 8): ReElect Senator Alexis Weik (506750)
+- Alicia Hyndman (lower, district 29): Friends Of Alicia Hyndman (5910)
+- Amanda Septimo (lower, district 84): Friends Of Amanda Septimo (21816)
+- Amy Paulin (lower, district 88): Friends Of Amy Paulin (1527)
+- Andrea Stewart-Cousins (upper, district 35): Friends of Andrea Stewart-Cousins (414606); Friends Of Andrea Stewart-Cousins (7493)
+- Andrew Gounardes (upper, district 26): Andrew Gounardes For State Senate (382355); Andrew Gounardes for State Senate 2026 (456326)
+- Andrew Lanza (upper, district 24): Andrew Lanza for Staten Island (15204); ANDREW LANZA FOR STATEN ISLAND (591155)
+- Andrew Molitor (lower, district 150): Friends of Andrew Molitor (414413); Friends of Andrew Molitor (506941)
+- Angelo Morinello (lower, district 145): Judge Angelo Morinello for Assembly (414436)
+- Anna Kelles (lower, district 125): Anna Kelles For NY (414295)
+- April Baskin (upper, district 63): Friends of April Baskin 2026 (445957); Friends of April Baskin 2026 (414556)
+- Ari Brown (lower, district 20): Eric Ari Brown For Assembly (382266); Eric Ari Brown for Assembly 2026 (456206)
+- Aron Wieder (lower, district 97): Friends Of Aron B. Wieder (2371)
+- Bill Conrad (lower, district 140): Friends Of Bill Conrad (21932)
+- Bill Weber (upper, district 38): Friends of Bill Weber for Senate (361135); Bill Weber for Senate 2026 (456053)
+- Brian Kavanagh (upper, district 27): Brian Kavanagh for Senate (371418); Brian Kavanagh for New York (496650)
+- Brian Maher (lower, district 101): Friends of Brian Maher for Assembly (549068); Friends Of Brian Maher (5847)
+- Brian Manktelow (lower, district 130): Friends of Brian Manktelow (414633)
+- Brian Miller (lower, district 122): Brian Miller for Assembly (506871); Brian Miller for Assembly (414498)
+- Carl Heastie (lower, district 83): Friends Of Carl E Heastie (18525)
+- Carrie Woerner (lower, district 113): Committee to Re-Elect Carrie Woerner (371981)
+- Chantel Jackson (lower, district 79): Chantel Jackson For Ny (4878)
+- Charles Fall (lower, district 61): Charles Fall For NY (1038)
+- Chris Burdick (lower, district 93): Chris Burdick For Assembly (2782)
+- Chris Ryan (upper, district 50): Chris Ryan for CNY (403928); Chris Ryan for CNY 26 (445987)
+- Chris Tague (lower, district 102): Friends of Chris Tague (414335); Friends of Chris Tague 2026 (527663)
+- Deborah Glick (lower, district 66): Friends of Deborah Glick (371920)
+- Demond Meeks (lower, district 137): Friends of Demond Meeks (372073)
+- Didi Barrett (lower, district 106): Friends Of Didi Barrett For Assembly (21051)
+- Donna Lupardo (lower, district 123): Friends Of Donna Lupardo (5015)
+- Ed Ra (lower, district 19): Friends of Ed Ra (414553)
+- Eddie Gibbs (lower, district 68): Friends of Eddie Gibbs (528203)
+- Emily Gallagher (lower, district 50): Emily Gallagher for the Fighting 50th (445873)
+- Erik Dilan (lower, district 54): Friends of Erik M. Dilan (308895)
+- Gabriella Romero (lower, district 109): Friends of Gabriella Romero (496517)
+- Gary Pretlow (lower, district 89): Friends Of James Gary Pretlow (19923)
+- George Alvarez (lower, district 78): George Alvarez for NY 2026 (456157); George Alvarez for NY (382267)
+- Grace Lee (lower, district 65): Grace Lee for New York (319624)
+- Gustavo Rivera (upper, district 33): Gustavo Rivera for State Senate 2026 (506847); Gustavo Rivera for State Senate (382418)
+- Harry Bronson (lower, district 138): Friends Of Harry Bronson (11667)
+- Jake Ashby (upper, district 43): Friends of Jake Ashby 2024 (360909); Friends of Jake Ashby 2026 (506864)
+- Jake Blumencranz (lower, district 15): Friends of Jake Blumencranz (404136)
+- Jamaal Bailey (upper, district 36): Friends Of Jamaal T. Bailey (14797)
+- Jeff Gallahan (lower, district 131): Friends Of Jeff Gallahan (8465)
+- Jeffrey Dinowitz (lower, district 81): Assemblyman Jeffrey Dinowitz 2024 (309170); Assemblyman Jeffrey Dinowitz 2026 (456111)
+- Jen Lunsford (lower, district 135): Friends Of Jen Lunsford (9728)
+- Jenifer Rajkumar (lower, district 38): Jenifer Rajkumar For New York (9643)
+- Jeremy Zellner (upper, district 61): Friends of Jeremy Zellner (580615)
+- Jodi Giglio (lower, district 2): Friends of Jodi Giglio (403925)
+- Joe DeStefano (lower, district 3): Friends of Joe DeStefano (414194)
+- Joe Griffo (upper, district 53): Friends of Joe Griffo (496610)
+- Joe Sempolinski (lower, district 148): Joe Sempolinski for Assembly 2026 (506850)
+- John Lemondes (lower, district 126): Friends of John Lemondes 2024 (309013); Friends of John Lemondes (528391)
+- John Liu (upper, district 16): John Liu New York 2024 (382183)
+- John Mikulin (lower, district 17): Friends of John Mikulin (414388)
+- Jon Rivera (lower, district 149): Friends Of Jon Rivera (12299); Jon Rivera for State Senate (569429)
+- Jonathan Jacobson (lower, district 104): Jonathan Jacobson For Assembly (11937)
+- Judy Griffin (lower, district 21): Friends of Judy Griffin 2024 (414548)
+- Kalman Yeger (lower, district 41): Kalman Yeger NY (414707)
+- Karen McMahon (lower, district 146): Friends Of Karen Mcmahon (22162); Friends of Karen McMahon (591044)
+- Karines Reyes (lower, district 87): Friends Of Karines Reyes (18659)
+- Keith Brown (lower, district 12): Friends of Keith Brown 2026 (506859); Friends of Keith Brown 2024 (414396)
+- Ken Blankenbush (lower, district 117): Friends of Ken Blankenbush (8209)
+- Landon Dais (lower, district 77): Landon Dais for NY (414350)
+- Latrice Walker (lower, district 55): Re-Elect Assembly Member Latrice Walker (2074)
+- Leroy Comrie (upper, district 14): New Yorkers For Leroy Comrie (483)
+- Linda Rosenthal (lower, district 67): Linda Rosenthal For Assembly (15759)
+- Manny De Los Santos (lower, district 72): Friends Of Manny De Los Santos (6074)
+- Marianne Buttenschon (lower, district 119): Friends Of Marianne Buttenschon (12274)
+- Mario Mattera (upper, district 2): Friends of Mario Mattera (13467)
+- Maritza Davila (lower, district 53): Maritza Davila For Assembly (19997)
+- Mary Beth Walsh (lower, district 112): Mary Beth Walsh for NY (350460)
+- Matt Simpson (lower, district 114): Friends of Matt Simpson (21930)
+- Matt Slater (lower, district 94): Friends of Matt Slater 2026 (456155)
+- Micah Lasher (lower, district 69): Friends of Micah Lasher (496527); Micah Lasher for Assembly (414290)
+- Michael Durso (lower, district 9): Friends of Michael Durso (13466)
+- Michaelle Solages (lower, district 22): Friends Of Michaelle Solages (15412)
+- Nader Sayegh (lower, district 90): Friends of Nader Sayegh (414597); Friends of Nader Sayegh (445930)
+- Nikki Lucas (lower, district 60): Friends of Nikki Lucas (216495)
+- Noah Burroughs (lower, district 18): Friends of Noah Burroughs (414542); Friends of Noah Burroughs 2026 (580678)
+- Pam Helming (upper, district 54): Pam Helming For Senate (414323)
+- Pamela Hunter (lower, district 128): Pamela Hunter Of Nys Assembly (6274)
+- Pat Chludzinski (lower, district 143): Friends of Pat Chludzinski (456195)
+- Patricia Canzoneri-Fitzpatrick (upper, district 9): Friends of Patricia Canzoneri-Fitzpatrick (456194)
+- Paula Kay (lower, district 100): Paula Kay For Assembly (528004)
+- Pete Harckham (upper, district 40): Pete Harckham for NY (308666); Pete Harckham for NY 26 (445743)
+- Peter Oberacker (upper, district 51): Friends of Peter Oberacker 2026 (506856); Friends of Peter Oberacker (414519)
+- Phil Ramos (lower, district 6): Committee to Re-elect Phil Ramos (414381)
+- Rachel May (upper, district 48): Friends of Rachel May 2024 (308921); Friends of Rachel May 2026 (445982)
+- Rebecca Seawright (lower, district 76): Friends Of Rebecca Seawright (2674)
+- Robert Carroll (lower, district 44): Friends Of Robert Carroll (8345)
+- Robert Smullen (lower, district 118): Friends of Robert Smullen 2026 (527997)
+- Ron Kim (lower, district 40): Ron Kim 2024 (382938); Ron Kim 2026 (456117)
+- Sam Berger (lower, district 27): Sam Berger for Assembly (456162)
+- Sam Pirozzolo (lower, district 63): Sam Pirozzolo for Assembly (308691); Sam Pirozzolo For Assembly 2026 (456199)
+- Sam Sutton (upper, district 22): Sam Sutton for NYS Senate (517207)
+- Samra Brouk (upper, district 55): Samra Brouk for State Senate (360789); Samra Brouk for State Senate (456325)
+- Sarah Clark (lower, district 136): Sarah Clark for Assembly (8125)
+- Scott Bendett (lower, district 107): Friends of Scott Bendett (361008); Friends of Scott Bendett 2026 (496649)
+- Scott Gray (lower, district 116): Friends of Scott Gray (217231)
+- Shelley Mayer (upper, district 37): Shelley Mayer for NY (445903)
+- Stacey Pheffer Amato (lower, district 23): Stacey Pheffer Amato for Assembly (382472)
+- Steve Chan (upper, district 17): Steve Chan for NY Senate (414540)
+- Steve Otis (lower, district 91): Friends Of Steve Otis (14718)
+- Steve Rhoads (upper, district 5): Steve Rhoads for Senate 2026 (445867)
+- Steve Stern (lower, district 10): Friends of Steve Stern 2024 (414578); Friends of Steve Stern (538532)
+- Toby Stavisky (upper, district 11): Friends of Toby Stavisky 2024 (371929); Friends of Toby Stavisky 2026 (445875)
+- Will Barclay (lower, district 120): Friends Of Will Barclay (11359)
+- William Colton (lower, district 47): Friends of Bill Colton 24 (414294); Friends of Bill Colton 26 (591116)
