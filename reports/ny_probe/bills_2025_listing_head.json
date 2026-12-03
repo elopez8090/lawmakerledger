@@ -1,0 +1,422 @@
+{
+ "note": "",
+ "data": {
+  "success": true,
+  "message": "",
+  "responseType": "bill-info list",
+  "total": 25552,
+  "offsetStart": 1,
+  "offsetEnd": 200,
+  "limit": 200,
+  "first_items": [
+   {
+    "basePrintNo": "S3485",
+    "session": 2025,
+    "basePrintNoStr": "S3485-2025",
+    "printNo": "S3485B",
+    "billType": {
+     "chamber": "SENATE",
+     "desc": "Senate",
+     "resolution": false
+    },
+    "title": "Relates to prescription drug formulary coverage for interchangeable biologics and biosimilars",
+    "activeVersion": "B",
+    "year": 2026,
+    "publishedDateTime": "2025-01-27T15:54:29.528648",
+    "substitutedBy": null,
+    "sponsor": {
+     "member": {
+      "memberId": 1497,
+      "chamber": "SENATE",
+      "incumbent": true,
+      "fullName": "Michelle Hinchey",
+      "shortName": "HINCHEY",
+      "imgName": "1314_Michelle_Hinchey.jpg",
+      "sessionMemberId": 2358,
+      "sessionYear": 2025,
+      "districtCode": 41,
+      "alternate": false
+     },
+     "budget": false,
+     "rules": false,
+     "redistricting": false
+    },
+    "reprintOf": null,
+    "summary": "Relates to prescription drug formulary coverage for interchangeable biologics and biosimilars.",
+    "signed": false,
+    "adopted": false,
+    "vetoed": false,
+    "status": {
+     "statusType": "IN_SENATE_COMM",
+     "statusDesc": "In Senate Committee",
+     "actionDate": "2026-12-02",
+     "committeeName": "Insurance",
+     "billCalNo": null
+    },
+    "milestones": {
+     "items": [
+      {
+       "statusType": "IN_SENATE_COMM",
+       "statusDesc": "In Senate Committee",
+       "actionDate": "2026-12-02",
+       "committeeName": "Insurance",
+       "billCalNo": null
+      }
+     ],
+     "size": 1
+    },
+    "actions": {
+     "items": [
+      {
+       "billId": {
+        "basePrintNo": "S3485",
+        "session": 2025,
+        "basePrintNoStr": "S3485-2025",
+        "printNo": "S3485",
+        "version": ""
+       },
+       "date": "2025-01-27",
+       "chamber": "SENATE",
+       "sequenceNo": 1,
+       "text": "REFERRED TO INSURANCE"
+      },
+      {
+       "billId": {
+        "basePrintNo": "S3485",
+        "session": 2025,
+        "basePrintNoStr": "S3485-2025",
+        "printNo": "S3485",
+        "version": ""
+       },
+       "date": "2025-06-04",
+       "chamber": "SENATE",
+       "sequenceNo": 2,
+       "text": "AMEND AND RECOMMIT TO INSURANCE"
+      },
+      {
+       "billId": {
+        "basePrintNo": "S3485",
+        "session": 2025,
+        "basePrintNoStr": "S3485-2025",
+        "printNo": "S3485A",
+        "version": "A"
+       },
+       "date": "2025-06-04",
+       "chamber": "SENATE",
+       "sequenceNo": 3,
+       "text": "PRINT NUMBER 3485A"
+      },
+      {
+       "billId": {
+        "basePrintNo": "S3485",
+        "session": 2025,
+        "basePrintNoStr": "S3485-2025",
+        "printNo": "S3485A",
+        "version": "A"
+       },
+       "date": "2026-01-07",
+       "chamber": "SENATE",
+       "sequenceNo": 4,
+       "text": "REFERRED TO INSURANCE"
+      },
+      {
+       "billId": {
+        "basePrintNo": "S3485",
+        "session": 2025,
+        "basePrintNoStr": "S3485-2025",
+        "printNo": "S3485A",
+        "version": "A"
+       },
+       "date": "2026-12-02",
+       "chamber": "SENATE",
+       "sequenceNo": 5,
+       "text": "AMEND AND RECOMMIT TO INSURANCE"
+      },
+      {
+       "billId": {
+        "basePrintNo": "S3485",
+        "session": 2025,
+        "basePrintNoStr": "S3485-2025",
+        "printNo": "S3485B",
+        "version": "B"
+       },
+       "date": "2026-12-02",
+       "chamber": "SENATE",
+       "sequenceNo": 6,
+       "text": "PRINT NUMBER 3485B"
+      }
+     ],
+     "size": 6
+    },
+    "publishStatusMap": {
+     "items": {
+      "": {
+       "version": "",
+       "published": true,
+       "effectDateTime": "2025-01-27T15:54:29.528648"
+      },
+      "A": {
+       "version": "A",
+       "published": true,
+       "effectDateTime": "2025-06-04T00:00"
+      },
+      "B": {
+       "version": "B",
+       "published": true,
+       "effectDateTime": "2026-12-02T00:00"
+      }
+     },
+     "size": 3
+    },
+    "programInfo": null
+   },
+   {
+    "basePrintNo": "A5061",
+    "session": 2025,
+    "basePrintNoStr": "A5061-2025",
+    "printNo": "A5061A",
+    "billType": {
+     "chamber": "ASSEMBLY",
+     "desc": "Assembly",
+     "resolution": false
+    },
+    "title": "Allows county political organizations to reorganize once results of primary elections are certified",
+    "activeVersion": "A",
+    "year": 2026,
+    "publishedDateTime": "2025-02-11T13:00:51.641596",
+    "substitutedBy": null,
+    "sponsor": {
+     "member": {
+      "memberId": 1259,
+      "chamber": "ASSEMBLY",
+      "incumbent": true,
+      "fullName": "Jonathan Jacobson",
+      "shortName": "JACOBSON",
+      "imgName": "no_image.jpg",
+      "sessionMemberId": 2484,
+      "sessionYear": 2025,
+      "districtCode": 104,
+      "alternate": false
+     },
+     "budget": false,
+     "rules": false,
+     "redistricting": false
+    },
+    "reprintOf": null,
+    "summary": "Allows county political organizations to reorganize once results of a primary election are certified.",
+    "signed": false,
+    "adopted": false,
+    "vetoed": false,
+    "status": {
+     "statusType": "IN_ASSEMBLY_COMM",
+     "statusDesc": "In Assembly Committee",
+     "actionDate": "2026-11-25",
+     "committeeName": "Election Law",
+     "billCalNo": null
+    },
+    "milestones": {
+     "items": [
+      {
+       "statusType": "IN_ASSEMBLY_COMM",
+       "statusDesc": "In Assembly Committee",
+       "actionDate": "2026-11-25",
+       "committeeName": "Election Law",
+       "billCalNo": null
+      }
+     ],
+     "size": 1
+    },
+    "actions": {
+     "items": [
+      {
+       "billId": {
+        "basePrintNo": "A5061",
+        "session": 2025,
+        "basePrintNoStr": "A5061-2025",
+        "printNo": "A5061",
+        "version": ""
+       },
+       "date": "2025-02-11",
+       "chamber": "ASSEMBLY",
+       "sequenceNo": 1,
+       "text": "REFERRED TO ELECTION LAW"
+      },
+      {
+       "billId": {
+        "basePrintNo": "A5061",
+        "session": 2025,
+        "basePrintNoStr": "A5061-2025",
+        "printNo": "A5061",
+        "version": ""
+       },
+       "date": "2026-01-07",
+       "chamber": "ASSEMBLY",
+       "sequenceNo": 2,
+       "text": "REFERRED TO ELECTION LAW"
+      },
+      {
+       "billId": {
+        "basePrintNo": "A5061",
+        "session": 2025,
+        "basePrintNoStr": "A5061-2025",
+        "printNo": "A5061",
+        "version": ""
+       },
+       "date": "2026-11-25",
+       "chamber": "ASSEMBLY",
+       "sequenceNo": 3,
+       "text": "AMEND (T) AND RECOMMIT TO ELECTION LAW"
+      },
+      {
+       "billId": {
+        "basePrintNo": "A5061",
+        "session": 2025,
+        "basePrintNoStr": "A5061-2025",
+        "printNo": "A5061A",
+        "version": "A"
+       },
+       "date": "2026-11-25",
+       "chamber": "ASSEMBLY",
+       "sequenceNo": 4,
+       "text": "PRINT NUMBER 5061A"
+      }
+     ],
+     "size": 4
+    },
+    "publishStatusMap": {
+     "items": {
+      "": {
+       "version": "",
+       "published": true,
+       "effectDateTime": "2025-02-11T13:47:58.540891"
+      },
+      "A": {
+       "version": "A",
+       "published": true,
+       "effectDateTime": "2026-11-25T00:00"
+      }
+     },
+     "size": 2
+    },
+    "programInfo": null
+   },
+   {
+    "basePrintNo": "A11334",
+    "session": 2025,
+    "basePrintNoStr": "A11334-2025",
+    "printNo": "A11334A",
+    "billType": {
+     "chamber": "ASSEMBLY",
+     "desc": "Assembly",
+     "resolution": false
+    },
+    "title": "Expands collaborative drug therapy management by pharmacists",
+    "activeVersion": "A",
+    "year": 2026,
+    "publishedDateTime": "2026-05-11T12:51:53.766045",
+    "substitutedBy": null,
+    "sponsor": {
+     "member": {
+      "memberId": 662,
+      "chamber": "ASSEMBLY",
+      "incumbent": true,
+      "fullName": "John T. McDonald III",
+      "shortName": "MCDONALD",
+      "imgName": "662_john_t._mcdonald_iii.jpg",
+      "sessionMemberId": 2488,
+      "sessionYear": 2025,
+      "districtCode": 108,
+      "alternate": false
+     },
+     "budget": false,
+     "rules": true,
+     "redistricting": false
+    },
+    "reprintOf": null,
+    "summary": "Expands collaborative drug therapy management by pharmacists; makes permanent certain provisions relating to authorizing pharmacists to perform collaborative drug therapy management with physicians in certain settings.",
+    "signed": false,
+    "adopted": false,
+    "vetoed": false,
+    "status": {
+     "statusType": "IN_ASSEMBLY_COMM",
+     "statusDesc": "In Assembly Committee",
+     "actionDate": "2026-11-25",
+     "committeeName": "Higher Education",
+     "billCalNo": null
+    },
+    "milestones": {
+     "items": [
+      {
+       "statusType": "IN_ASSEMBLY_COMM",
+       "statusDesc": "In Assembly Committee",
+       "actionDate": "2026-11-25",
+       "committeeName": "Higher Education",
+       "billCalNo": null
+      }
+     ],
+     "size": 1
+    },
+    "actions": {
+     "items": [
+      {
+       "billId": {
+        "basePrintNo": "A11334",
+        "session": 2025,
+        "basePrintNoStr": "A11334-2025",
+        "printNo": "A11334",
+        "version": ""
+       },
+       "date": "2026-05-11",
+       "chamber": "ASSEMBLY",
+       "sequenceNo": 1,
+       "text": "REFERRED TO HIGHER EDUCATION"
+      },
+      {
+       "billId": {
+        "basePrintNo": "A11334",
+        "session": 2025,
+        "basePrintNoStr": "A11334-2025",
+        "printNo": "A11334",
+        "version": ""
+       },
+       "date": "2026-11-25",
+       "chamber": "ASSEMBLY",
+       "sequenceNo": 2,
+       "text": "AMEND AND RECOMMIT TO HIGHER EDUCATION"
+      },
+      {
+       "billId": {
+        "basePrintNo": "A11334",
+        "session": 2025,
+        "basePrintNoStr": "A11334-2025",
+        "printNo": "A11334A",
+        "version": "A"
+       },
+       "date": "2026-11-25",
+       "chamber": "ASSEMBLY",
+       "sequenceNo": 3,
+       "text": "PRINT NUMBER 11334A"
+      }
+     ],
+     "size": 3
+    },
+    "publishStatusMap": {
+     "items": {
+      "": {
+       "version": "",
+       "published": true,
+       "effectDateTime": "2026-05-11T13:27:32.129166"
+      },
+      "A": {
+       "version": "A",
+       "published": true,
+       "effectDateTime": "2026-11-25T00:00"
+      }
+     },
+     "size": 2
+    },
+    "programInfo": null
+   }
+  ]
+ }
+}

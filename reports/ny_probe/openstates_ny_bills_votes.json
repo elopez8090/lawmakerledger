@@ -1,0 +1,278 @@
+{
+ "note": "",
+ "data": {
+  "pagination": {
+   "per_page": 5,
+   "page": 1,
+   "max_page": 1463,
+   "total_items": 7314
+  },
+  "bills": [
+   {
+    "identifier": "A 11334",
+    "from_organization": "Assembly",
+    "votes": []
+   },
+   {
+    "identifier": "A 5061",
+    "from_organization": "Assembly",
+    "votes": []
+   },
+   {
+    "identifier": "S 9408",
+    "from_organization": "Senate",
+    "votes": [
+     {
+      "org": "Senate",
+      "motion": "Floor Vote - Version: A",
+      "date": "2026-06-01",
+      "counts": [
+       {
+        "option": "yes",
+        "value": 57
+       },
+       {
+        "option": "no",
+        "value": 3
+       },
+       {
+        "option": "excused",
+        "value": 2
+       },
+       {
+        "option": "absent",
+        "value": 1
+       },
+       {
+        "option": "other",
+        "value": 0
+       }
+      ],
+      "n_person_votes": 63,
+      "sample_person_votes": [
+       {
+        "id": "b43d5f40-b5ed-4a69-abfb-3cee477fc950",
+        "option": "yes",
+        "voter_name": "Joseph P. Addabbo Jr.",
+        "voter": {
+         "id": "ocd-person/f3a41618-3c28-4bab-9a56-ef49c9cafcec",
+         "name": "Joe Addabbo",
+         "party": "Democratic",
+         "current_role": {
+          "title": "Senator",
+          "org_classification": "upper",
+          "district": "15",
+          "division_id": "ocd-division/country:us/state:ny/sldu:15"
+         }
+        }
+       },
+       {
+        "id": "2d46e62d-e3ea-464d-aaa5-b97aabd64445",
+        "option": "yes",
+        "voter_name": "Jake Ashby",
+        "voter": {
+         "id": "ocd-person/b03d69c0-0ea1-4524-86e6-c6b20797a2eb",
+         "name": "Jake Ashby",
+         "party": "Republican/Conservative",
+         "current_role": {
+          "title": "Senator",
+          "org_classification": "upper",
+          "district": "43",
+          "division_id": "ocd-division/country:us/state:ny/sldu:43"
+         }
+        }
+       },
+       {
+        "id": "2dbc0856-53a6-4792-a274-1105a60a514f",
+        "option": "yes",
+        "voter_name": "Jamaal Bailey",
+        "voter": {
+         "id": "ocd-person/6872ad9e-fcba-426f-a9ef-b4495dba17f5",
+         "name": "Jamaal Bailey",
+         "party": "Democratic/Working Families",
+         "current_role": {
+          "title": "Senator",
+          "org_classification": "upper",
+          "district": "36",
+          "division_id": "ocd-division/country:us/state:ny/sldu:36"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "org": "Senate",
+      "motion": "Rules Vote - Version: A",
+      "date": "2026-06-01",
+      "counts": [
+       {
+        "option": "yes",
+        "value": 20
+       },
+       {
+        "option": "no",
+        "value": 0
+       },
+       {
+        "option": "excused",
+        "value": 1
+       },
+       {
+        "option": "absent",
+        "value": 0
+       },
+       {
+        "option": "other",
+        "value": 0
+       }
+      ],
+      "n_person_votes": 21,
+      "sample_person_votes": [
+       {
+        "id": "607f52a2-4161-4273-a8a1-735a00a69a13",
+        "option": "yes",
+        "voter_name": "Joseph P. Addabbo Jr.",
+        "voter": {
+         "id": "ocd-person/f3a41618-3c28-4bab-9a56-ef49c9cafcec",
+         "name": "Joe Addabbo",
+         "party": "Democratic",
+         "current_role": {
+          "title": "Senator",
+          "org_classification": "upper",
+          "district": "15",
+          "division_id": "ocd-division/country:us/state:ny/sldu:15"
+         }
+        }
+       },
+       {
+        "id": "6cce96d9-bc48-4d73-95a5-136b91064041",
+        "option": "yes",
+        "voter_name": "Jamaal Bailey",
+        "voter": {
+         "id": "ocd-person/6872ad9e-fcba-426f-a9ef-b4495dba17f5",
+         "name": "Jamaal Bailey",
+         "party": "Democratic/Working Families",
+         "current_role": {
+          "title": "Senator",
+          "org_classification": "upper",
+          "district": "36",
+          "division_id": "ocd-division/country:us/state:ny/sldu:36"
+         }
+        }
+       },
+       {
+        "id": "d8fc1251-f431-4232-9065-e6f7a60a9a2c",
+        "option": "yes",
+        "voter_name": "Leroy Comrie",
+        "voter": {
+         "id": "ocd-person/dbc5723f-2fad-4c3e-b051-5ea05706340f",
+         "name": "Leroy Comrie",
+         "party": "Democratic",
+         "current_role": {
+          "title": "Senator",
+          "org_classification": "upper",
+          "district": "14",
+          "division_id": "ocd-division/country:us/state:ny/sldu:14"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "org": "Assembly",
+      "motion": "Assembly Vote",
+      "date": "2026-06-02T00:00:00-04:00",
+      "counts": [
+       {
+        "option": "yes",
+        "value": 140
+       },
+       {
+        "option": "no",
+        "value": 0
+       },
+       {
+        "option": "absent",
+        "value": 0
+       },
+       {
+        "option": "excused",
+        "value": 10
+       },
+       {
+        "option": "not voting",
+        "value": 0
+       },
+       {
+        "option": "other",
+        "value": 0
+       }
+      ],
+      "n_person_votes": 150,
+      "sample_person_votes": [
+       {
+        "id": "7ac0da0d-2dbd-45e1-aade-db2f076d0000",
+        "option": "yes",
+        "voter_name": "Alvarez",
+        "voter": {
+         "id": "ocd-person/722e778a-7824-49fb-bb44-ba1da8bab675",
+         "name": "George Alvarez",
+         "party": "Democratic",
+         "current_role": {
+          "title": "Assembly Member",
+          "org_classification": "lower",
+          "district": "78",
+          "division_id": "ocd-division/country:us/state:ny/sldl:78"
+         }
+        }
+       },
+       {
+        "id": "ba4e17f7-1185-4d9c-86e2-b8fb2fe98100",
+        "option": "yes",
+        "voter_name": "Carroll P",
+        "voter": {
+         "id": "ocd-person/04a87708-f68c-43ca-b892-fc987f4deb5a",
+         "name": "Pat Carroll",
+         "party": "Democratic/Working Families",
+         "current_role": {
+          "title": "Assembly Member",
+          "org_classification": "lower",
+          "district": "96",
+          "division_id": "ocd-division/country:us/state:ny/sldl:96"
+         }
+        }
+       },
+       {
+        "id": "4c9eaa07-3d04-437f-affa-c51e20282732",
+        "option": "yes",
+        "voter_name": "Friend",
+        "voter": {
+         "id": "ocd-person/a73679bf-ac98-4319-95b8-d226bc9aba77",
+         "name": "Chris Friend",
+         "party": "Republican",
+         "current_role": {
+          "title": "Assembly Member",
+          "org_classification": "lower",
+          "district": "124",
+          "division_id": "ocd-division/country:us/state:ny/sldl:124"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "identifier": "S 10748",
+    "from_organization": "Senate",
+    "votes": []
+   },
+   {
+    "identifier": "S 10747",
+    "from_organization": "Senate",
+    "votes": []
+   }
+  ],
+  "error": null
+ }
+}
