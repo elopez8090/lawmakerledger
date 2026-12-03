@@ -16,6 +16,7 @@ Matching a statement to a legislator (never guessed):
 Outputs: pipeline/cache/fds_ny.json (raw listing, committed; reused on code pushes or if
 the site is down), site/src/data/disclosures/ny.json, reports/ny_disclosures_review.md
 """
+import calendar
 import csv
 import html
 import json
@@ -156,7 +157,7 @@ def main():
     raw = None
     try:
         if os.path.exists(CACHE):
-            age_days = (time.time() - time.mktime(time.strptime(json.load(open(CACHE))["fetched_at"], "%Y-%m-%dT%H:%M:%SZ"))) / 86400
+            age_days = (time.time() - calendar.timegm(time.strptime(json.load(open(CACHE))["fetched_at"], "%Y-%m-%dT%H:%M:%SZ"))) / 86400
             if "--no-fetch" in sys.argv or ("--force" not in sys.argv and age_days < 7):
                 raise RuntimeError(f"saved copy is {age_days:.1f} days old; statements are filed once a year")
         raw = fetch()
@@ -173,7 +174,8 @@ def main():
     people = {}
     for lid, items in by_leg.items():
         items = sorted(items, key=lambda s: (-s["year"], s["url"]))
-        people[lid] = [{"year": s["year"], "url": s["url"], "label": s["label"], "chamber": s["chamber"]} for s in items]
+        people[lid] = [{"year": s["year"], "url": s["url"], "chamber": s["chamber"],
+                        "amended": "amend" in (s["name"] + " " + s["label"]).lower()} for s in items]
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({"state": "ny", "source": raw["source"], "fetched_at": raw["fetched_at"], "people": people},
               open(OUT, "w"), separators=(",", ":"), ensure_ascii=False)

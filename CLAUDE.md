@@ -26,6 +26,11 @@ data.ny.gov (NY Board of Elections, Socrata: transactions e9ss-239a, filers 7x2g
       (cache pipeline/cache/money_ny.json in Actions cache; --no-fetch on code pushes; links legislators to committees by
        exact name rules only; unmatched → reports/ny_committee_review.md; manual links in pipeline/overrides/ny_committees.csv
        with columns legislator_slug,filer_id,action,note)
+ethics.ny.gov (COELIG "Financial Disclosure Statements of Elected Officials", filtered by chamber + year)
+   └─ pipeline/fetch_disclosures.py → site/src/data/disclosures/ny.json (LINKS ONLY to official statement PDFs, 2012-2025)
+      (re-crawls weekly, else reuses committed pipeline/cache/fds_ny.json; site returns 429 if hit fast -> retries;
+       match = full last name + first name/nickname; fixes in pipeline/overrides/ny_disclosures.csv (legislator_slug,url,action,note);
+       review list reports/ny_disclosures_review.md; new year = add its filter ID to YEARS (auto-discovered too))
    └─ pipeline/fetch_events.py → pipeline/cache/events_raw.json (committed nightly) + site/src/data/events.json
       (links events to committees/people by exact ID or exact committee name only; reuses cache if the API fails;
        on code pushes it reuses the cache instead of refetching)
@@ -67,6 +72,6 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
    - Bills, Senate votes, Senate committee agendas + calendars: NY Senate Open Legislation API (free key; 10 req/s, 4 concurrent; /api/3). Needs secret NY_OPENLEG_API_KEY.
    - VOTES: Open Leg has Senate votes only. Open States has BOTH chambers (Assembly roll calls with all 150 voters linked to ocd-person IDs, sourced to nyassembly.gov) -> we use Open States for bills, sponsors and votes (pipeline/fetch_bills.py). 2025-26 session = 25,552 bills. Fetch walks bills by updated_at with a saved full-precision cursor (220 pages/night), then checks held count vs API total and re-walks if short (paging by first_action date skipped bills: 4,000 fetched -> 2,830 unique). Cache in GitHub Actions cache (not git). Spot-checked 2026-12-02: Senate A1191 40-20 and Assembly S1327 100-39 match official records.
    - Campaign finance: NYS Board of Elections bulk CSV (publicreporting.elections.ny.gov) / data.ny.gov dataset e9ss-239a; filer file Commcand.zip maps filer IDs. Known: CSV totals sometimes differ from the BOE website summaries.
-   - Financial disclosures: ethics.ny.gov posts legislators' annual statements, 2012-2025, one page per person per year (~3,000). Format to test (PDF scans?).
+   - Financial disclosures LIVE (2026-12-03): links only. Tested 24 statements: ~all are image scans (~20 pages, no text layer, empty form fields; 2 had poor OCR). So NO figures are extracted (would need OCR of ~55k pages + human checks). 2,959 statements; all 212 linked; 10 name variants/typos fixed by hand (e.g. 'Sempolinski, Joesph', 'Novakhov, Michael' for Misha). State site gaps: Senate 2021-2022 mostly missing, 2023 partial.
    - Money LIVE (2026-12-03): 2026 cycle (2025-2026). Committees count if own-committee type with 2025-26 money AND (BOE official candidate->committee link in pipeline/overrides/ny_committees.csv, copied from publicreporting.elections.ny.gov Candidate search 'Disclosure Reported By' -- needs a real browser, site errors intermittently -- plus PCFB matching-funds payment notices (pcfb.ny.gov PDFs list candidate/office/district/filer ID; pipeline/probe_pcfb.py); or first+last name in committee name). Surname-only rule REMOVED (it attached e.g. 'Judy Kim for Supreme Court' to Ron Kim). Shared party/multi-candidate committees (IDC, DSA For The Many, Get Organized Bk, county GOP...) excluded. Gounardes $432,515.10 matches raw data. Changing overrides forces a refetch on push.
 3. Bills and votes for that state via Open States API (key needed).

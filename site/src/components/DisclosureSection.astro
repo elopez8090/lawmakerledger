@@ -27,12 +27,16 @@ const updated = d.fetchedAt ? new Date(d.fetchedAt).toLocaleDateString('en-US', 
     <ul class="fds-list">
       {years.map((y) => (
         <li>
-          {byYear.get(y).map((it, i) => (
-            <a class="fds-chip" href={it.url} rel="nofollow noopener">
-              <span class="fds-year">{y}</span>
-              <span class="fds-kind">{byYear.get(y).length > 1 ? `Statement, part ${i + 1}` : 'Statement'} (PDF)</span>
-            </a>
-          ))}
+          {(() => {
+            const list = byYear.get(y);
+            const originals = list.filter((it) => !it.amended);
+            return list.map((it) => (
+              <a class="fds-chip" href={it.url} rel="nofollow noopener">
+                <span class="fds-year">{y}</span>
+                <span class="fds-kind">{it.amended ? 'Amended statement' : originals.length > 1 ? `Statement, part ${originals.indexOf(it) + 1}` : 'Statement'} (PDF)</span>
+              </a>
+            ));
+          })()}
         </li>
       ))}
     </ul>
