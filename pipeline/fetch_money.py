@@ -113,7 +113,8 @@ REVERSE_NICK["chris"] |= {"christine", "christina"}
 
 def first_names(given):
     g = unicodedata.normalize("NFKD", (given or "").split()[0] if given else "").encode("ascii", "ignore").decode().lower()
-    return {g, *NICKNAMES.get(g, []), *REVERSE_NICK.get(g, set())} - {""}
+    short_forms = {n for n, fulls in REVERSE_NICK.items() if g in fulls}   # e.g. david -> dave
+    return {g, *NICKNAMES.get(g, []), *REVERSE_NICK.get(g, set()), *short_forms} - {""}
 
 
 def in_list(ids):
@@ -124,6 +125,14 @@ def chunks(seq, n=150):
     seq = list(seq)
     for i in range(0, len(seq), n):
         yield seq[i:i + n]
+
+
+def overrides_sha():
+    import hashlib
+    if not os.path.exists(OVERRIDES):
+        return ""
+    with open(OVERRIDES, "rb") as fh:
+        return hashlib.sha256(fh.read()).hexdigest()
 
 
 def load_overrides():
@@ -219,6 +228,16 @@ def fetch():
                           where="compliance_type_desc='CANDIDATE' AND filer_type_desc='State' AND filer_status='ACTIVE' "
                                 "AND office_desc in('State Senator','Member of Assembly')")
     by_leg, review = match_committees(legislators, committees, candidates)
+    # Hand-added links (overrides) only count if they are the candidate's own committee type
+    # and raised money this cycle, the same tests every automatic match passes.
+    eligible = {c["filer_id"] for c in committees}
+    for leg_id in list(by_leg):
+        dropped = [f for f in by_leg[leg_id] if f not in eligible]
+        if dropped:
+            print(f"  skipped linked filers with no own-committee money this cycle: {dropped}", flush=True)
+        by_leg[leg_id] = [f for f in by_leg[leg_id] if f in eligible]
+        if not by_leg[leg_id]:
+            del by_leg[leg_id]
     matched = sorted({f for fs in by_leg.values() for f in fs})
     print(f"matched {len(matched)} committees to {len(by_leg)} of {len(legislators)} legislators; "
           f"{len(review)} committees need review", flush=True)
@@ -369,8 +388,13 @@ def main():
     raw_all = None
     try:
         if "--no-fetch" in sys.argv and os.path.exists(CACHE):
-            raise RuntimeError("--no-fetch: reusing the saved copy")
+            with open(CACHE) as fh:
+                saved = json.load(fh).get("overrides_sha")
+            if saved == overrides_sha():
+                raise RuntimeError("--no-fetch: reusing the saved copy")
+            print("Hand-checked links changed since the saved copy; fetching again.", flush=True)
         raw_all = fetch()
+        raw_all["overrides_sha"] = overrides_sha()
         os.makedirs(os.path.dirname(CACHE), exist_ok=True)
         with open(CACHE, "w") as fh:
             json.dump(raw_all, fh, separators=(",", ":"))
