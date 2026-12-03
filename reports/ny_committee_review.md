@@ -5,13 +5,12 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 ## Committees matching more than one legislator (0)
 
 
-## Legislators with no committee found (7)
+## Legislators with no committee found (6)
 
 - Dave McDonough — lower district 14 — slug `dave-mcdonough`
 - Jessica González-Rojas — lower district 34 — slug `jessica-gonzalez-rojas`
 - Vivian Cook — lower district 32 — slug `vivian-cook`
 - Erik Bottcher — upper district 47 — slug `erik-bottcher`
-- James Sanders — upper district 10 — slug `james-sanders`
 - Kevin Parker — upper district 21 — slug `kevin-parker`
 - Nathalia Fernández — upper district 34 — slug `nathalia-fernandez`
 
@@ -108,6 +107,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Jake Ashby (upper, district 43): Friends of Jake Ashby 2024 (360909); Friends of Jake Ashby 2026 (506864)
 - Jake Blumencranz (lower, district 15): Friends of Jake Blumencranz (404136)
 - Jamaal Bailey (upper, district 36): Friends Of Jamaal T. Bailey (14797)
+- James Sanders (upper, district 10): Sanders For Senate (13265)
 - James Skoufis (upper, district 42): Skoufis for Senate (308784); Skoufis for NY Senate (496616)
 - Jarett Gandolfo (lower, district 7): Gandolfo for NY (403984)
 - Jeff Gallahan (lower, district 131): Friends Of Jeff Gallahan (8465)
