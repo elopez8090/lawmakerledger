@@ -32,11 +32,19 @@ import { updatedLabel } from '../lib/data.js';
     <p><strong>Our donor policy:</strong> LawmakerLedger never names individual donors and never shows anyone's address or employer. We publish totals and patterns, and we name organizations (PACs, unions, companies and associations) exactly as campaigns reported them. Anyone who wants the full detail can look up the official filings, which we link to.</p>
     <p>For New York, figures come from the State Board of Elections' campaign finance filings, published daily on <a href="https://data.ny.gov/d/e9ss-239a">data.ny.gov</a>.</p>
     <ul>
-      <li><strong>Which committees count:</strong> the Board of Elections doesn't link committees to candidates, so we do it with strict rules. A committee counts if its name includes the legislator's first and last name, or only the last name when the legislator is the only candidate for that chamber in New York with that surname. Shared surnames go to a person for review, never to a guess. Each profile lists the committees counted, with their official filer IDs.</li>
+      <li><strong>Which committees count:</strong> only a candidate's own campaign committees that received money in the cycle, and only when an official record ties the committee to the legislator: the Board of Elections' own list of committees reporting for that candidate, or a Public Campaign Finance Board payment notice naming the candidate and committee. A committee whose name includes the legislator's first and last name also counts unless it matches more than one legislator. Shared party and multi-candidate committees are never counted toward one person. When nothing ties a committee to a legislator, we show no totals rather than a guess. Each profile lists the committees counted, with their official filer IDs.</li>
       <li><strong>Raised:</strong> money and in-kind contributions received in the election cycle (Schedules A–D). Transfers between a candidate's own committees, loans and public matching funds are not counted as contributions; matching funds are shown separately.</li>
       <li><strong>Where the money came from:</strong> contributor types as reported on the filings: individuals, small unitemized gifts, businesses, PACs, party and political committees, unions, associations, and the candidate and family.</li>
       <li><strong>From New York donors:</strong> the share of itemized contributions whose reported address is in New York.</li>
       <li><strong>Size of gifts:</strong> itemized contributions from individuals, grouped by the size of each gift.</li>
+    </ul>
+
+    <h2 id="disclosures">Financial disclosures</h2>
+    <p>New York legislators file an Annual Statement of Financial Disclosure each May covering the previous calendar year: outside jobs and income sources, businesses, investments, real estate and debts. The state's Commission on Ethics and Lobbying in Government posts them for 2012 onward.</p>
+    <ul>
+      <li><strong>What we show:</strong> a link to each official statement, by year. Most statements are scanned paper forms, so we don't copy figures out of them; reading a scan by machine could introduce errors.</li>
+      <li><strong>How we match statements to legislators:</strong> the name on the posted statement must contain the legislator's full last name and their first name (or a common short form, like Ed for Edward). A statement that could belong to more than one current legislator isn't shown until a person checks it.</li>
+      <li><strong>Gaps:</strong> some years are incomplete on the state's website (for example, few 2021-2023 Senate statements are posted). New members file their first statement the May after they take office.</li>
     </ul>
 
     <h2>How we check the data</h2>

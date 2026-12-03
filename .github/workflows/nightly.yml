@@ -64,6 +64,10 @@ jobs:
           NY_SOCRATA_APP_TOKEN: ${{ secrets.NY_SOCRATA_APP_TOKEN }}
         run: python pipeline/fetch_money.py ${{ github.event_name == 'push' && '--no-fetch' || '' }}
 
+      - name: Get financial disclosure links (New York)
+        # Statements are filed once a year, so the site is re-checked weekly; otherwise the saved list is reused.
+        run: cd pipeline && python fetch_disclosures.py ${{ github.event_name == 'push' && '--no-fetch' || '' }}
+
       - name: Save bills, votes and money for the next run
         if: always()
         uses: actions/cache/save@v4
@@ -101,4 +105,5 @@ jobs:
           git add pipeline/baseline_counts.json
           [ -f pipeline/cache/events_raw.json ] && git add pipeline/cache/events_raw.json
           [ -f reports/ny_committee_review.md ] && git add reports/ny_committee_review.md
+          [ -f pipeline/cache/fds_ny.json ] && git add pipeline/cache/fds_ny.json reports/ny_disclosures_review.md
           git diff --cached --quiet || (git commit -m "Nightly data snapshot" && git pull --rebase && git push)

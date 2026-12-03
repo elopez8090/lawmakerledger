@@ -1,0 +1,44 @@
+---
+import SectionTitle from './SectionTitle.astro';
+const { d, person, stateName } = Astro.props;
+const byYear = new Map();
+for (const it of d.items) {
+  if (!byYear.has(it.year)) byYear.set(it.year, []);
+  byYear.get(it.year).push(it);
+}
+const years = [...byYear.keys()].sort((a, b) => b - a);
+const updated = d.fetchedAt ? new Date(d.fetchedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) : '';
+---
+<SectionTitle icon="book" tone="gold">Financial disclosures</SectionTitle>
+{years.length === 0 ? (
+  <div class="notice">
+    <strong>No statements linked yet</strong>
+    We couldn't match a {stateName} financial disclosure statement to {person.name} with certainty, so none is listed
+    rather than a guess. New members file their first statement the May after they take office.
+    You can search all statements on the <a href={d.source} rel="nofollow noopener">state ethics commission's website</a>.
+  </div>
+) : (
+  <>
+    <p class="muted" style="margin-top:-6px">
+      Each year, {stateName} legislators file a statement listing outside jobs and income sources, businesses,
+      investments, real estate and debts. These are the official copies posted by the state's ethics commission,
+      most of them scanned paper forms. Each covers the calendar year shown.
+    </p>
+    <ul class="fds-list">
+      {years.map((y) => (
+        <li>
+          {byYear.get(y).map((it, i) => (
+            <a class="fds-chip" href={it.url} rel="nofollow noopener">
+              <span class="fds-year">{y}</span>
+              <span class="fds-kind">{byYear.get(y).length > 1 ? `Statement, part ${i + 1}` : 'Statement'} (PDF)</span>
+            </a>
+          ))}
+        </li>
+      ))}
+    </ul>
+    <p class="small" style="margin-top:12px">
+      Source: <a href={d.source} rel="nofollow noopener">NYS Commission on Ethics and Lobbying in Government</a>.
+      Links checked {updated}. <a href="/methodology/#disclosures">How we match statements</a> · <a href="/corrections/">Report a mistake</a>
+    </p>
+  </>
+)}
