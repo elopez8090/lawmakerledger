@@ -8,7 +8,7 @@ Full plan: "LawmakerLedger — Production Blueprint" (claude.ai doc). Roadmap: P
 ## Non-negotiable rules
 - **Facts only, every fact sourced.** Every number links to the official record or dataset it came from.
 - **Same rules for every legislator.** Never rate, grade, endorse, or label (no "corrupt", "conflict of interest"). Overlaps are shown as neutral side-by-side facts.
-- **Donor data:** names, cities and amounts only — never street addresses. Never sell/bulk-export individual donor data. Check each state's commercial-use rule before adding its donors; keep individual donors off ad-carrying pages until a lawyer approves.
+- **Donor data (decided 2026-12-03):** never name individual donors, never show their employers or addresses. Show totals, donor-type mix, gift-size bands, in-state share. Organizations (PACs, unions, companies, associations) are named exactly as filed. Always link the official filings. No bulk download of donor records.
 - **Never guess a data match.** Unsure matches go to a review list.
 - **Photos:** hotlink official legislature photos; don't copy them into the repo.
 - **Never commit secrets** (API keys go in GitHub Actions secrets / Cloudflare settings).
@@ -21,6 +21,11 @@ openstates/people (GitHub, public domain)
 Open States events API (key: OPENSTATES_API_KEY)
    └─ pipeline/fetch_bills.py  → bills/sponsors/votes for deep-data states (STATES dict) → site/src/data/records/{state}.json
       (links ONLY on Open States person IDs; cache pipeline/cache/bills_{state}.json.gz kept in Actions cache)
+data.ny.gov (NY Board of Elections, Socrata: transactions e9ss-239a, filers 7x2g-h32p; optional NY_SOCRATA_APP_TOKEN)
+   └─ pipeline/fetch_money.py → site/src/data/money/ny.json (aggregates only; orgs from schedules B/C, never Schedule A individuals)
+      (cache pipeline/cache/money_ny.json in Actions cache; --no-fetch on code pushes; links legislators to committees by
+       exact name rules only; unmatched → reports/ny_committee_review.md; manual links in pipeline/overrides/ny_committees.csv
+       with columns legislator_slug,filer_id,action,note)
    └─ pipeline/fetch_events.py → pipeline/cache/events_raw.json (committed nightly) + site/src/data/events.json
       (links events to committees/people by exact ID or exact committee name only; reuses cache if the API fails;
        on code pushes it reuses the cache instead of refetching)
@@ -63,5 +68,5 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
    - VOTES: Open Leg has Senate votes only. Open States has BOTH chambers (Assembly roll calls with all 150 voters linked to ocd-person IDs, sourced to nyassembly.gov) -> we use Open States for bills, sponsors and votes (pipeline/fetch_bills.py). 2025-26 session = 25,552 bills. Fetch walks bills by updated_at with a saved full-precision cursor (220 pages/night), then checks held count vs API total and re-walks if short (paging by first_action date skipped bills: 4,000 fetched -> 2,830 unique). Cache in GitHub Actions cache (not git). Spot-checked 2026-12-02: Senate A1191 40-20 and Assembly S1327 100-39 match official records.
    - Campaign finance: NYS Board of Elections bulk CSV (publicreporting.elections.ny.gov) / data.ny.gov dataset e9ss-239a; filer file Commcand.zip maps filer IDs. Known: CSV totals sometimes differ from the BOE website summaries.
    - Financial disclosures: ethics.ny.gov posts legislators' annual statements, 2012-2025, one page per person per year (~3,000). Format to test (PDF scans?).
-   - Donor reuse: no NY commercial-use ban found in a quick search; confirm with the lawyer before publishing individual donors.
+   - Money LIVE (2026-12-03): 2026 cycle (2025-2026), 172/212 legislators linked to their committees, 40 waiting in reports/ny_committee_review.md. Gounardes $432,515.10 matches raw data. Individual donors are never shown (policy above).
 3. Bills and votes for that state via Open States API (key needed).

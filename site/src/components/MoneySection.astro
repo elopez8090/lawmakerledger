@@ -1,0 +1,75 @@
+---
+// Campaign money for one legislator: aggregates only. Individual donors are never named.
+import SectionTitle from './SectionTitle.astro';
+import { usd, GROUP_COLOR } from '../lib/money.js';
+const { m, person, stateName } = Astro.props;   // m = moneyFor(...)
+const d = m.data;
+const maxBand = d ? Math.max(1, ...d.bands.map((b) => b.amt)) : 1;
+const updated = m.fetchedAt ? new Date(m.fetchedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }) : '';
+---
+<SectionTitle icon="book" tone="gold">Campaign money</SectionTitle>
+{!d ? (
+  <div class="notice">
+    <strong>No campaign committee linked yet</strong>
+    We haven't confirmed which campaign committee belongs to {person.name}, so no totals are shown rather than a guess.
+    Committee names don't always include the candidate's name; we review these by hand.
+  </div>
+) : (
+  <>
+    <p class="muted" style="margin-top:-6px">
+      Contributions to {person.name}'s campaign {d.committees.length > 1 ? 'committees' : 'committee'} in the {m.cycle.label}{' '}
+      ({m.cycle.years.join('–')}), from {stateName} Board of Elections filings. Individual donors are not named on this site.
+    </p>
+    <div class="stats">
+      <div class="stat"><div class="k">Raised</div><div class="v num">{usd(d.total)}</div></div>
+      <div class="stat"><div class="k">Contributions</div><div class="v num">{d.count.toLocaleString('en-US')}</div></div>
+      <div class="stat"><div class="k">From New York donors</div><div class="v num">{d.in_state_pct == null ? '—' : `${d.in_state_pct}%`}</div></div>
+      <div class="stat"><div class="k">{d.public_funds > 0 ? 'Public matching funds' : 'Spent'}</div><div class="v num">{usd(d.public_funds > 0 ? d.public_funds : d.spent)}</div></div>
+    </div>
+
+    <div class="grid two" style="margin-top:18px">
+      <div class="card">
+        <h3>Where the money came from</h3>
+        <div class="bar tall" role="img" aria-label={d.groups.map((g) => `${g.label} ${g.pct}%`).join(', ')}>
+          {d.groups.map((g) => <span style={`width:${g.pct}%;background:${GROUP_COLOR[g.key]}`}></span>)}
+        </div>
+        <ul class="money-legend">
+          {d.groups.map((g) => (
+            <li><span class="sw" style={`background:${GROUP_COLOR[g.key]}`}></span><span>{g.label}</span><span class="num">{usd(g.amt)}</span><span class="num muted">{g.pct}%</span></li>
+          ))}
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Size of individual gifts</h3>
+        <p class="small muted" style="margin:0 0 10px">Itemized contributions from individuals, by amount of each gift.</p>
+        <ul class="bands">
+          {d.bands.map((b) => (
+            <li><span>{b.label}</span><span class="band-bar"><i style={`width:${(100 * b.amt) / maxBand}%`}></i></span><span class="num">{usd(b.amt)}</span></li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    {d.top_orgs.length > 0 && (
+      <>
+        <h3 style="margin-top:22px">Largest contributions from organizations</h3>
+        <p class="small muted" style="margin-top:-4px">PACs, unions, companies and other organizations, as named in the campaign's filings. Individuals are never listed.</p>
+        <div class="table-scroll">
+          <table class="org-table">
+            <thead><tr><th>Organization</th><th class="org-type">Type (as reported)</th><th>Total given</th></tr></thead>
+            <tbody>
+              {d.top_orgs.map((o) => <tr><td>{o.name}<span class="org-type-m muted small">{o.type}</span></td><td class="org-type">{o.type}</td><td class="num">{usd(o.amt)}{o.n > 1 && <span class="muted small"> ({o.n} gifts)</span>}</td></tr>)}
+            </tbody>
+          </table>
+        </div>
+      </>
+    )}
+
+    <p class="small" style="margin-top:14px">
+      <strong>Committees counted:</strong>{' '}
+      {d.committees.map((c, i) => <>{i > 0 && '; '}{c.name} <span class="muted">(Board of Elections filer ID {c.id})</span></>)}.
+      Look them up on the <a href="https://publicreporting.elections.ny.gov/" rel="nofollow noopener">Board of Elections public reporting site</a>.
+      Data updated {updated}. <a href="/methodology/#money">How we count</a> · <a href="/corrections/">Report a mistake</a>
+    </p>
+  </>
+)}

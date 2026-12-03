@@ -23,11 +23,11 @@ jobs:
           pip install -r pipeline/requirements.txt
           git clone --depth 1 https://github.com/openstates/people.git ../people
           cd pipeline && python build_db.py --people ../../people --out ../data --site-data ../site/src/data
-      - name: Run the New York money test
-        run: python pipeline/fetch_money.py
+      - name: Run the probe
+        run: echo "No probe configured. Add a step here when needed."
       - name: Save the samples
         run: |
           git config user.name "ledger-bot"
           git config user.email "ledger-bot@users.noreply.github.com"
-          git add reports pipeline/cache/money_ny.json
+          git add reports
           git diff --cached --quiet || (git commit -m "New York data probe samples" && git pull --rebase && git push)

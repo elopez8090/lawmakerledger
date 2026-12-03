@@ -26,6 +26,7 @@ import csv
 import datetime as dt
 import json
 import os
+import sys
 import re
 import sqlite3
 import time
@@ -239,10 +240,6 @@ def fetch():
                           where=f"{base} AND {f} AND filing_sched_abbrev in('A','B','C') AND r_itemized='Y'",
                           group="filer_id,st"):
             states[r["filer_id"]].append(r)
-        for r in soql_all(TX, select="filer_id,r_in_district,count(*) as n,sum(org_amt) as amt",
-                          where=f"{base} AND {f} AND filing_sched_abbrev='A' AND r_itemized='Y'",
-                          group="filer_id,r_in_district"):
-            district[r["filer_id"]].append(r)
         # Organizations only (corporations + "all other"): never Schedule A individuals.
         for r in soql_all(TX, select="filer_id,flng_ent_name,cntrbr_type_desc,filing_sched_abbrev,count(*) as n,sum(org_amt) as amt",
                           where=f"{base} AND {f} AND filing_sched_abbrev in('B','C') AND flng_ent_name IS NOT NULL",
@@ -272,7 +269,7 @@ TYPE_GROUP = {
     "Association": "associations", "Other": "other", "Corporation": "businesses",
 }
 GROUP_LABEL = {"individuals": "Individuals", "unitemized": "Small donors (under $100, not itemized)",
-               "businesses": "Businesses and LLCs", "pacs": "PACs", "political": "Party and political committees",
+               "businesses": "Businesses (corporations, LLCs, partnerships)", "pacs": "PACs", "political": "Party and political committees",
                "unions": "Unions", "associations": "Associations", "self": "Candidate and family",
                "inkind": "In-kind (goods and services)", "other": "Other"}
 BAND_LABEL = {"a": "Under $100", "b": "$100–249", "c": "$250–999", "d": "$1,000 or more"}
@@ -339,7 +336,6 @@ def shape(raw_all, legislators_db):
                        for k, v in sorted(groups.items(), key=lambda kv: -kv[1]) if v > 0],
             "bands": [{"label": BAND_LABEL[k], "amt": f2(bands.get(k, 0))} for k in "abcd"],
             "in_state_pct": round(100 * ny / (ny + other), 1) if ny + other else None,
-            "in_district_pct": round(100 * ind_in / (ind_in + ind_out), 1) if ind_in + ind_out else None,
             "top_orgs": [{"name": o["name"], "type": o["type"], "amt": f2(o["amt"]), "n": o["n"]} for o in top_orgs if o["amt"] > 0],
             "committees": [{"id": fid, **raw_all["committees"].get(fid, {"name": fid})} for fid in fids],
         }
@@ -372,6 +368,8 @@ def main():
         "SELECT id, slug, name, given_name, family_name, chamber, district FROM legislators WHERE state='ny'")]
     raw_all = None
     try:
+        if "--no-fetch" in sys.argv and os.path.exists(CACHE):
+            raise RuntimeError("--no-fetch: reusing the saved copy")
         raw_all = fetch()
         os.makedirs(os.path.dirname(CACHE), exist_ok=True)
         with open(CACHE, "w") as fh:

@@ -332,3 +332,23 @@ a.person-row:hover:last-child { border-bottom-color: var(--green); }
 .bill-list li .muted { grid-column: 2; }
 .bill-list .bill-link { font-weight: 800; color: var(--forest-2); }
 @media (max-width: 560px) { .bill-list li { grid-template-columns: minmax(0, 1fr); } .bill-list li .muted { grid-column: 1; } .votes-table th:first-child, .votes-table td:first-child { display: none; } }
+
+/* ---------- Campaign money ---------- */
+.bar.tall { height: 22px; border-radius: 8px; }
+.money-legend { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 6px; }
+.money-legend li { display: grid; grid-template-columns: 14px minmax(0, 1fr) auto 52px; gap: 10px; align-items: center; font-size: .95rem; }
+.money-legend .sw { width: 14px; height: 14px; border-radius: 4px; }
+.money-legend .muted { text-align: right; }
+.bands { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.bands li { display: grid; grid-template-columns: 110px minmax(0, 1fr) 90px; gap: 10px; align-items: center; font-size: .95rem; }
+.band-bar { height: 12px; background: var(--rule); border-radius: 6px; overflow: hidden; }
+.band-bar i { display: block; height: 100%; background: var(--green); border-radius: 6px; }
+.bands .num { text-align: right; }
+
+/* money org table: on phones fold the type under the name */
+.org-type-m { display: none; }
+@media (max-width: 640px) {
+  .org-table .org-type { display: none; }
+  .org-type-m { display: block; margin-top: 2px; }
+  .org-table td.num { white-space: nowrap; }
+}

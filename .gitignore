@@ -8,3 +8,4 @@ __pycache__/
 .DS_Store
 pipeline/cache/bills_*.json.gz
 pipeline/cache/*.tmp
+pipeline/cache/money_*.json
