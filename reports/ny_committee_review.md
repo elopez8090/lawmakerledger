@@ -5,45 +5,35 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 ## Committees matching more than one legislator (0)
 
 
-## Legislators with no committee found (17)
+## Legislators with no committee found (7)
 
-- Al Stirpe — lower district 127 — slug `al-stirpe`
-- Anil Beephan — lower district 105 — slug `anil-beephan`
 - Dave McDonough — lower district 14 — slug `dave-mcdonough`
 - Jessica González-Rojas — lower district 34 — slug `jessica-gonzalez-rojas`
-- Mike Tannousis — lower district 64 — slug `mike-tannousis`
-- Phil Steck — lower district 110 — slug `phil-steck`
 - Vivian Cook — lower district 32 — slug `vivian-cook`
-- Dean Murray — upper district 3 — slug `dean-murray`
 - Erik Bottcher — upper district 47 — slug `erik-bottcher`
-- Jack Martins — upper district 7 — slug `jack-martins`
 - James Sanders — upper district 10 — slug `james-sanders`
 - Kevin Parker — upper district 21 — slug `kevin-parker`
-- Lea Webb — upper district 52 — slug `lea-webb`
-- Michelle Hinchey — upper district 41 — slug `michelle-hinchey`
 - Nathalia Fernández — upper district 34 — slug `nathalia-fernandez`
-- Tom O'Mara — upper district 58 — slug `tom-o-mara`
-- Tony Palumbo — upper district 1 — slug `tony-palumbo`
 
 ## Committees counted by name match only (not on the BOE candidate list) - spot check these
 
-- Ari Brown (lower, district 20): Eric Ari Brown For Assembly (382266); Eric Ari Brown for Assembly 2026 (456206)
+- Ari Brown (lower, district 20): Eric Ari Brown For Assembly (382266)
 - Chris Tague (lower, district 102): Friends of Chris Tague 2026 (527663)
 - Gary Pretlow (lower, district 89): Friends Of James Gary Pretlow (19923)
 - George Alvarez (lower, district 78): George Alvarez for NY 2026 (456157); George Alvarez for NY (382267)
-- Jeffrey Dinowitz (lower, district 81): Assemblyman Jeffrey Dinowitz 2024 (309170); Assemblyman Jeffrey Dinowitz 2026 (456111)
-- Jeremy Zellner (upper, district 61): Friends of Jeremy Zellner (580615)
+- Jeffrey Dinowitz (lower, district 81): Assemblyman Jeffrey Dinowitz 2024 (309170)
 - Joe DeStefano (lower, district 3): Friends of Joe DeStefano (414194)
 - Jon Rivera (lower, district 149): Jon Rivera for State Senate (569429)
 - Kalman Yeger (lower, district 41): Kalman Yeger NY (414707)
 - Manny De Los Santos (lower, district 72): Friends Of Manny De Los Santos (6074)
 - Maritza Davila (lower, district 53): Maritza Davila For Assembly (19997)
-- Pete Harckham (upper, district 40): Pete Harckham for NY (308666); Pete Harckham for NY 26 (445743)
+- Pete Harckham (upper, district 40): Pete Harckham for NY (308666)
 - Ron Kim (lower, district 40): Ron Kim 2024 (382938); Ron Kim 2026 (456117)
 - Steve Otis (lower, district 91): Friends Of Steve Otis (14718)
 
 ## All matches
 
+- Al Stirpe (lower, district 127): Stirpe for Assembly (382388)
 - Al Taylor (lower, district 71): Friends of Al Taylor (414251)
 - Alec Brook-Krasny (lower, district 46): ABK For Assembly (414297)
 - Alex Bores (lower, district 73): ALEX BORES 2026 (445946); Alex Bores for New York (308704)
@@ -59,6 +49,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Andrew Molitor (lower, district 150): Friends of Andrew Molitor (414413); Friends of Andrew Molitor (506941)
 - Angelo Morinello (lower, district 145): Judge Angelo Morinello for Assembly (414436)
 - Angelo Santabarbara (lower, district 111): Santabarbara for Assembly (371669)
+- Anil Beephan (lower, district 105): Beephan 4 NY (371915)
 - Anna Kelles (lower, district 125): Anna Kelles For NY (414295)
 - April Baskin (upper, district 63): Friends of April Baskin 2026 (445957); Friends of April Baskin 2026 (414556)
 - Ari Brown (lower, district 20): Eric Ari Brown For Assembly (382266); Eric Ari Brown for Assembly 2026 (456206)
@@ -91,6 +82,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Danny Norber (lower, district 16): Norber For Assembly (414638)
 - Dave DiPietro (lower, district 147): DiPietro for You (9336)
 - David Weprin (lower, district 24): Weprin for Assembly (308848)
+- Dean Murray (upper, district 3): Murray for New York (496633)
 - Deborah Glick (lower, district 66): Friends of Deborah Glick (371920)
 - Demond Meeks (lower, district 137): Friends of Demond Meeks (372073)
 - Diana Moreno (lower, district 36): Diana for Queens (569390)
@@ -111,6 +103,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Gustavo Rivera (upper, district 33): Gustavo Rivera for State Senate 2026 (506847); Gustavo Rivera for State Senate (382418)
 - Harry Bronson (lower, district 138): Friends Of Harry Bronson (11667)
 - Jabari Brisport (upper, district 25): Jabari for State Senate (288439); Jabari for State Senate 2026 (456378)
+- Jack Martins (upper, district 7): Martins For Senate 2024 (414591); Friends of Senator Martins 2026 (591471)
 - Jaime Williams (lower, district 59): Friends of Jaime 2026 (569602); Friends of Jaime (8342)
 - Jake Ashby (upper, district 43): Friends of Jake Ashby 2024 (360909); Friends of Jake Ashby 2026 (506864)
 - Jake Blumencranz (lower, district 15): Friends of Jake Blumencranz (404136)
@@ -158,6 +151,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Landon Dais (lower, district 77): Landon Dais for NY (414350)
 - Larinda Hooks (lower, district 35): People for Larinda 2026 (507102)
 - Latrice Walker (lower, district 55): Re-Elect Assembly Member Latrice Walker (2074)
+- Lea Webb (upper, district 52): Webb For State Senate (456058)
 - Leroy Comrie (upper, district 14): New Yorkers For Leroy Comrie (483)
 - Lester Chang (lower, district 49): Lester for New York (238043); Lester for NY 2024 (414543); Lester 4 NY 2026 (569531)
 - Linda Rosenthal (lower, district 67): Linda Rosenthal For Assembly (15759)
@@ -178,8 +172,10 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Michael Cashman (lower, district 115): Cashman for Assembly (538816)
 - Michael Durso (lower, district 9): Friends of Michael Durso (13466)
 - Michaelle Solages (lower, district 22): Friends Of Michaelle Solages (15412)
+- Michelle Hinchey (upper, district 41): Hinchey for NY (506858)
 - Mike Fitzpatrick (lower, district 8): Friends of Michael Fitzpatrick (3305)
 - Mike Reilly (lower, district 62): Reilly for New York (414303)
+- Mike Tannousis (lower, district 64): Tannousis 2026 (591048)
 - Misha Novakhov (lower, district 45): Reelect Michael for New York (414569); Michael for Re-Election 2026 (528178)
 - Monica Martinez (upper, district 4): Monica for NY (382292); Monica for NY 2026 (456367)
 - Monique Chandler-Waterman (lower, district 58): Monique for NY (186339); Friends of Monique (591690)
@@ -202,6 +198,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Phara Souffrant Forrest (lower, district 57): Phara for NY (371992); Phara For NY 2026 (496652)
 - Phil Palmesano (lower, district 132): Friends for Palmesano (14134)
 - Phil Ramos (lower, district 6): Committee to Re-elect Phil Ramos (414381)
+- Phil Steck (lower, district 110): Steck For Assembly 2026 (456368)
 - Rachel May (upper, district 48): Friends of Rachel May 2024 (308921); Friends of Rachel May 2026 (445982)
 - Rebecca Kassay (lower, district 4): Friends of Kassay for Assembly (404028); Friends of Kassay for Assembly 2026 (496521)
 - Rebecca Seawright (lower, district 76): Friends Of Rebecca Seawright (2674)
@@ -233,7 +230,9 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Steve Stern (lower, district 10): Friends of Steve Stern 2024 (414578); Friends of Steve Stern (538532)
 - Steven Raga (lower, district 30): Raga for New York (404044)
 - Toby Stavisky (upper, district 11): Friends of Toby Stavisky 2024 (371929); Friends of Toby Stavisky 2026 (445875)
+- Tom O'Mara (upper, district 58): Friends of Tom OMara 2026 (496619)
 - Tommy John Schiavoni (lower, district 1): Tommy John for NY Assembly (414504)
+- Tony Palumbo (upper, district 1): Palumbo for Senate 2026 (496416)
 - Tony Simone (lower, district 75): Tony For New York (216876); Tony for New York (569330)
 - Will Barclay (lower, district 120): Friends Of Will Barclay (11359)
 - William Colton (lower, district 47): Friends of Bill Colton 24 (414294); Friends of Bill Colton 26 (591116)
