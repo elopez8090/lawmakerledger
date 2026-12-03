@@ -134,40 +134,49 @@ def load_overrides():
     return adds, removes
 
 
+def chamber_hint(name_words):
+    if name_words & {"senate", "senator", "sen"}:
+        return "State Senator"
+    if name_words & {"assembly", "assemblyman", "assemblywoman", "assemblymember", "ad"}:
+        return "Member of Assembly"
+    return None
+
+
 def match_committees(legislators, committees, candidates):
     """Return {legislator_id: [filer_id,...]}, plus review notes.
 
     Rule A: the committee name has the legislator's last name AND first name (or nickname).
-    Rule B: the committee name has only the last name, AND exactly one active candidate for
-            State Senate or Assembly anywhere in New York has that last name, AND that
-            candidate is this legislator (same name, same chamber and district).
+    Rule B: the committee name has only the last name. Look at every active candidate for
+            State Senate or Assembly in New York with that last name (only candidates for
+            the chamber named in the committee, if it names one). They must all be one
+            person, and that person must be this legislator (same first name; same district
+            when running for the same chamber).
     Everything else is left for human review."""
     by_leg, claims = defaultdict(list), defaultdict(list)
     office = {"upper": "State Senator", "lower": "Member of Assembly"}
-    surname_candidates = defaultdict(list)
-    for cand in candidates:
-        nm = words(cand["filer_name"])
-        for leg in legislators:
-            last = words(leg["family_name"] or leg["name"].split()[-1])
-            if last and last <= nm:
-                surname_candidates[frozenset(last)].append(cand)
+
+    def surname(leg):
+        return words(leg["family_name"] or leg["name"].split()[-1])
+
     for c in committees:
         cw = words(c["filer_name"])
+        hint = chamber_hint(cw)
         for leg in legislators:
-            last = words(leg["family_name"] or leg["name"].split()[-1])
+            last = surname(leg)
             if not last or not last <= cw:
                 continue
-            if first_names(leg["given_name"] or leg["name"]) & cw:
+            firsts = first_names(leg["given_name"] or leg["name"])
+            if firsts & cw:
                 claims[c["filer_id"]].append(leg["id"])              # rule A
                 continue
-            cands = {x["filer_id"]: x for x in surname_candidates[frozenset(last)]}.values()
-            if len(cands) == 1:
-                cand = next(iter(cands))
-                same_person = (first_names(leg["given_name"] or leg["name"]) & words(cand["filer_name"])
-                               and cand.get("office_desc") == office.get(leg["chamber"])
-                               and str(cand.get("district") or "").lstrip("0") == str(leg["district"]).lstrip("0"))
-                if same_person:
-                    claims[c["filer_id"]].append(leg["id"])          # rule B
+            pool = [x for x in candidates if last <= words(x["filer_name"]) and (hint is None or x.get("office_desc") == hint)]
+            if not pool:
+                continue
+            all_this_person = all(firsts & words(x["filer_name"]) for x in pool)
+            district_ok = all(str(x.get("district") or "").lstrip("0") == str(leg["district"]).lstrip("0")
+                              for x in pool if x.get("office_desc") == office.get(leg["chamber"]))
+            if all_this_person and district_ok:
+                claims[c["filer_id"]].append(leg["id"])              # rule B
     review = []
     for fid, legs in claims.items():
         if len(legs) == 1:
