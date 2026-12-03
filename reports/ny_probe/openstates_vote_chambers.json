@@ -1,0 +1,125 @@
+{
+ "votes_by_chamber": {
+  "Senate": 77,
+  "Assembly": 49
+ },
+ "non_senate_samples": [
+  {
+   "bill": "S 9408",
+   "motion": "Assembly Vote",
+   "date": "2026-06-02T00:00:00-04:00",
+   "counts": [
+    {
+     "option": "yes",
+     "value": 140
+    },
+    {
+     "option": "no",
+     "value": 0
+    },
+    {
+     "option": "absent",
+     "value": 0
+    },
+    {
+     "option": "excused",
+     "value": 10
+    },
+    {
+     "option": "not voting",
+     "value": 0
+    },
+    {
+     "option": "other",
+     "value": 0
+    }
+   ],
+   "n_people": 150,
+   "linked_people": 150,
+   "sources": [
+    {
+     "url": "https://nyassembly.gov/leg/?bn=S09408&term=2025&Floor%26nbspVotes=Y&default_fld=&leg_video=",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "bill": "A 10411",
+   "motion": "Assembly Vote",
+   "date": "2026-05-19T00:00:00-04:00",
+   "counts": [
+    {
+     "option": "yes",
+     "value": 138
+    },
+    {
+     "option": "no",
+     "value": 3
+    },
+    {
+     "option": "absent",
+     "value": 0
+    },
+    {
+     "option": "excused",
+     "value": 9
+    },
+    {
+     "option": "not voting",
+     "value": 0
+    },
+    {
+     "option": "other",
+     "value": 0
+    }
+   ],
+   "n_people": 150,
+   "linked_people": 150,
+   "sources": [
+    {
+     "url": "https://nyassembly.gov/leg/?bn=A10411&term=2025&Floor%26nbspVotes=Y&default_fld=&leg_video=",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "bill": "S 8925",
+   "motion": "Assembly Vote",
+   "date": "2026-06-05T00:00:00-04:00",
+   "counts": [
+    {
+     "option": "yes",
+     "value": 132
+    },
+    {
+     "option": "no",
+     "value": 0
+    },
+    {
+     "option": "absent",
+     "value": 0
+    },
+    {
+     "option": "excused",
+     "value": 18
+    },
+    {
+     "option": "not voting",
+     "value": 0
+    },
+    {
+     "option": "other",
+     "value": 0
+    }
+   ],
+   "n_people": 150,
+   "linked_people": 150,
+   "sources": [
+    {
+     "url": "https://nyassembly.gov/leg/?bn=S08925&term=2025&Floor%26nbspVotes=Y&default_fld=&leg_video=",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}
