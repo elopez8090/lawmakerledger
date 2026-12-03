@@ -37,19 +37,27 @@ def get(url, raw=False):
 
 YEARS = {2025: 2786, 2024: 2661, 2023: 2656, 2022: 2591, 2021: 2531, 2020: 2441, 2019: 2371,
          2018: 2241, 2017: 2216, 2016: 1886, 2015: 1881, 2014: 1876, 2013: 1871, 2012: 1866}
+def page_links(doc):
+    return set(re.findall(r'href="(/[a-z0-9][a-z0-9-]*)"', doc))
+
+
+# navigation links appear on every listing page; statement links don't
+nav = page_links(get(f"{BASE}/financial-disclosure-statements-elected-officials?f%5B0%5D={LISTS['senate']}&f%5B1%5D=filter_term%3A{YEARS[2012]}")) & \
+      page_links(get(f"{BASE}/financial-disclosure-statements-elected-officials?f%5B0%5D={LISTS['assembly']}&f%5B1%5D=filter_term%3A{YEARS[2025]}"))
+nav |= {"/financial-disclosure-statements-elected-officials"}
 links = {}
 for chamber, f in LISTS.items():
     for year, term in YEARS.items():
         for page in range(0, 30):
             doc = get(f"{BASE}/financial-disclosure-statements-elected-officials?f%5B0%5D={f}&f%5B1%5D=filter_term%3A{term}&page={page}")
-            found = set(re.findall(r'href="(/[a-z0-9-]+-fds-\d{4}[a-z0-9-]*)"', doc))
+            found = page_links(doc) - nav
             new = found - set(links)
-            for u in found:
-                links.setdefault(u, {"chamber": chamber, "year": year, "url": BASE + u})
+            for u in new:
+                links[u] = {"chamber": chamber, "year": year, "url": BASE + u}
             if not new:
                 break
             time.sleep(0.3)
-    print(chamber, "statements so far:", len(links), flush=True)
+        print(chamber, year, "total so far:", len(links), flush=True)
 
 by_year = {}
 for v in links.values():
