@@ -1,1 +1,2402 @@
-[]
+[
+ {
+  "office": "Attorney General",
+  "district": "",
+  "filer_id": "308810",
+  "committee": "James for NY 2026",
+  "candidate": "Letitia James",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-2"
+ },
+ {
+  "office": "Attorney General",
+  "district": "",
+  "filer_id": "580355",
+  "committee": "Saritha for New York",
+  "candidate": "Saritha Komatireddy",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Governor",
+  "district": "",
+  "filer_id": "580499",
+  "committee": "Blakeman for New York",
+  "candidate": "Bruce Blakeman",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-2"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "1",
+  "filer_id": "414504",
+  "committee": "Tommy John for NY Assembly",
+  "candidate": "Thomas John Schiavoni",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "1",
+  "filer_id": "414546",
+  "committee": "Kiely for Assembly",
+  "candidate": "Stephen F. Kiely",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "102",
+  "filer_id": "414520",
+  "committee": "Friends of Janet Tweed",
+  "candidate": "Janet Tweed",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "102",
+  "filer_id": "580561",
+  "committee": "Thomas Boomhower for NY",
+  "candidate": "Thomas Lee Boomhower",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "102",
+  "filer_id": "414493",
+  "committee": "FinneranforAssembly",
+  "candidate": "Mary T. Finneran",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "102",
+  "filer_id": "591158",
+  "committee": "Molinaro For New York",
+  "candidate": "Marcus J Molinaro",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "103",
+  "filer_id": "372033",
+  "committee": "Sarahana for 103",
+  "candidate": "Sarahana Shrestha",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "105",
+  "filer_id": "590924",
+  "committee": "Friends of Brooklyn Talarico",
+  "candidate": "Brooklyn Frances Talarico",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "105",
+  "filer_id": "371915",
+  "committee": "Beephan 4 NY",
+  "candidate": "Anil R Beephan",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "106",
+  "filer_id": "580569",
+  "committee": "Hodge for New York",
+  "candidate": "Samuel Robert Hodge",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "106",
+  "filer_id": "21051",
+  "committee": "Friends Of Didi Barrett For Assembly",
+  "candidate": "Didi Barrett",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "107",
+  "filer_id": "496649",
+  "committee": "Friends of Scott Bendett 2026",
+  "candidate": "Scott H. Bendett",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "107",
+  "filer_id": "506932",
+  "committee": "Chloe Pierce for NY",
+  "candidate": "Chloe E. Pierce",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "108",
+  "filer_id": "591222",
+  "committee": "Adamo for NYS Assembly",
+  "candidate": "Joseph John Adamo",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "11",
+  "filer_id": "414559",
+  "committee": "Joe Cardinale for Assembly",
+  "candidate": "Joe Cardinale",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "11",
+  "filer_id": "414895",
+  "committee": "New Yorkers for Kwani",
+  "candidate": "Kwani B. O'Pharrow",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "110",
+  "filer_id": "591156",
+  "committee": "Frank Mauriello for Assembly",
+  "candidate": "Frank Mauriello",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "110",
+  "filer_id": "456368",
+  "committee": "Steck For Assembly 2026",
+  "candidate": "Phillip G Steck",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "111",
+  "filer_id": "590870",
+  "committee": "NickSokarisforNY",
+  "candidate": "Nicholas Sokaris",
+  "notice": "https://pcfb.ny.gov/august-21-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "112",
+  "filer_id": "350460",
+  "committee": "Mary Beth Walsh for NY",
+  "candidate": "Mary Beth Walsh",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "112",
+  "filer_id": "591086",
+  "committee": "Mario for Assembly",
+  "candidate": "Mario Luciano Fantini",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "113",
+  "filer_id": "371981",
+  "committee": "Committee to Re- Elect Carrie Woerner",
+  "candidate": "Carrie Woerner",
+  "notice": "https://pcfb.ny.gov/october-13-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "113",
+  "filer_id": "591009",
+  "committee": "Committee to Elect Allen Caruso",
+  "candidate": "Allen Caruso",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "114",
+  "filer_id": "580830",
+  "committee": "gunther4assembly",
+  "candidate": "John Gunther",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "115",
+  "filer_id": "548971",
+  "committee": "Committee to Elect Brent Davison",
+  "candidate": "Brent Davison",
+  "notice": "https://pcfb.ny.gov/september-26-2025-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "115",
+  "filer_id": "538816",
+  "committee": "Cashman for Assembly",
+  "candidate": "Michael S Cashman",
+  "notice": "https://pcfb.ny.gov/october-9-2025-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "117",
+  "filer_id": "580681",
+  "committee": "Friends of Tammie Nabywaniec",
+  "candidate": "Tammie Jeanne Nabywaniec",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "117",
+  "filer_id": "591148",
+  "committee": "Gordon for Assembly",
+  "candidate": "Dennis Gordon",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "118",
+  "filer_id": "580749",
+  "committee": "Friends of Charles Potter",
+  "candidate": "Charles C Potter",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "118",
+  "filer_id": "580767",
+  "committee": "Heather Scribner for NY",
+  "candidate": "Heather A. Scribner",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "118",
+  "filer_id": "591021",
+  "committee": "Friends of Chanda King",
+  "candidate": "Chanda King",
+  "notice": "https://pcfb.ny.gov/june-1-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "119",
+  "filer_id": "590920",
+  "committee": "Joe Betar for Assembly",
+  "candidate": "Joseph M Betar",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "119",
+  "filer_id": "590957",
+  "committee": "Gentile for Assembly",
+  "candidate": "Michael Gentile",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "119",
+  "filer_id": "590848",
+  "committee": "Lipe for Assembly",
+  "candidate": "Jonathan Lipe",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "119",
+  "filer_id": "580827",
+  "committee": "Friends of Dan Fusco",
+  "candidate": "Daniel Fusco",
+  "notice": "https://pcfb.ny.gov/may-19-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "12",
+  "filer_id": "591151",
+  "committee": "Friends of Dave Weber",
+  "candidate": "David D Weber Jr",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "12",
+  "filer_id": "580534",
+  "committee": "Craig for New York",
+  "candidate": "Craig Herskowitz",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "120",
+  "filer_id": "591263",
+  "committee": "Tim Allers NYS 120th State Assembly Campaign Committee",
+  "candidate": "Timothy Charles Allers",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "120",
+  "filer_id": "591249",
+  "committee": "Friends of Jim Weatherup",
+  "candidate": "James Weatherup",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "121",
+  "filer_id": "414570",
+  "committee": "Vicki Davis for Assembly",
+  "candidate": "Vicki Renee Davis",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "122",
+  "filer_id": "591223",
+  "committee": "Semko for Assembly",
+  "candidate": "Ihor Semko",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "122",
+  "filer_id": "414498",
+  "committee": "Brian Miller for Assembly",
+  "candidate": "Brian D. Miller",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "123",
+  "filer_id": "580761",
+  "committee": "People for Livingston",
+  "candidate": "Daniel Livingston",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "123",
+  "filer_id": "591079",
+  "committee": "Parker for Assembly",
+  "candidate": "Lynn Parker",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "123",
+  "filer_id": "580706",
+  "committee": "Friends of Daniel Norton",
+  "candidate": "Daniel Norton",
+  "notice": "https://pcfb.ny.gov/october-13-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "124",
+  "filer_id": "590845",
+  "committee": "Andy Fagan for Assembly",
+  "candidate": "Andrew Gerard Fagan",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "126",
+  "filer_id": "383729",
+  "committee": "Ian for CNY",
+  "candidate": "Ian Jacob Phillips",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "126",
+  "filer_id": "528391",
+  "committee": "Friends of John Lemondes",
+  "candidate": "John Lemondes",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "127",
+  "filer_id": "382388",
+  "committee": "Stirpe for Assembly",
+  "candidate": "Albert A Stirpe, Jr.",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "127",
+  "filer_id": "591197",
+  "committee": "Tim Kelly for Assembly 2026",
+  "candidate": "Timothy R Kelly",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "128",
+  "filer_id": "414534",
+  "committee": "Ciciarelli for Hope 2024",
+  "candidate": "Daniel Ciciarelli",
+  "notice": "https://pcfb.ny.gov/may-28-2025-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "129",
+  "filer_id": "580307",
+  "committee": "People for Mo Brown",
+  "candidate": "Maurice Robert Brown",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "129",
+  "filer_id": "1567",
+  "committee": "People For Magnarelli",
+  "candidate": "William B Magnarelli",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "129",
+  "filer_id": "591602",
+  "committee": "Fiato for Assembly",
+  "candidate": "Shawn M Fiato",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "130",
+  "filer_id": "580804",
+  "committee": "Friends of George Dobbins",
+  "candidate": "George Dobbins",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "130",
+  "filer_id": "591036",
+  "committee": "Friends of Butch",
+  "candidate": "Carl Fitzsimmons",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "130",
+  "filer_id": "591083",
+  "committee": "Mark Johns for Assembly",
+  "candidate": "Mark C Johns",
+  "notice": "https://pcfb.ny.gov/june-9-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "130",
+  "filer_id": "590872",
+  "committee": "Friends of Joseph Lamanna",
+  "candidate": "Joseph Lamanna",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "130",
+  "filer_id": "590974",
+  "committee": "Friends of Summer Johnson",
+  "candidate": "Summer L Johnson",
+  "notice": "https://pcfb.ny.gov/june-9-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "131",
+  "filer_id": "591604",
+  "committee": "Friends of Mark Benjamin",
+  "candidate": "Mark Allen Benjamin",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "131",
+  "filer_id": "591246",
+  "committee": "Fleming for AD131",
+  "candidate": "Rev. Dr. Phillip Fleming, Hon. D. Div.",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "133",
+  "filer_id": "414282",
+  "committee": "Friends of AKB",
+  "candidate": "Andrea K. Bailey",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "134",
+  "filer_id": "308660",
+  "committee": "Jensen for New York",
+  "candidate": "Joshua T. Jensen",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "134",
+  "filer_id": "580818",
+  "committee": "Kurt For Progress",
+  "candidate": "Kurtis James VanWuyckhuyse",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "135",
+  "filer_id": "9728",
+  "committee": "Friends Of Jen Lunsford",
+  "candidate": "Jen Lunsford",
+  "notice": "https://pcfb.ny.gov/october-13-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "135",
+  "filer_id": "591056",
+  "committee": "Kalinda for NYS Assembly",
+  "candidate": "Kalinda Washington",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "136",
+  "filer_id": "590959",
+  "committee": "Friends of Clianda Florence",
+  "candidate": "Clianda Florence",
+  "notice": "https://pcfb.ny.gov/november-18-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "137",
+  "filer_id": "569523",
+  "committee": "Mercedes 2026",
+  "candidate": "Mercedes Vazquez Simmons",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "137",
+  "filer_id": "591135",
+  "committee": "FRIENDS OF DAVID J FERRIS",
+  "candidate": "David J. Ferris",
+  "notice": "https://pcfb.ny.gov/october-13-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "137",
+  "filer_id": "372073",
+  "committee": "Friends of Demond Meeks",
+  "candidate": "Demond Meeks",
+  "notice": "https://pcfb.ny.gov/october-13-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "137",
+  "filer_id": "569523",
+  "committee": "Mercedes 2026",
+  "candidate": "Mercedes Vazquez",
+  "notice": "https://pcfb.ny.gov/june-23-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "138",
+  "filer_id": "414506",
+  "committee": "Committee to Elect Tracy DiFlorio",
+  "candidate": "Tracy A DiFlorio",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "139",
+  "filer_id": "580747",
+  "committee": "Wolcott for Assembly",
+  "candidate": "Sarah Wolcott",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "14",
+  "filer_id": "591196",
+  "committee": "Friends of Shannon Fredericks",
+  "candidate": "Shannon Fredericks",
+  "notice": "https://pcfb.ny.gov/november-18-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "14",
+  "filer_id": "591599",
+  "committee": "John Brooks 2026",
+  "candidate": "John E. Brooks",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "142",
+  "filer_id": "580826",
+  "committee": "Dickson for Assembly",
+  "candidate": "Gary A Dickson",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "142",
+  "filer_id": "517317",
+  "committee": "Patrick Burke for Assembly 2026",
+  "candidate": "Patrick Burke",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "143",
+  "filer_id": "590846",
+  "committee": "Committee to Elect Ryan Taughrin",
+  "candidate": "Ryan Taughrin",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "143",
+  "filer_id": "456195",
+  "committee": "Friends of Pat Chludzinski",
+  "candidate": "Patrick J. Chludzinski",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "144",
+  "filer_id": "591062",
+  "committee": "Friends of Donna Dye Sholk",
+  "candidate": "Donna L Dye Sholk",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "144",
+  "filer_id": "528388",
+  "committee": "Bologna for Assembly 2026",
+  "candidate": "Palmo A Bologna",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "145",
+  "filer_id": "590832",
+  "committee": "Friends of Becky for Assembly",
+  "candidate": "Rebecca J Wydysh",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "145",
+  "filer_id": "591064",
+  "committee": "Vote Nate McMurray",
+  "candidate": "Nathan Douglas McMurray",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "146",
+  "filer_id": "591044",
+  "committee": "Friends of Karen McMahon",
+  "candidate": "Karen M. McMahon",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "146",
+  "filer_id": "591607",
+  "committee": "McGuire For Assembly",
+  "candidate": "Terence G McGuire",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "149",
+  "filer_id": "4945",
+  "committee": "Friends Of Adam Bojak",
+  "candidate": "Adam Bojak",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "149",
+  "filer_id": "569166",
+  "committee": "Friends of Kevin Deese",
+  "candidate": "Kevin Deese",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "149",
+  "filer_id": "580529",
+  "committee": "Karen Hoak for NYS Assembly",
+  "candidate": "Karen Lynn Hoak",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "149",
+  "filer_id": "591608",
+  "committee": "Frank Bogulski for Assembly",
+  "candidate": "Frank Bogulski",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "15",
+  "filer_id": "591600",
+  "committee": "Pironi For NY Assembly",
+  "candidate": "Paolo A Pironi",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "15",
+  "filer_id": "591251",
+  "committee": "Friends of Dean Tarulli",
+  "candidate": "Dean Tarulli",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "150",
+  "filer_id": "506941",
+  "committee": "Friends of Andrew Molitor",
+  "candidate": "Andrew Mark Molitor",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "16",
+  "filer_id": "580743",
+  "committee": "Kim Keiserman for Assembly",
+  "candidate": "Kimberly Garber Keiserman",
+  "notice": "https://pcfb.ny.gov/july-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "17",
+  "filer_id": "414388",
+  "committee": "Friends of John Mikulin",
+  "candidate": "John K. Mikulin",
+  "notice": "https://pcfb.ny.gov/august-21-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "18",
+  "filer_id": "591239",
+  "committee": "Friends of Charlene Jackson",
+  "candidate": "Charlene Jackson",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "18",
+  "filer_id": "580678",
+  "committee": "Friends of Noah Burroughs 2026",
+  "candidate": "Noah Burroughs",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "2",
+  "filer_id": "403925",
+  "committee": "Friends of Jodi Giglio",
+  "candidate": "Jodi A. Giglio",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "20",
+  "filer_id": "456206",
+  "committee": "Eric Ari Brown for Assembly 2026",
+  "candidate": "Eric G. Brown",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "21",
+  "filer_id": "496487",
+  "committee": "Judy 2026",
+  "candidate": "Judy A. Griffin",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "21",
+  "filer_id": "591175",
+  "committee": "Villacci for NYS Assembly",
+  "candidate": "Irene Villacci",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "23",
+  "filer_id": "570106",
+  "committee": "Scala for New York",
+  "candidate": "Mike Scala",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "23",
+  "filer_id": "570021",
+  "committee": "Osina for NY",
+  "candidate": "Pesach Osina",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "23",
+  "filer_id": "580756",
+  "committee": "Sullivan For State Assembly",
+  "candidate": "Thomas P. Sullivan",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "26",
+  "filer_id": "456112",
+  "committee": "Friends of Edward Braunstein 2026",
+  "candidate": "Edward C Braunstein",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "26",
+  "filer_id": "591152",
+  "committee": "Rob 2026",
+  "candidate": "Robert J. Speranza",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "3",
+  "filer_id": "414194",
+  "committee": "Friends of Joe DeStefano",
+  "candidate": "Joseph P. De Stefano",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "3",
+  "filer_id": "591109",
+  "committee": "Slaughter for New York",
+  "candidate": "Joshua Slaughter",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "30",
+  "filer_id": "569198",
+  "committee": "Somu For New York",
+  "candidate": "Somnath C. Ghimire",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "30",
+  "filer_id": "591106",
+  "committee": "Shamsul for Assembly",
+  "candidate": "Shamsul Haque",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "30",
+  "filer_id": "591219",
+  "committee": "Martinez for Queens",
+  "candidate": "Patrick Martinez",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "30",
+  "filer_id": "590876",
+  "committee": "Castro for Queens",
+  "candidate": "Brandon Castro",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "32",
+  "filer_id": "580782",
+  "committee": "LeGrand for the People",
+  "candidate": "Latoya L. LeGrand",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "32",
+  "filer_id": "590950",
+  "committee": "Nathaniel for New York",
+  "candidate": "Nathaniel Hezekiah III",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "32",
+  "filer_id": "590988",
+  "committee": "Friends of Tunisia Morrison",
+  "candidate": "Tunisia Morrison",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "32",
+  "filer_id": "569279",
+  "committee": "Molla For Assembly District 32",
+  "candidate": "Mohammed Molla",
+  "notice": "https://pcfb.ny.gov/june-9-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "32",
+  "filer_id": "590999",
+  "committee": "Queen for Queens",
+  "candidate": "Queen Johnson",
+  "notice": "https://pcfb.ny.gov/may-19-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "32",
+  "filer_id": "154815",
+  "committee": "Committee To Elect Paul Nichols",
+  "candidate": "Paul M. Nichols",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "33",
+  "filer_id": "569289",
+  "committee": "Oster For Us",
+  "candidate": "Oster G Bryan",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "34",
+  "filer_id": "569262",
+  "committee": "Brian for NY",
+  "candidate": "Brian Romero",
+  "notice": "https://pcfb.ny.gov/june-9-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "34",
+  "filer_id": "591046",
+  "committee": "Rosa for Assembly",
+  "candidate": "Rosa Sanchez",
+  "notice": "https://pcfb.ny.gov/june-9-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "36",
+  "filer_id": "569497",
+  "committee": "Rana for Assembly",
+  "candidate": "Rana Abdelhamid",
+  "notice": "https://pcfb.ny.gov/january-27-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "36",
+  "filer_id": "569390",
+  "committee": "Diana for Queens",
+  "candidate": "Diana Moreno",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "36",
+  "filer_id": "528414",
+  "committee": "Mary Jobaida For Assembly",
+  "candidate": "Meherunnisa Jobaida",
+  "notice": "https://pcfb.ny.gov/june-9-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "37",
+  "filer_id": "580660",
+  "committee": "Samantha for Queens",
+  "candidate": "Samantha Kattan",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "37",
+  "filer_id": "591193",
+  "committee": "Melissa Orlando for Assembly",
+  "candidate": "Melissa A Orlando",
+  "notice": "https://pcfb.ny.gov/july-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "38",
+  "filer_id": "580533",
+  "committee": "David for Queens 2026",
+  "candidate": "David Orkin",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "39",
+  "filer_id": "308789",
+  "committee": "Catalina for New York",
+  "candidate": "Catalina Cruz",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "4",
+  "filer_id": "549099",
+  "committee": "Friends of Will Sussman",
+  "candidate": "Will Sussman",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "4",
+  "filer_id": "496521",
+  "committee": "Friends of Kassay for Assembly",
+  "candidate": "Rebecca Kassay",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "44",
+  "filer_id": "8345",
+  "committee": "Friends Of Robert Carroll",
+  "candidate": "Robert C. Carroll",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "45",
+  "filer_id": "382221",
+  "committee": "Saban for Brooklyn",
+  "candidate": "Joey Cohen Saban",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "45",
+  "filer_id": "528178",
+  "committee": "Michael for Re- Election 2026",
+  "candidate": "Michael Novakhov",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "46",
+  "filer_id": "528371",
+  "committee": "CMC for NY",
+  "candidate": "Christopher M McCreight",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "46",
+  "filer_id": "414297",
+  "committee": "ABK For Assembly",
+  "candidate": "Alec Brook-Krasny",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "46",
+  "filer_id": "580746",
+  "committee": "Joe for Brooklyn 2026",
+  "candidate": "Joseph Anthony Santangelo",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "47",
+  "filer_id": "591116",
+  "committee": "Friends of Bill Colton 26",
+  "candidate": "William Colton",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "47",
+  "filer_id": "414294",
+  "committee": "Friends of Bill Colton 24",
+  "candidate": "William Colton",
+  "notice": "https://pcfb.ny.gov/may-28-2025-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "49",
+  "filer_id": "580698",
+  "committee": "Joyce For New York",
+  "candidate": "Joyce Xiaoqiong Xie",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "49",
+  "filer_id": "569531",
+  "committee": "Lester 4 NY 2026",
+  "candidate": "Lester Chang",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "5",
+  "filer_id": "382194",
+  "committee": "Smith for New York",
+  "candidate": "Doug M. Smith",
+  "notice": "https://pcfb.ny.gov/november-18-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "50",
+  "filer_id": "445873",
+  "committee": "Emily Gallagher for the Fighting 50th",
+  "candidate": "Emily Gallagher",
+  "notice": "https://pcfb.ny.gov/april-15-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "52",
+  "filer_id": "580485",
+  "committee": "Lydia Green 4 BK",
+  "candidate": "Lydia Bella Green",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "52",
+  "filer_id": "496381",
+  "committee": "Jo Anne for Assembly 2026",
+  "candidate": "Jo Anne Simon",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "54",
+  "filer_id": "308895",
+  "committee": "Friends of Erik M. Dilan",
+  "candidate": "Erik Martin Dilan",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "54",
+  "filer_id": "569379",
+  "committee": "Christian Celeste Tate 2026",
+  "candidate": "Christian Celeste Tate",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "56",
+  "filer_id": "382328",
+  "committee": "Zinerman For NY Assembly 56",
+  "candidate": "Stefani L. Zinerman",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "56",
+  "filer_id": "569284",
+  "committee": "Eon Huntley 2026",
+  "candidate": "Eon Huntley",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "57",
+  "filer_id": "496652",
+  "committee": "Phara For NY 2026",
+  "candidate": "Phara Souffrant Forrest",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "59",
+  "filer_id": "569411",
+  "committee": "Jibreel Jalloh for Assembly",
+  "candidate": "Jibreel Jalloh",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "59",
+  "filer_id": "569602",
+  "committee": "Friends of Jaime 2026",
+  "candidate": "Jaime R. Williams",
+  "notice": "https://pcfb.ny.gov/october-13-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "60",
+  "filer_id": "591194",
+  "committee": "Ramsay4Assembly",
+  "candidate": "Norman Ramsay",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "61",
+  "filer_id": "591125",
+  "committee": "CASEY OCONNOR MANASIA FOR ASSEMBLY",
+  "candidate": "Casey O'Connor- Manasia",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "62",
+  "filer_id": "414303",
+  "committee": "Reilly for New York",
+  "candidate": "Michael W Reilly",
+  "notice": "https://pcfb.ny.gov/april-15-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "63",
+  "filer_id": "590910",
+  "committee": "Mobilia 2026",
+  "candidate": "Matthew Mobilia",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "63",
+  "filer_id": "456199",
+  "committee": "Sam Pirozzolo For Assembly",
+  "candidate": "Sam Pirozzolo",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "64",
+  "filer_id": "580597",
+  "committee": "Tim for Assembly",
+  "candidate": "Qorraj Shpetim",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "64",
+  "filer_id": "591048",
+  "committee": "Tannousis 2026",
+  "candidate": "Michael Tannousis",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "65",
+  "filer_id": "591076",
+  "committee": "Friends of Mariama James",
+  "candidate": "Mariama N. James",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "65",
+  "filer_id": "216680",
+  "committee": "Illapa for New York",
+  "candidate": "Illapa Sairitupac",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "65",
+  "filer_id": "591180",
+  "committee": "Wei-Li for NY",
+  "candidate": "Wei-Li Tjong",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "65",
+  "filer_id": "590986",
+  "committee": "Jasmin for New York",
+  "candidate": "Jasmin Sanchez",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "65",
+  "filer_id": "590884",
+  "committee": "Helen4NYC26",
+  "candidate": "Helen Qiu",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "65",
+  "filer_id": "591053",
+  "committee": "Lilah Mejia for Assembly",
+  "candidate": "Lilah Mejia",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "65",
+  "filer_id": "591074",
+  "committee": "Jacky Wong 2026",
+  "candidate": "Jay Jacky Wong",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "66",
+  "filer_id": "580564",
+  "committee": "Siffert for Assembly",
+  "candidate": "David Alfasi Siffert",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "66",
+  "filer_id": "580310",
+  "committee": "Ben Yee for Assembly",
+  "candidate": "Benjamin Yee",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "66",
+  "filer_id": "569369",
+  "committee": "Jeannine Kiely for NY",
+  "candidate": "Jeannine Kiely",
+  "notice": "https://pcfb.ny.gov/april-15-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "66",
+  "filer_id": "580595",
+  "committee": "Friends of Corinne Arnold",
+  "candidate": "Corinne Arnold",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "66",
+  "filer_id": "580202",
+  "committee": "Furhan for Assembly",
+  "candidate": "Furhan Ahmad",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "66",
+  "filer_id": "580510",
+  "committee": "Ryder for New York 2026",
+  "candidate": "Ryder B. Kessler",
+  "notice": "https://pcfb.ny.gov/may-19-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "68",
+  "filer_id": "591051",
+  "committee": "Ayala2026",
+  "candidate": "Diana Ayala",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "68",
+  "filer_id": "528203",
+  "committee": "Friends of Eddie Gibbs",
+  "candidate": "Edward Gibbs",
+  "notice": "https://pcfb.ny.gov/may-19-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "68",
+  "filer_id": "528455",
+  "committee": "FOTM 2026",
+  "candidate": "Tamika Mapp",
+  "notice": "https://pcfb.ny.gov/june-9-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "69",
+  "filer_id": "549010",
+  "committee": "Eli for NY",
+  "candidate": "Eli Clemans Northrup",
+  "notice": "https://pcfb.ny.gov/april-15-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "69",
+  "filer_id": "569332",
+  "committee": "Stephanie Ruskay for NY",
+  "candidate": "Stephanie Rachel Ruskay",
+  "notice": "https://pcfb.ny.gov/april-15-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "7",
+  "filer_id": "591243",
+  "committee": "DawnMarie For New York",
+  "candidate": "DawnMarie Kuhn",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "7",
+  "filer_id": "591041",
+  "committee": "Friends of Trish Kopp",
+  "candidate": "Patricia Kopp",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "70",
+  "filer_id": "414322",
+  "committee": "WRIGHT FOR NY",
+  "candidate": "Jordan J G Wright",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "70",
+  "filer_id": "569428",
+  "committee": "Friends of Conrad Blackburn",
+  "candidate": "Conrad Blackburn",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "71",
+  "filer_id": "569308",
+  "committee": "Mas Segura",
+  "candidate": "Julien Segura",
+  "notice": "https://pcfb.ny.gov/may-19-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "75",
+  "filer_id": "591237",
+  "committee": "Committee to elect Cristina Fontanelli",
+  "candidate": "Christine Fontanelli",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "75",
+  "filer_id": "569330",
+  "committee": "Tony for New York",
+  "candidate": "Tony Simone",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "8",
+  "filer_id": "591206",
+  "committee": "Lynn Trupiano- Okeefe Assembly",
+  "candidate": "Lynn Trupiano-O'Keefe",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "81",
+  "filer_id": "527765",
+  "committee": "Evers 2026",
+  "candidate": "Morgan Evers",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "81",
+  "filer_id": "456111",
+  "committee": "Assemblyman Jeffrey Dinowitz 2026",
+  "candidate": "Jeffrey Dinowitz",
+  "notice": "https://pcfb.ny.gov/april-15-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "82",
+  "filer_id": "506758",
+  "committee": "Kuhl82AD",
+  "candidate": "Jake Martin Kuhl",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "82",
+  "filer_id": "590834",
+  "committee": "Team Guanill",
+  "candidate": "Irene Gail Guanill",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "82",
+  "filer_id": "371608",
+  "committee": "Benedetto for the Bronx",
+  "candidate": "Michael R Benedetto",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "86",
+  "filer_id": "569295",
+  "committee": "Friends of Shery Olivo",
+  "candidate": "Shery Olivo",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "87",
+  "filer_id": "569717",
+  "committee": "Zakir for the Bronx",
+  "candidate": "Zakir Choudhury",
+  "notice": "https://pcfb.ny.gov/november-18-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "87",
+  "filer_id": "18659",
+  "committee": "Friends Of Karines Reyes",
+  "candidate": "Karines Reyes",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "90",
+  "filer_id": "580741",
+  "committee": "Frank Jereis for Assembly",
+  "candidate": "Frank Jereis",
+  "notice": "https://pcfb.ny.gov/october-13-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "90",
+  "filer_id": "414518",
+  "committee": "Friends of John Isaac",
+  "candidate": "John Isaac",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "90",
+  "filer_id": "580771",
+  "committee": "Garcia for Yonkers",
+  "candidate": "Jeannette Garcia",
+  "notice": "https://pcfb.ny.gov/may-19-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "92",
+  "filer_id": "456300",
+  "committee": "Shimsky for Assembly 2026",
+  "candidate": "MaryJane C Shimsky",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "92",
+  "filer_id": "591128",
+  "committee": "Committee to Elect Bob Welch",
+  "candidate": "Robert J Welch",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "94",
+  "filer_id": "456155",
+  "committee": "Friends of Matt Slater 2026",
+  "candidate": "Matthew Slater",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "95",
+  "filer_id": "580281",
+  "committee": "Dana for Assembly",
+  "candidate": "Dana Levenberg",
+  "notice": "https://pcfb.ny.gov/november-18-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "95",
+  "filer_id": "591178",
+  "committee": "LAURIE RYAN 4NY",
+  "candidate": "Laurie Ryan",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "96",
+  "filer_id": "527726",
+  "committee": "Carroll for Assembly 2026",
+  "candidate": "Patrick J Carroll",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "96",
+  "filer_id": "580688",
+  "committee": "Brett Yagel for NY",
+  "candidate": "Brett L. Yagel",
+  "notice": "https://pcfb.ny.gov/may-19-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "96",
+  "filer_id": "590862",
+  "committee": "P.T. Thomas for NY Assembly",
+  "candidate": "Pottakulathu T. Thomas",
+  "notice": "https://pcfb.ny.gov/june-23-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "97",
+  "filer_id": "590881",
+  "committee": "Friends of Rob Bonomolo",
+  "candidate": "Robert Bonomolo",
+  "notice": "https://pcfb.ny.gov/may-19-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "99",
+  "filer_id": "580822",
+  "committee": "Vargus for Assembly",
+  "candidate": "Richard Vargus",
+  "notice": "https://pcfb.ny.gov/november-18-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "Member of Assembly",
+  "district": "99",
+  "filer_id": "456165",
+  "committee": "Eachus for Assembly 99",
+  "candidate": "Christopher W. Eachus",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Comptroller",
+  "district": "",
+  "filer_id": "549106",
+  "committee": "Raj Goyle for New York",
+  "candidate": "Rajeev Kumar Goyle",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Comptroller",
+  "district": "",
+  "filer_id": "527656",
+  "committee": "Drew Warshaw for New York",
+  "candidate": "Drew Warshaw",
+  "notice": "https://pcfb.ny.gov/may-19-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Comptroller",
+  "district": "",
+  "filer_id": "308716",
+  "committee": "DiNapoli for New York",
+  "candidate": "Thomas P. DiNapoli",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Comptroller",
+  "district": "",
+  "filer_id": "569719",
+  "committee": "HERNANDEZ FOR NEW YORK",
+  "candidate": "Joseph Hernandez",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "1",
+  "filer_id": "496416",
+  "committee": "Palumbo for Senate 2026",
+  "candidate": "Anthony H. Palumbo",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "1",
+  "filer_id": "591082",
+  "committee": "Chris Murray for State Senate",
+  "candidate": "E. Christopher Murray",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "11",
+  "filer_id": "580695",
+  "committee": "Pamela for NYS",
+  "candidate": "Pamela H Michos",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "11",
+  "filer_id": "445875",
+  "committee": "Friends of Toby Stavisky 2026",
+  "candidate": "Toby Ann Stavisky",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "12",
+  "filer_id": "569740",
+  "committee": "Aber for Senate",
+  "candidate": "Aber Abdelkareem Kawas",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "12",
+  "filer_id": "404044",
+  "committee": "Raga for New York",
+  "candidate": "Steven B. Raga",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "13",
+  "filer_id": "445853",
+  "committee": "People For JGR 2026",
+  "candidate": "Jessica Gonzalez-Rojas",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "13",
+  "filer_id": "580402",
+  "committee": "Hiram 26",
+  "candidate": "Hiram Monserrate",
+  "notice": "https://pcfb.ny.gov/june-9-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "13",
+  "filer_id": "445853",
+  "committee": "People For JGR 2026",
+  "candidate": "Jessica Gonzalez- Rojas",
+  "notice": "https://pcfb.ny.gov/october-13-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "13",
+  "filer_id": "580612",
+  "committee": "Ramos for State Senate 2026",
+  "candidate": "Jessica Ramos",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "17",
+  "filer_id": "496606",
+  "committee": "CHAN26",
+  "candidate": "Stephen T. Chan",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "17",
+  "filer_id": "580618",
+  "committee": "Friends of Larry He",
+  "candidate": "Larry He",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "2",
+  "filer_id": "591703",
+  "committee": "Harjot for New York",
+  "candidate": "Harjot Singh",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "22",
+  "filer_id": "517207",
+  "committee": "Sam Sutton for NYS Senate",
+  "candidate": "Solomon Sam Sutton",
+  "notice": "https://pcfb.ny.gov/may-7-2025-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "22",
+  "filer_id": "445478",
+  "committee": "Nachman Carl Caller for NYS Senate",
+  "candidate": "Carl Caller",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "23",
+  "filer_id": "580769",
+  "committee": "Russ for Us",
+  "candidate": "Ruslan Shamal",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "23",
+  "filer_id": "456128",
+  "committee": "JESSICA FOR NY 26",
+  "candidate": "Jessica Scarcella- Spanton",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "23",
+  "filer_id": "580766",
+  "committee": "Omar Mohamad for New York State Senate",
+  "candidate": "Omar Mohamad",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "23",
+  "filer_id": "456128",
+  "committee": "JESSICA FOR NY 26",
+  "candidate": "Jessica Scarcella-Spanton",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "24",
+  "filer_id": "580677",
+  "committee": "Alexis for New York",
+  "candidate": "Alexis Rodriguez",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "24",
+  "filer_id": "591155",
+  "committee": "ANDREW LANZA FOR STATEN ISLAND",
+  "candidate": "Andrew J. Lanza",
+  "notice": "https://pcfb.ny.gov/november-18-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "25",
+  "filer_id": "382186",
+  "committee": "Committee to Elect Marlon Rice",
+  "candidate": "Marlon Rice",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "25",
+  "filer_id": "456378",
+  "committee": "Jabari for State Senate 2026",
+  "candidate": "Jabari Brisport",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "26",
+  "filer_id": "580824",
+  "committee": "STAND WITH TOM",
+  "candidate": "Tom A. Stanten",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "26",
+  "filer_id": "456326",
+  "committee": "Andrew Gounardes for State Senate 2026",
+  "candidate": "Andrew Gounardes",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "27",
+  "filer_id": "590922",
+  "committee": "Niou for New York",
+  "candidate": "Yuh-Line Niou",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "27",
+  "filer_id": "319624",
+  "committee": "Grace Lee for New York",
+  "candidate": "Grace Lee",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "28",
+  "filer_id": "580285",
+  "committee": "Alina for NY",
+  "candidate": "Alina Bonsell",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "3",
+  "filer_id": "496633",
+  "committee": "Murray for New York",
+  "candidate": "Dean Murray",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "31",
+  "filer_id": "517368",
+  "committee": "Jackson for Senate 2026",
+  "candidate": "Robert Jackson",
+  "notice": "https://pcfb.ny.gov/june-23-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "31",
+  "filer_id": "580568",
+  "committee": "Invictus USA",
+  "candidate": "Nayma Silver-Matos",
+  "notice": "https://pcfb.ny.gov/june-23-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "35",
+  "filer_id": "580704",
+  "committee": "Merante for NY Senate",
+  "candidate": "Anthony J. Merante",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "38",
+  "filer_id": "456053",
+  "committee": "Bill Weber for Senate 2026",
+  "candidate": "William J Weber",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "38",
+  "filer_id": "580325",
+  "committee": "Joe Rand for Rockland",
+  "candidate": "Joseph Rand",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "39",
+  "filer_id": "549026",
+  "committee": "Menist for Senate",
+  "candidate": "Evan Robert Menist",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "39",
+  "filer_id": "549093",
+  "committee": "Friends of Lisa Kaul 4 NYS",
+  "candidate": "Lisa R. Kaul",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "39",
+  "filer_id": "506855",
+  "committee": "Rolison For NY 2026",
+  "candidate": "Robert G Rolison",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "4",
+  "filer_id": "569851",
+  "committee": "Wakefield For Senate",
+  "candidate": "Brianne Wakefield",
+  "notice": "https://pcfb.ny.gov/november-18-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "4",
+  "filer_id": "456367",
+  "committee": "Monica for NY 2026",
+  "candidate": "Monica R. Martinez",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "40",
+  "filer_id": "591221",
+  "committee": "Esposito For NY",
+  "candidate": "Sergio J Esposito",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "40",
+  "filer_id": "445743",
+  "committee": "Pete Harckham for NY 26",
+  "candidate": "Peter Harckham",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "41",
+  "filer_id": "506858",
+  "committee": "Hinchey for NY",
+  "candidate": "Michelle Hinchey",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "42",
+  "filer_id": "496616",
+  "committee": "Skoufis for NY Senate",
+  "candidate": "James Skoufis",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "43",
+  "filer_id": "506864",
+  "committee": "Friends of Jake Ashby 2026",
+  "candidate": "Jacob Christopher Ashby",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "43",
+  "filer_id": "569247",
+  "committee": "Devin Lander for Senate",
+  "candidate": "Devin Lander",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "44",
+  "filer_id": "446000",
+  "committee": "Tedisco for Senate 2026",
+  "candidate": "James N. Tedisco",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "44",
+  "filer_id": "590867",
+  "committee": "Friends of Sarah Rogerson",
+  "candidate": "Sarah Rogerson",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "44",
+  "filer_id": "580712",
+  "committee": "Nelson for NYS",
+  "candidate": "Patrick F. Nelson",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "45",
+  "filer_id": "580693",
+  "committee": "Melissa Seale for Senate",
+  "candidate": "Melissa Teresa Seale",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "45",
+  "filer_id": "8056",
+  "committee": "Stec for Senate",
+  "candidate": "Daniel G. Stec",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "46",
+  "filer_id": "445891",
+  "committee": "Friends of Patricia Fahy 2026",
+  "candidate": "Patricia A. Fahy",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "46",
+  "filer_id": "591105",
+  "committee": "Friends of Martha McHugh",
+  "candidate": "Martha McHugh",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "48",
+  "filer_id": "580424",
+  "committee": "McCarron for Senate",
+  "candidate": "Richard McCarron",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "48",
+  "filer_id": "445982",
+  "committee": "Friends of Rachel May 2026",
+  "candidate": "Rachel May",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "49",
+  "filer_id": "227512",
+  "committee": "Friends of Walczyk",
+  "candidate": "Mark C. Walczyk",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "49",
+  "filer_id": "591070",
+  "committee": "Friends of Cassie Robbins-Forbus",
+  "candidate": "Cassie Robbins- Forbus",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "5",
+  "filer_id": "445867",
+  "committee": "Steve Rhoads for Senate 2026",
+  "candidate": "Steven D. Rhoads",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "50",
+  "filer_id": "445987",
+  "committee": "Chris Ryan for CNY 26",
+  "candidate": "Christopher J. Ryan",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "50",
+  "filer_id": "580454",
+  "committee": "Corl For Senate",
+  "candidate": "James Edward Corl",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "51",
+  "filer_id": "527663",
+  "committee": "Friends of Chris Tague 2026",
+  "candidate": "Christopher Tague",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "51",
+  "filer_id": "414488",
+  "committee": "Michele Frazier for 51",
+  "candidate": "Michele L Frazier",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "51",
+  "filer_id": "580682",
+  "committee": "Terry Bernardo for NYS Senate",
+  "candidate": "Terry L. Blosser- Bernardo",
+  "notice": "https://pcfb.ny.gov/july-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "51",
+  "filer_id": "580682",
+  "committee": "Terry Bernardo for NYS Senate",
+  "candidate": "Terry L. Blosser-Bernardo",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "52",
+  "filer_id": "591247",
+  "committee": "Friends of Mike Bolles",
+  "candidate": "Michael Stephen Bolles",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "52",
+  "filer_id": "456058",
+  "committee": "Webb For State Senate",
+  "candidate": "Lea Webb",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "53",
+  "filer_id": "496610",
+  "committee": "Friends of Joe Griffo",
+  "candidate": "Joseph A. Griffo",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "53",
+  "filer_id": "580566",
+  "committee": "Friends of Mandi Drake",
+  "candidate": "Mandi E Drake",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "54",
+  "filer_id": "456161",
+  "committee": "Scott Comegys for New York State",
+  "candidate": "Christopher Scott Comegys",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "54",
+  "filer_id": "414323",
+  "committee": "Pam Helming For Senate",
+  "candidate": "Pamela A Helming",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "54",
+  "filer_id": "528327",
+  "committee": "Mills for NY Senate",
+  "candidate": "Michael P Mills",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "55",
+  "filer_id": "591233",
+  "committee": "Christopher Brown for State Senate",
+  "candidate": "Christopher Brown",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "55",
+  "filer_id": "456325",
+  "committee": "Samra Brouk for State Senate",
+  "candidate": "Samra G. Brouk",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "56",
+  "filer_id": "591159",
+  "committee": "Orlando for Senate",
+  "candidate": "Orlando J. Rivera",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "57",
+  "filer_id": "371726",
+  "committee": "Borrello for Senate",
+  "candidate": "George M. Borrello",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "57",
+  "filer_id": "590887",
+  "committee": "Victoria for State Senate",
+  "candidate": "Victoria A Guite- Williams",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "58",
+  "filer_id": "496619",
+  "committee": "Friends of Tom O'Mara 2026",
+  "candidate": "Thomas F. O'Mara",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "6",
+  "filer_id": "456052",
+  "committee": "Siela for Senate",
+  "candidate": "Siela A Bynoe",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "61",
+  "filer_id": "569429",
+  "committee": "Jon Rivera for State Senate",
+  "candidate": "Jonathan D. Rivera",
+  "notice": "https://pcfb.ny.gov/may-5-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "61",
+  "filer_id": "580615",
+  "committee": "Friends of Jeremy Zellner",
+  "candidate": "Jeremy Zellner",
+  "notice": "https://pcfb.ny.gov/may-19-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "61",
+  "filer_id": "580611",
+  "committee": "Gagliardo for Senate",
+  "candidate": "Dan Gagliardo",
+  "notice": "https://pcfb.ny.gov/march-10-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "63",
+  "filer_id": "414556",
+  "committee": "Friends of April Baskin 2026",
+  "candidate": "April Nicole McCants- Baskin",
+  "notice": "https://pcfb.ny.gov/september-1-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "63",
+  "filer_id": "591224",
+  "committee": "Friends of Geoff Szymanski",
+  "candidate": "Geoffrey M. Szymanski",
+  "notice": "https://pcfb.ny.gov/october-5-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "7",
+  "filer_id": "591597",
+  "committee": "Blumencranz For Senate",
+  "candidate": "Jacob Ryan Blumencranz",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "7",
+  "filer_id": "580573",
+  "committee": "Rory for New York",
+  "candidate": "Rory Lancman",
+  "notice": "https://pcfb.ny.gov/june-30-2026-public-matching-funds-distribution-part-1"
+ },
+ {
+  "office": "State Senator",
+  "district": "8",
+  "filer_id": "527697",
+  "committee": "Gandolfo for NY 2026",
+  "candidate": "Jarett C. Gandolfo",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "8",
+  "filer_id": "590937",
+  "committee": "Friends of Josh Taveras",
+  "candidate": "Joshua Taveras",
+  "notice": "https://pcfb.ny.gov/october-26-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "9",
+  "filer_id": "456194",
+  "committee": "Friends of Patricia Canzoneri-Fitzpatrick",
+  "candidate": "Patricia M Canzoneri- Fitzpatrick",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ },
+ {
+  "office": "State Senator",
+  "district": "9",
+  "filer_id": "591120",
+  "committee": "Vider for Senate",
+  "candidate": "Lisa M. Vider",
+  "notice": "https://pcfb.ny.gov/september-17-2026-public-matching-funds-distribution"
+ }
+]
