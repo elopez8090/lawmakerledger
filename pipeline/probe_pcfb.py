@@ -19,12 +19,13 @@ OUT = os.path.join(ROOT, "reports", "ny_probe")
 BASE = "https://pcfb.ny.gov"
 
 
-def get(url):
+def get(url, raw=False):
     for attempt in range(3):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "LawmakerLedger probe (lawmakerledger.com)"})
             with urllib.request.urlopen(req, timeout=60) as r:
-                return r.read().decode("utf-8", "ignore")
+                b = r.read()
+                return b if raw else b.decode("utf-8", "ignore")
         except Exception as e:  # noqa
             print("retry", url, e, flush=True)
             time.sleep(5)
@@ -44,20 +45,26 @@ for page in range(0, 8):
     pages |= found
 print(len(pages), "payment notices", flush=True)
 
+import io
+import pdfplumber
+
 rows = {}
 for p in sorted(pages):
-    doc = get(BASE + p)
-    if not os.path.exists(os.path.join(OUT, "pcfb_sample.html")):
-        os.makedirs(OUT, exist_ok=True)
-        open(os.path.join(OUT, "pcfb_sample.html"), "w").write(doc)
-    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", doc, re.S):
-        cells = [text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S)]
-        if len(cells) < 4 or not re.match(r"\d+\s*-", cells[2] or ""):
-            continue
-        fid, cname = [x.strip() for x in cells[2].split("-", 1)]
-        key = (fid, cells[3])
-        rows[key] = {"office": cells[0], "district": cells[1], "filer_id": fid, "committee": cname,
-                     "candidate": cells[3], "notice": BASE + p}
+    blob = get(BASE + p, raw=True) or b""
+    if not blob.startswith(b"%PDF"):
+        print("not a pdf:", p, flush=True)
+        continue
+    with pdfplumber.open(io.BytesIO(blob)) as pdf:
+        for pg in pdf.pages:
+            for table in pg.extract_tables():
+                for cells in table:
+                    cells = [re.sub(r"\s+", " ", c or "").strip() for c in cells]
+                    hit = next((i for i, c in enumerate(cells) if re.match(r"^\d{2,7}\s*-\s*\S", c)), None)
+                    if hit is None or hit < 2 or len(cells) < hit + 2:
+                        continue
+                    fid, cname = [x.strip() for x in cells[hit].split("-", 1)]
+                    rows[(fid, cells[hit + 1])] = {"office": cells[hit - 2], "district": cells[hit - 1], "filer_id": fid,
+                                                   "committee": cname, "candidate": cells[hit + 1], "notice": BASE + p}
     time.sleep(0.5)
 print(len(rows), "unique candidate-committee rows", flush=True)
 os.makedirs(OUT, exist_ok=True)
