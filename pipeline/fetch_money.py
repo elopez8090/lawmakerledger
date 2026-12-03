@@ -99,9 +99,20 @@ def words(s):
     return set(re.findall(r"[a-z]+", s))
 
 
+REVERSE_NICK = defaultdict(set)
+for full, nicks in NICKNAMES.items():
+    for n in nicks:
+        REVERSE_NICK[n].add(full)
+REVERSE_NICK["ed"] |= {"edwin", "edgar"}
+REVERSE_NICK["al"] |= {"albert", "alan", "allen", "alfred"}
+REVERSE_NICK["dave"] |= {"david"}
+REVERSE_NICK["doug"] |= {"douglas"}
+REVERSE_NICK["chris"] |= {"christine", "christina"}
+
+
 def first_names(given):
-    g = (given or "").split()[0].lower() if given else ""
-    return {g, *NICKNAMES.get(g, [])} - {""}
+    g = unicodedata.normalize("NFKD", (given or "").split()[0] if given else "").encode("ascii", "ignore").decode().lower()
+    return {g, *NICKNAMES.get(g, []), *REVERSE_NICK.get(g, set())} - {""}
 
 
 def in_list(ids):
@@ -123,15 +134,40 @@ def load_overrides():
     return adds, removes
 
 
-def match_committees(legislators, committees):
-    """Return {legislator_id: [filer_id,...]}, plus review notes."""
+def match_committees(legislators, committees, candidates):
+    """Return {legislator_id: [filer_id,...]}, plus review notes.
+
+    Rule A: the committee name has the legislator's last name AND first name (or nickname).
+    Rule B: the committee name has only the last name, AND exactly one active candidate for
+            State Senate or Assembly anywhere in New York has that last name, AND that
+            candidate is this legislator (same name, same chamber and district).
+    Everything else is left for human review."""
     by_leg, claims = defaultdict(list), defaultdict(list)
+    office = {"upper": "State Senator", "lower": "Member of Assembly"}
+    surname_candidates = defaultdict(list)
+    for cand in candidates:
+        nm = words(cand["filer_name"])
+        for leg in legislators:
+            last = words(leg["family_name"] or leg["name"].split()[-1])
+            if last and last <= nm:
+                surname_candidates[frozenset(last)].append(cand)
     for c in committees:
         cw = words(c["filer_name"])
         for leg in legislators:
             last = words(leg["family_name"] or leg["name"].split()[-1])
-            if last and last <= cw and (first_names(leg["given_name"] or leg["name"]) & cw):
-                claims[c["filer_id"]].append(leg["id"])
+            if not last or not last <= cw:
+                continue
+            if first_names(leg["given_name"] or leg["name"]) & cw:
+                claims[c["filer_id"]].append(leg["id"])              # rule A
+                continue
+            cands = {x["filer_id"]: x for x in surname_candidates[frozenset(last)]}.values()
+            if len(cands) == 1:
+                cand = next(iter(cands))
+                same_person = (first_names(leg["given_name"] or leg["name"]) & words(cand["filer_name"])
+                               and cand.get("office_desc") == office.get(leg["chamber"])
+                               and str(cand.get("district") or "").lstrip("0") == str(leg["district"]).lstrip("0"))
+                if same_person:
+                    claims[c["filer_id"]].append(leg["id"])          # rule B
     review = []
     for fid, legs in claims.items():
         if len(legs) == 1:
@@ -169,7 +205,10 @@ def fetch():
     committees = [c for c in committees if c["filer_id"] in active]
     print(f"{len(committees)} candidate committees with contributions in the cycle", flush=True)
 
-    by_leg, review = match_committees(legislators, committees)
+    candidates = soql_all(FILERS, select="filer_id,filer_name,office_desc,district,filer_status",
+                          where="compliance_type_desc='CANDIDATE' AND filer_type_desc='State' AND filer_status='ACTIVE' "
+                                "AND office_desc in('State Senator','Member of Assembly')")
+    by_leg, review = match_committees(legislators, committees, candidates)
     matched = sorted({f for fs in by_leg.values() for f in fs})
     print(f"matched {len(matched)} committees to {len(by_leg)} of {len(legislators)} legislators; "
           f"{len(review)} committees need review", flush=True)
