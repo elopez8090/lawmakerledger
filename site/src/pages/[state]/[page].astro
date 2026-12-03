@@ -9,6 +9,8 @@ import MemberTable from '../../components/MemberTable.astro';
 import SectionTitle from '../../components/SectionTitle.astro';
 import EventItem from '../../components/EventItem.astro';
 import { eventsFor, countFor, hasCalendar } from '../../lib/events.js';
+import VoteRow from '../../components/VoteRow.astro';
+import { recordFor, prettyDate, sentence } from '../../lib/records.js';
 import {
   states, byState, stateByCode, byDistrict, partyClass, legislatorUrl,
   districtLabel, yearsSince, formatDate, updatedLabel, meta,
@@ -64,6 +66,8 @@ if (kind === 'person') {
   jsonld = { '@context': 'https://schema.org', '@type': 'GovernmentOrganization', name: `${st.name} ${chamber.name}`, url: new URL(`/${st.code}/${chamber.slug}/`, Astro.site).href };
 }
 const upcoming = kind === 'person' ? eventsFor(p.id, 5) : [];
+const rec = kind === 'person' ? recordFor(st.code, p.id) : null;
+const pct = (x) => (x == null ? '—' : `${x}%`);
 const upcomingTotal = kind === 'person' ? countFor(p.id) : 0;
 const calendarLink = hasCalendar(st.code) ? `/${st.code}/calendar/` : null;
 const officeLabel = (k) => ({ capitol: 'Capitol office', district: 'District office', primary: 'Office' }[k] || 'Office');
@@ -116,6 +120,47 @@ const socialLabel = { twitter: 'X (Twitter)', facebook: 'Facebook', instagram: '
         </div>
       </header>
 
+      {rec && (
+        <>
+          <SectionTitle icon="ballot" tone="sky">Voting record</SectionTitle>
+          <p class="muted" style="margin-top:-6px">
+            Roll-call votes in the {rec.sessions.join(', ')} session, from the official {st.name} legislative record.
+            {!rec.complete && <strong> Still loading: older bills from this session are being added nightly, so these totals will grow.</strong>}
+          </p>
+          <div class="stats">
+            <div class="stat"><div class="k">Roll-call votes</div><div class="v num">{rec.summary.votes.toLocaleString('en-US')}</div></div>
+            <div class="stat"><div class="k">Voted yes / no</div><div class="v num">{rec.summary.yes.toLocaleString('en-US')} / {rec.summary.no.toLocaleString('en-US')}</div></div>
+            <div class="stat"><div class="k">Missed votes</div><div class="v num">{rec.summary.missed.toLocaleString('en-US')} <span class="small muted">({pct(rec.summary.missed_pct)})</span></div></div>
+            <div class="stat"><div class="k">Votes with party majority</div><div class="v num">{pct(rec.summary.with_party_pct)}</div></div>
+          </div>
+          <p class="small muted" style="margin:8px 0 0">How these are counted: <a href="/methodology/#votes">methodology</a>.</p>
+
+          <h3 style="margin-top:22px">Most recent votes</h3>
+          <div class="table-scroll">
+            <table class="votes-table">
+              <thead><tr><th>Date</th><th>Bill</th><th>{p.name.split(' ').at(-1)}'s vote</th><th>Result</th></tr></thead>
+              <tbody>{rec.votes(10).map((v) => <VoteRow v={v} />)}</tbody>
+            </table>
+          </div>
+          <p style="margin-top:12px"><a class="btn" href={`/${st.code}/${p.slug}/votes/`}>See all {rec.summary.votes.toLocaleString('en-US')} votes →</a></p>
+
+          <SectionTitle icon="book" tone="gold">Bills sponsored</SectionTitle>
+          <p class="muted" style="margin-top:-6px">{p.name} is the main sponsor of {rec.summary.sponsored.toLocaleString('en-US')} bills this session{rec.summary.cosponsored ? ` and a co-sponsor of ${rec.summary.cosponsored.toLocaleString('en-US')} more` : ''}.</p>
+          {rec.summary.sponsored > 0 && (
+            <ul class="bill-list">
+              {rec.sponsored(10).map((b) => (
+                <li>
+                  <a href={b.u} rel="nofollow noopener" class="bill-link">{b.id}</a>
+                  <span>{b.t}</span>
+                  <span class="muted small">{b.st ? `${sentence(b.st)} · ` : ''}{prettyDate(b.d)}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+          {rec.summary.sponsored > 10 && <p class="small"><a href={`/${st.code}/${p.slug}/votes/#sponsored`}>See all {rec.summary.sponsored} sponsored bills →</a></p>}
+        </>
+      )}
+
       <SectionTitle icon="columns">Committees</SectionTitle>
       {p.committees.length === 0 ? (
         <p class="muted">No committee assignments are listed in our source data yet.</p>
@@ -164,11 +209,12 @@ const socialLabel = { twitter: 'X (Twitter)', facebook: 'Facebook', instagram: '
         ))}
       </div>
 
-      <SectionTitle icon="ballot" tone="sky">Votes, bills, donors and disclosures</SectionTitle>
+      <SectionTitle icon="ballot" tone="sky">{rec ? 'Donors and disclosures' : 'Votes, bills, donors and disclosures'}</SectionTitle>
       <div class="notice">
         <strong>Coming soon for {st.name}</strong>
-        We're adding {p.name}'s voting record, bills sponsored, campaign donors and financial disclosures.
-        Each will link to the official record it comes from.
+        {rec
+          ? `We're adding ${p.name}'s campaign donors and financial disclosures. Each will link to the official filing it comes from.`
+          : `We're adding ${p.name}'s voting record, bills sponsored, campaign donors and financial disclosures. Each will link to the official record it comes from.`}
       </div>
     </article>
 

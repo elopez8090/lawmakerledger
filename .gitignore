@@ -6,3 +6,5 @@ site/src/data/
 __pycache__/
 .env
 .DS_Store
+pipeline/cache/bills_*.json.gz
+pipeline/cache/*.tmp

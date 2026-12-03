@@ -1,0 +1,18 @@
+---
+import { voteLabel, voteTone, prettyDate, sentence } from '../lib/records.js';
+const { v } = Astro.props;
+---
+<tr data-text={`${v.bill.id} ${v.bill.t}`.toLowerCase()} data-vote={v.opt}>
+  <td class="nowrap">{prettyDate(v.date)}</td>
+  <td>
+    <a href={v.bill.u} rel="nofollow noopener" class="bill-link">{v.bill.id}</a>
+    <span class="vote-title">{v.bill.t}</span>
+    <span class="muted small">{v.chamber}{v.motion ? ` · ${v.motion}` : ''}</span>
+  </td>
+  <td><span class={`vote-badge ${voteTone(v.opt)}`}>{voteLabel(v.opt)}</span></td>
+  <td class="small">
+    {v.result ? sentence(v.result) : ''}
+    {v.counts && <span class="muted nowrap"> {v.counts.Y ?? 0}–{v.counts.N ?? 0}</span>}
+    {v.source && <><br /><a class="muted" href={v.source} rel="nofollow noopener">official record</a></>}
+  </td>
+</tr>

@@ -41,6 +41,27 @@ jobs:
           OPENSTATES_API_KEY: ${{ (github.event_name != 'push' || hashFiles('pipeline/cache/events_raw.json') == '') && secrets.OPENSTATES_API_KEY || '' }}
         run: python pipeline/fetch_events.py
 
+      - name: Restore saved bills and votes
+        uses: actions/cache/restore@v4
+        with:
+          path: pipeline/cache/bills_*.json.gz
+          key: bills-cache-${{ github.run_id }}
+          restore-keys: bills-cache-
+
+      - name: Get bills and votes for deep-data states
+        # Nightly: fetch changes + continue the backfill (up to 30 minutes).
+        # On a code push: reuse the saved copy, unless there isn't one yet.
+        env:
+          OPENSTATES_API_KEY: ${{ (github.event_name != 'push' || hashFiles('pipeline/cache/bills_*.json.gz') == '') && secrets.OPENSTATES_API_KEY || '' }}
+        run: python pipeline/fetch_bills.py
+
+      - name: Save bills and votes for the next run
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: pipeline/cache/bills_*.json.gz
+          key: bills-cache-${{ github.run_id }}
+
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm, cache-dependency-path: site/package-lock.json }
       - name: Build the website

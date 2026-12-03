@@ -1,0 +1,103 @@
+---
+// Full voting record and sponsored bills for one legislator: /ny/jane-doe/votes/
+import Base from '../../../layouts/Base.astro';
+import VoteRow from '../../../components/VoteRow.astro';
+import SectionTitle from '../../../components/SectionTitle.astro';
+import Portrait from '../../../components/Portrait.astro';
+import { byState, stateByCode, partyClass, districtLabel, legislatorUrl } from '../../../lib/data.js';
+import { records, recordFor, prettyDate, sentence } from '../../../lib/records.js';
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const state of Object.keys(records)) {
+    for (const p of byState[state] || []) {
+      if (records[state].people[p.id]) paths.push({ params: { state, page: p.slug }, props: { p } });
+    }
+  }
+  return paths;
+}
+const { p } = Astro.props;
+const st = stateByCode[p.state];
+const rec = recordFor(p.state, p.id);
+const all = rec.votes();
+const sponsored = rec.sponsored();
+const pct = (x) => (x == null ? '—' : `${x}%`);
+---
+<Base title={`${p.name} Voting Record: All ${rec.summary.votes.toLocaleString('en-US')} Votes (${st.name} ${p.chamber_name})`}
+      description={`Every roll-call vote cast by ${p.title} ${p.name} (${p.party_short}, ${districtLabel(p)}) in the ${rec.sessions.join(', ')} session, plus the ${rec.summary.sponsored} bills they sponsored, linked to official records.`}>
+  <header class="page-head bleed">
+    <div class="wrap">
+      <nav class="crumbs"><a href="/">Home</a> › <a href={`/${st.code}/`}>{st.name}</a> › <a href={legislatorUrl(p)}>{p.name}</a> › Voting record</nav>
+      <div class="profile-head">
+        <Portrait person={p} size="sm" />
+        <div>
+          <span class="kicker">Voting record · {rec.sessions.join(', ')}</span>
+          <h1>{p.name}</h1>
+          <p class="role" style="margin-bottom:0">{p.title}, {st.name} {p.chamber_name} · {districtLabel(p)} · <span class={`party ${partyClass(p.party_short)}`}>{p.party}</span></p>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="k">Roll-call votes</div><div class="v num">{rec.summary.votes.toLocaleString('en-US')}</div></div>
+        <div class="stat"><div class="k">Voted yes / no</div><div class="v num">{rec.summary.yes.toLocaleString('en-US')} / {rec.summary.no.toLocaleString('en-US')}</div></div>
+        <div class="stat"><div class="k">Missed votes</div><div class="v num">{rec.summary.missed.toLocaleString('en-US')} <span class="small muted">({pct(rec.summary.missed_pct)})</span></div></div>
+        <div class="stat"><div class="k">Votes with party majority</div><div class="v num">{pct(rec.summary.with_party_pct)}</div></div>
+      </div>
+      {!rec.complete && <p class="small" style="margin:12px 0 0"><strong>Still loading:</strong> older bills from this session are being added nightly.</p>}
+    </div>
+  </header>
+
+  <SectionTitle icon="ballot" tone="sky">All votes</SectionTitle>
+  <div class="table-tools" data-vote-tools>
+    <input type="search" placeholder="Filter by bill number or subject" aria-label="Filter votes" data-q />
+    <select aria-label="Vote" data-v>
+      <option value="">All votes</option>
+      <option value="Y">Voted yes</option>
+      <option value="N">Voted no</option>
+      <option value="missed">Missed</option>
+    </select>
+    <span class="muted small" data-n>{all.length.toLocaleString('en-US')} votes</span>
+  </div>
+  <div class="table-scroll">
+    <table class="votes-table" data-votes>
+      <thead><tr><th>Date</th><th>Bill</th><th>Vote</th><th>Result</th></tr></thead>
+      <tbody>{all.map((v) => <VoteRow v={v} />)}</tbody>
+    </table>
+  </div>
+
+  <SectionTitle icon="book" tone="gold"><span id="sponsored">Bills sponsored ({sponsored.length})</span></SectionTitle>
+  {sponsored.length === 0 ? <p class="muted">No bills as main sponsor in this session.</p> : (
+    <ul class="bill-list">
+      {sponsored.map((b) => (
+        <li>
+          <a href={b.u} rel="nofollow noopener" class="bill-link">{b.id}</a>
+          <span>{b.t}</span>
+          <span class="muted small">{b.st ? `${sentence(b.st)} · ` : ''}{prettyDate(b.d)}</span>
+        </li>
+      ))}
+    </ul>
+  )}
+
+  <SectionTitle icon="book">Sources</SectionTitle>
+  <ul class="sources">
+    <li>Votes and bills: <a href="https://open.pluralpolicy.com/data/">Open States</a> (public domain), collected from the {st.name} Senate and Assembly. Each vote links to its official record.</li>
+    <li>Bill pages: the {st.name} Senate's official legislation site.</li>
+    <li>How the totals are calculated: <a href="/methodology/#votes">methodology</a>. Spotted an error? <a href="/corrections/">Request a correction</a>.</li>
+  </ul>
+
+  <script>
+    const root = document.querySelector('[data-vote-tools]');
+    const rows = [...document.querySelectorAll('[data-votes] tbody tr')];
+    const q = root.querySelector('[data-q]'), sel = root.querySelector('[data-v]'), n = root.querySelector('[data-n]');
+    const apply = () => {
+      const t = q.value.trim().toLowerCase(), v = sel.value;
+      let c = 0;
+      for (const r of rows) {
+        const okV = !v || (v === 'missed' ? !['Y', 'N'].includes(r.dataset.vote) : r.dataset.vote === v);
+        const show = okV && (!t || r.dataset.text.includes(t));
+        r.hidden = !show; if (show) c++;
+      }
+      n.textContent = `${c.toLocaleString('en-US')} votes`;
+    };
+    q.addEventListener('input', apply); sel.addEventListener('input', apply);
+  </script>
+</Base>

@@ -18,6 +18,16 @@ import { updatedLabel } from '../lib/data.js';
       <li><strong>Party:</strong> the member's current party as listed by the legislature.</li>
     </ul>
 
+    <h2 id="votes">Votes and bills</h2>
+    <p>For states with voting records (currently New York), bills, sponsors and roll-call votes come from <a href="https://open.pluralpolicy.com/data/">Open States</a>, which collects them from each chamber's official record. Every vote links to that official record, and every bill links to the legislature's own bill page.</p>
+    <ul>
+      <li><strong>Roll-call votes:</strong> every recorded vote the member was listed on in the current session, on the floor and in committee.</li>
+      <li><strong>Missed votes:</strong> votes where the member is recorded as absent, excused or not voting, as a share of all roll calls they were listed on. Excused absences are counted here too, so this is a record of votes not cast, not a judgment.</li>
+      <li><strong>Votes with party majority:</strong> of the votes where the member voted yes or no, the share where they voted the same way as most members of their own caucus (Democrats or Republicans) who also voted. Votes where the caucus split evenly are left out. Fusion labels such as "Democratic/Working Families" count with their main party.</li>
+      <li><strong>Bills sponsored:</strong> bills where the member is listed as a main sponsor; co-sponsorships are counted separately.</li>
+    </ul>
+    <p>Votes are linked to legislators only by the unique ID Open States assigns each member, never by matching names.</p>
+
     <h2>How we check the data</h2>
     <p>Every update runs automated checks before anything is published: every member must have a name, party, chamber and district; no two pages may share an address; and if any state's member count changes by more than 10% from the last update, publishing stops until a person reviews it.</p>
 

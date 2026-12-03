@@ -19,6 +19,8 @@ openstates/people (GitHub, public domain)
    └─ pipeline/build_db.py   → data/ledger.sqlite + site/src/data/*.json
    └─ pipeline/checks.py     → blocks publishing if data looks wrong
 Open States events API (key: OPENSTATES_API_KEY)
+   └─ pipeline/fetch_bills.py  → bills/sponsors/votes for deep-data states (STATES dict) → site/src/data/records/{state}.json
+      (links ONLY on Open States person IDs; cache pipeline/cache/bills_{state}.json.gz kept in Actions cache)
    └─ pipeline/fetch_events.py → pipeline/cache/events_raw.json (committed nightly) + site/src/data/events.json
       (links events to committees/people by exact ID or exact committee name only; reuses cache if the API fails;
        on code pushes it reuses the cache instead of refetching)
@@ -40,6 +42,7 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 ## Page addresses (permanent — don't change without redirects)
 - `/` home · `/{state}/` state · `/{state}/{chamber}/` chamber (senate, house, assembly, legislature, council)
 - `/{state}/{name-slug}/` legislator (duplicate names get `-hd12` / `-sd4`)
+- `/{state}/{name-slug}/votes/` full voting record + sponsored bills (deep-data states only)
 - `/{state}/calendar/` + `/{state}/calendar.ics` upcoming hearings (only states with >=3 upcoming events)
 - `/api/{state}.json` data for "Find my legislators"
 - `/about/`, `/methodology/`, `/corrections/`, `/search/`
@@ -57,7 +60,7 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 1. ~~Deploy to Cloudflare + connect GitHub~~ (code on GitHub: elopez8090/lawmakerledger; Cloudflare secrets added 2026-12-02). lawmakerledger.com live 2026-12-02 (www works too). Plural lawmakersledger.com not owned (optional buy). Still to do: Email Routing for corrections@, Google Search Console + sitemap.
 2. First deep-data state: NEW YORK (chosen 2026-12-02). Sources:
    - Bills, Senate votes, Senate committee agendas + calendars: NY Senate Open Legislation API (free key; 10 req/s, 4 concurrent; /api/3). Needs secret NY_OPENLEG_API_KEY.
-   - Assembly floor/committee votes: not confirmed in Open Leg; check Open States NY votes first, else nyassembly.gov.
+   - VOTES: Open Leg has Senate votes only. Open States has BOTH chambers (Assembly roll calls with all 150 voters linked to ocd-person IDs, sourced to nyassembly.gov) -> we use Open States for bills, sponsors and votes (pipeline/fetch_bills.py). 2025-26 session = 25,552 bills; backfill 200 pages/night (~1,278 pages total) + nightly updated_since. Cache in GitHub Actions cache (not git).
    - Campaign finance: NYS Board of Elections bulk CSV (publicreporting.elections.ny.gov) / data.ny.gov dataset e9ss-239a; filer file Commcand.zip maps filer IDs. Known: CSV totals sometimes differ from the BOE website summaries.
    - Financial disclosures: ethics.ny.gov posts legislators' annual statements, 2012-2025, one page per person per year (~3,000). Format to test (PDF scans?).
    - Donor reuse: no NY commercial-use ban found in a quick search; confirm with the lawyer before publishing individual donors.
