@@ -55,5 +55,10 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 
 ## Next up
 1. ~~Deploy to Cloudflare + connect GitHub~~ (code on GitHub: elopez8090/lawmakerledger; Cloudflare secrets added 2026-12-02). lawmakerledger.com live 2026-12-02 (www works too). Plural lawmakersledger.com not owned (optional buy). Still to do: Email Routing for corrections@, Google Search Console + sitemap.
-2. Choose first deep-data state; survey its campaign finance and disclosure portals.
+2. First deep-data state: NEW YORK (chosen 2026-12-02). Sources:
+   - Bills, Senate votes, Senate committee agendas + calendars: NY Senate Open Legislation API (free key; 10 req/s, 4 concurrent; /api/3). Needs secret NY_OPENLEG_API_KEY.
+   - Assembly floor/committee votes: not confirmed in Open Leg; check Open States NY votes first, else nyassembly.gov.
+   - Campaign finance: NYS Board of Elections bulk CSV (publicreporting.elections.ny.gov) / data.ny.gov dataset e9ss-239a; filer file Commcand.zip maps filer IDs. Known: CSV totals sometimes differ from the BOE website summaries.
+   - Financial disclosures: ethics.ny.gov posts legislators' annual statements, 2012-2025, one page per person per year (~3,000). Format to test (PDF scans?).
+   - Donor reuse: no NY commercial-use ban found in a quick search; confirm with the lawyer before publishing individual donors.
 3. Bills and votes for that state via Open States API (key needed).
