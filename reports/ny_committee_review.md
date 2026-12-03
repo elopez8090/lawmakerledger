@@ -5,7 +5,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 ## Committees matching more than one legislator (0)
 
 
-## Legislators with no committee found (45)
+## Legislators with no committee found (40)
 
 - Alec Brook-Krasny — lower district 46 — slug `alec-brook-krasny`
 - Andrea Bailey — lower district 133 — slug `andrea-bailey`
@@ -18,7 +18,6 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Diana Moreno — lower district 36 — slug `diana-moreno`
 - Doug Smith — lower district 5 — slug `doug-smith`
 - Jaime Williams — lower district 59 — slug `jaime-williams`
-- Jarett Gandolfo — lower district 7 — slug `jarett-gandolfo`
 - Jessica González-Rojas — lower district 34 — slug `jessica-gonzalez-rojas`
 - Jo Anne Simon — lower district 52 — slug `jo-anne-simon`
 - Karl Brabenec — lower district 98 — slug `karl-brabenec`
@@ -36,21 +35,17 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Rodneyse Bichotte Hermelyn — lower district 42 — slug `rodneyse-bichotte-hermelyn`
 - Sarahana Shrestha — lower district 103 — slug `sarahana-shrestha`
 - Simcha Eichenstein — lower district 48 — slug `simcha-eichenstein`
-- Steven Raga — lower district 30 — slug `steven-raga`
 - Tommy John Schiavoni — lower district 1 — slug `tommy-john-schiavoni`
 - Tony Simone — lower district 75 — slug `tony-simone`
 - Vivian Cook — lower district 32 — slug `vivian-cook`
 - Dean Murray — upper district 3 — slug `dean-murray`
 - Jabari Brisport — upper district 25 — slug `jabari-brisport`
-- Jessica Ramos — upper district 13 — slug `jessica-ramos`
 - Jessica Scarcella-Spanton — upper district 23 — slug `jessica-scarcella-spanton`
 - Kevin Parker — upper district 21 — slug `kevin-parker`
 - Kristen Gonzalez — upper district 59 — slug `kristen-gonzalez`
 - Monica Martinez — upper district 4 — slug `monica-martinez`
-- Robert Jackson — upper district 31 — slug `robert-jackson`
 - Siela Bynoe — upper district 6 — slug `siela-bynoe`
 - Tom O'Mara — upper district 58 — slug `tom-o-mara`
-- Tony Palumbo — upper district 1 — slug `tony-palumbo`
 - Zellnor Myrie — upper district 20 — slug `zellnor-myrie`
 
 ## Matches (for spot checks)
@@ -77,11 +72,11 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Bill Conrad (lower, district 140): Friends Of Bill Conrad (21932)
 - Bill Magnarelli (lower, district 129): People For Magnarelli (1567)
 - Bill Weber (upper, district 38): Friends of Bill Weber for Senate (361135); Bill Weber for Senate 2026 (456053)
-- Brian Cunningham (lower, district 43): Cunningham for Senate (414997); Cunningham for Assembly 2026 (445580)
+- Brian Cunningham (lower, district 43): Cunningham for Assembly 2026 (445580)
 - Brian Kavanagh (upper, district 27): Brian Kavanagh for Senate (371418); Brian Kavanagh for New York (496650)
 - Brian Maher (lower, district 101): Friends of Brian Maher for Assembly (549068); Friends Of Brian Maher (5847)
 - Brian Manktelow (lower, district 130): Friends of Brian Manktelow (414633)
-- Brian Miller (lower, district 122): Brian Miller for Assembly (506871); Sean Henry Miller for State Senate (569160); Brian Miller for Assembly (414498)
+- Brian Miller (lower, district 122): Brian Miller for Assembly (506871); Brian Miller for Assembly (414498)
 - Carl Heastie (lower, district 83): Friends Of Carl E Heastie (18525)
 - Carrie Woerner (lower, district 113): Committee to Re-Elect Carrie Woerner (371981)
 - Chantel Jackson (lower, district 79): Chantel Jackson For Ny (4878)
@@ -117,16 +112,18 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Harry Bronson (lower, district 138): Friends Of Harry Bronson (11667)
 - Jack Martins (upper, district 7): Friends of Senator Martins 2026 (591471); Martins For Senate 2024 (414591)
 - Jake Ashby (upper, district 43): Friends of Jake Ashby 2024 (360909); Friends of Jake Ashby 2026 (506864)
-- Jake Blumencranz (lower, district 15): Friends of Jake Blumencranz (404136)
+- Jake Blumencranz (lower, district 15): Friends of Jake Blumencranz (404136); Blumencranz For Senate (591597)
 - Jamaal Bailey (upper, district 36): Friends Of Jamaal T. Bailey (14797)
 - James Sanders (upper, district 10): Sanders For Senate (13265)
 - James Skoufis (upper, district 42): Skoufis For New York (371480); Skoufis for Senate (308784); Skoufis for NY Senate (496616)
+- Jarett Gandolfo (lower, district 7): Gandolfo for NY (403984); Gandolfo for NY 2026 (527697)
 - Jeff Gallahan (lower, district 131): Friends Of Jeff Gallahan (8465)
 - Jeffrey Dinowitz (lower, district 81): Assemblyman Jeffrey Dinowitz 2024 (309170); Assemblyman Jeffrey Dinowitz 2026 (456111)
 - Jen Lunsford (lower, district 135): Friends Of Jen Lunsford (9728)
 - Jenifer Rajkumar (lower, district 38): Jenifer Rajkumar For New York (9643)
 - Jeremy Cooney (upper, district 56): Cooney for New York 2026 (445964); Cooney for New York (308966)
 - Jeremy Zellner (upper, district 61): Friends of Jeremy Zellner (580615)
+- Jessica Ramos (upper, district 13): Ramos For State Senate (16901); Ramos for State Senate 2026 (580612)
 - Jim Tedisco (upper, district 44): Tedisco for Senate (382675); Tedisco for Senate 2026 (446000)
 - Jodi Giglio (lower, district 2): Friends of Jodi Giglio (403925)
 - Joe Addabbo (upper, district 15): Re-Elect Addabbo for Senate (371928)
@@ -200,6 +197,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Rob Ortt (upper, district 62): Ortt For State Senate (22460)
 - Rob Rolison (upper, district 39): Rolison for NY (414328); Rolison For NY 2026 (506855)
 - Robert Carroll (lower, district 44): Friends Of Robert Carroll (8345)
+- Robert Jackson (upper, district 31): Jackson for Senate 2024 (298556); Jackson for Senate 2026 (517368)
 - Robert Smullen (lower, district 118): Friends of Robert Smullen 2026 (527997)
 - Ron Kim (lower, district 40): New Yorkers For Kim (11834); Judy Kim for Supreme Court 2025 (445912); Ron Kim 2024 (382938); Ron Kim 2026 (456117); Kim Keiserman for Assembly (580743)
 - Roxanne Persaud (upper, district 19): Persaud For Senate (3467)
@@ -218,7 +216,9 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Steve Otis (lower, district 91): Friends Of Steve Otis (14718)
 - Steve Rhoads (upper, district 5): Steve Rhoads for Senate 2026 (445867)
 - Steve Stern (lower, district 10): Friends of Steve Stern 2024 (414578); Friends of Steve Stern (538532)
+- Steven Raga (lower, district 30): Raga for New York (404044)
 - Toby Stavisky (upper, district 11): Friends of Toby Stavisky 2024 (371929); Friends of Toby Stavisky 2026 (445875)
+- Tony Palumbo (upper, district 1): Palumbo For Senate 2024 (414407); Palumbo for Senate 2026 (496416)
 - Will Barclay (lower, district 120): Friends Of Will Barclay (11359)
 - William Colton (lower, district 47): Friends of Bill Colton 24 (414294); Friends of Bill Colton 26 (591116)
 - Yudelka Tapia (lower, district 86): Tapia for the Bronx (216658)
