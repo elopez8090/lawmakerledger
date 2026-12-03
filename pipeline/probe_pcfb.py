@@ -47,6 +47,9 @@ print(len(pages), "payment notices", flush=True)
 rows = {}
 for p in sorted(pages):
     doc = get(BASE + p)
+    if not os.path.exists(os.path.join(OUT, "pcfb_sample.html")):
+        os.makedirs(OUT, exist_ok=True)
+        open(os.path.join(OUT, "pcfb_sample.html"), "w").write(doc)
     for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", doc, re.S):
         cells = [text(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S)]
         if len(cells) < 4 or not re.match(r"\d+\s*-", cells[2] or ""):
