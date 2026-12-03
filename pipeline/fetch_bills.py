@@ -46,7 +46,7 @@ STATES = {
 }
 
 PAUSE = 6.5                 # seconds between requests
-BACKFILL_PAGES = 200        # older-bill pages per night (20 bills each)
+BACKFILL_PAGES = 220        # pages per night (20 bills each)
 TIME_BUDGET = 30 * 60       # stop fetching after 30 minutes either way
 
 
@@ -152,6 +152,10 @@ def fetch_state(state, cfg, key, deadline):
             cache["pids"].append(pid)
         return lookup[pid]
 
+    def ts(b):
+        # Full-precision "last updated" time, without the time zone (the API compares in UTC).
+        return (b.get("updated_at") or "").replace("+00:00", "").replace("Z", "")
+
     def take(results):
         for b in results:
             cache["bills"][f'{b.get("session")}|{b.get("identifier")}'] = compact_bill(b, pid_ix)
@@ -159,44 +163,57 @@ def fetch_state(state, cfg, key, deadline):
 
     try:
         for session in cfg["sessions"]:
-            # 1) Updates since last successful run (overlap by a day to be safe).
-            if cache.get("last_update"):
-                since = (dt.datetime.fromisoformat(cache["last_update"]) - dt.timedelta(days=1)).strftime("%Y-%m-%dT%H:%M")
-                page = 1
-                while time.time() < deadline:
-                    data = api_get(key, {"jurisdiction": state, "session": session, "updated_since": since,
-                                         "sort": "updated_asc", "per_page": 20, "page": page, "include": include})
-                    time.sleep(PAUSE)
-                    take(data.get("results", []))
-                    stats["requests"] += 1
-                    if page >= data.get("pagination", {}).get("max_page", 1):
-                        break
-                    page += 1
-            # 2) Backfill: walk the whole session, oldest first, saving progress.
-            prog = cache["progress"].setdefault(session, {"next_page": 1, "done": False})
+            # Walk the session in order of "last updated", remembering exactly where we stopped
+            # (a cursor). The first nights fill in the whole session; after that the same walk
+            # picks up only bills that changed. Sorting by update time with a saved cursor never
+            # skips a bill, unlike paging through bills that share the same filing date.
+            prog = cache["progress"].get(session) or {}
+            if "cursor" not in prog:
+                prog = {"cursor": "2000-01-01T00:00:00", "page": 1, "caught_up": False}
+            cache["progress"][session] = prog
             pages_tonight = 0
-            while not prog["done"] and pages_tonight < BACKFILL_PAGES and time.time() < deadline:
-                data = api_get(key, {"jurisdiction": state, "session": session, "sort": "first_action_asc",
-                                     "per_page": 20, "page": prog["next_page"], "include": include})
+            while pages_tonight < BACKFILL_PAGES and time.time() < deadline:
+                data = api_get(key, {"jurisdiction": state, "session": session, "updated_since": prog["cursor"],
+                                     "sort": "updated_asc", "per_page": 20, "page": prog["page"], "include": include})
                 time.sleep(PAUSE)
-                take(data.get("results", []))
+                results = data.get("results", [])
+                take(results)
                 stats["requests"] += 1
                 pages_tonight += 1
-                max_page = data.get("pagination", {}).get("max_page", 1)
-                prog["max_page"] = max_page
-                if prog["next_page"] >= max_page:
-                    prog["done"] = True
+                prog["remaining_pages"] = data.get("pagination", {}).get("max_page", 0) - prog["page"]
+                stamps = [ts(b) for b in results if ts(b)]
+                if len(results) < 20:
+                    prog["caught_up"], prog["page"] = True, 1
+                    if stamps:
+                        prog["cursor"] = max(stamps)
+                    break
+                prog["caught_up"] = False
+                newest = max(stamps) if stamps else ""
+                if newest and newest > prog["cursor"] and sum(1 for t in stamps if t == newest) < 20:
+                    # Move the cursor to the newest timestamp on this page. Bills stamped exactly
+                    # then are read again next time (harmless), so nothing is skipped.
+                    prog["cursor"], prog["page"] = newest, 1
                 else:
-                    prog["next_page"] += 1
+                    prog["page"] += 1   # a whole page shares one timestamp (rare): page within it
                 if pages_tonight % 25 == 0:
-                    save_cache(state, cache)   # checkpoint
+                    save_cache(state, cache)
+            # Completeness check: compare what we hold with the API's total for the session.
+            if prog.get("caught_up") and time.time() < deadline:
+                total = api_get(key, {"jurisdiction": state, "session": session, "per_page": 1, "page": 1}).get("pagination", {}).get("total_items")
+                time.sleep(PAUSE)
+                held = sum(1 for k in cache["bills"] if k.startswith(session + "|"))
+                prog["api_total"], prog["held"] = total, held
+                if total is not None and held < total:
+                    print(f"{state} {session}: holding {held} of {total} bills; re-walking from the start.", flush=True)
+                    prog.update({"cursor": "2000-01-01T00:00:00", "page": 1, "caught_up": False})
         cache["last_update"] = run_started.isoformat(timespec="seconds")
     except SlowDown:
         print(f"{state}: API asked us to slow down; stopping for tonight.", flush=True)
     except RuntimeError as e:
         print(f"{state}: fetch error ({e}); keeping what we have.", flush=True)
     save_cache(state, cache)
-    prog_txt = {s: f'{p.get("next_page")}/{p.get("max_page", "?")}{" (complete)" if p.get("done") else ""}'
+    prog_txt = {s: ("complete" if p.get("caught_up") else f'about {p.get("remaining_pages", "?")} pages to go')
+                   + f' (held {p.get("held", "?")} of {p.get("api_total", "?")})'
                 for s, p in cache["progress"].items()}
     print(f"{state}: {stats['bills']} bills fetched in {stats['requests']} requests; "
           f"{len(cache['bills'])} stored; backfill pages {prog_txt}", flush=True)
@@ -274,7 +291,7 @@ def export_state(state, cfg, cache):
     prog = cache.get("progress", {})
     out = {
         "state": state, "sessions": cfg["sessions"], "updated": cache.get("last_update"),
-        "complete": all(p.get("done") for p in prog.values()) if prog else False,
+        "complete": all(p.get("caught_up") for p in prog.values()) if prog else False,
         "bills": out_bills, "votes": votes_out,
         "people": {pid: {"summary": summary[pid], **rec} for pid, rec in per_person.items()},
     }
