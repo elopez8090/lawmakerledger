@@ -35,6 +35,10 @@ def get(url, raw=False):
     return (b"", "") if raw else ""
 
 
+first = get(f"{BASE}/financial-disclosure-statements-elected-officials?f%5B0%5D={LISTS['senate']}")
+year_filters = sorted(set(re.findall(r'href="[^"]*?(f%5B\d%5D=[a-z_]*%3A\d+)[^"]*"[^>]*>\s*(?:<[^>]+>\s*)*(20\d\d)', first)))
+print("year filters:", year_filters[:30], flush=True)
+open(os.path.join(OUT, "fds_listing_sample.html"), "w").write(first) if os.path.isdir(OUT) else None
 links = {}
 for chamber, f in LISTS.items():
     seen_empty = 0
@@ -76,6 +80,12 @@ for s in sample:
                 r["pages_with_text"] = sum(1 for t in texts if len(t.strip()) > 200)
                 r["has_form_fields"] = bool(pdf.doc.catalog.get("AcroForm"))
                 r["sample"] = re.sub(r"\s+", " ", " ".join(texts))[:600]
+            from pypdf import PdfReader
+            fields = PdfReader(io.BytesIO(blob)).get_fields() or {}
+            filled = {k: str(v.get("/V")) for k, v in fields.items() if v.get("/V") not in (None, "", "/Off")}
+            r["n_fields"] = len(fields)
+            r["n_filled"] = len(filled)
+            r["filled_sample"] = dict(list(filled.items())[:40])
         except Exception as e:  # noqa
             r["error"] = str(e)[:200]
     else:
