@@ -1,0 +1,3665 @@
+{
+ "results": [
+  {
+   "slug": "adam-anderson",
+   "name": "Adam Anderson",
+   "given_name": "Adam",
+   "family_name": "Anderson",
+   "chamber": "lower",
+   "district": "57",
+   "want_title": "State Representative, District 57",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "AVP, Financial Services",
+    "Administrative Officer 2",
+    "Assistant Attorney General",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Atorney",
+    "Assistant State Attorney",
+    "Assoc. Vice President, University Advancement"
+   ]
+  },
+  {
+   "slug": "adam-botana",
+   "name": "Adam Botana",
+   "given_name": "Adam",
+   "family_name": "Botana",
+   "chamber": "lower",
+   "district": "80",
+   "want_title": "State Representative, District 80",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Board Member",
+    "Committee Member"
+   ]
+  },
+  {
+   "slug": "alex-andrade",
+   "name": "Alex Andrade",
+   "given_name": "Alex",
+   "family_name": "Andrade",
+   "chamber": "lower",
+   "district": "2",
+   "want_title": "State Representative, District 2",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ATTORNEY",
+    "Assistant  Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Building Official",
+    "Customer Operations Director",
+    "HEP Member",
+    "SUPERVISOR"
+   ]
+  },
+  {
+   "slug": "alex-rizo",
+   "name": "Alex Rizo",
+   "given_name": "Alex",
+   "family_name": "Rizo",
+   "chamber": "lower",
+   "district": "112",
+   "want_title": "State Representative, District 112",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Ast County Attorney 3",
+    "Research Contract Admin I"
+   ]
+  },
+  {
+   "slug": "alexis-calatayud",
+   "name": "Alexis Calatayud",
+   "given_name": "Alexis",
+   "family_name": "Calatayud",
+   "chamber": "upper",
+   "district": "38",
+   "want_title": "State Senator, District 38",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "allison-tant",
+   "name": "Allison Tant",
+   "given_name": "Allison",
+   "family_name": "Tant",
+   "chamber": "lower",
+   "district": "9",
+   "want_title": "State Representative, District 9",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Accountant II",
+    "Assistant Attorney General",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Atorney",
+    "Assistant State Attorney",
+    "Board Member",
+    "Buyer II"
+   ]
+  },
+  {
+   "slug": "ana-maria-rodriguez",
+   "name": "Ana Maria Rodriguez",
+   "given_name": "Ana Maria",
+   "family_name": "Rodriguez",
+   "chamber": "upper",
+   "district": "40",
+   "want_title": "State Senator, District 40",
+   "n_hits": 1,
+   "filer_user_ids": [
+    79728
+   ],
+   "names": [
+    "Ana Maria Rodriguez"
+   ],
+   "titles_seen": [
+    "01/01/2024",
+    "ACCESS Region Operations Manager",
+    "ATTORNEY",
+    "ATTORNEY SUPERVISOR",
+    "Accountant II",
+    "Administrative Assistant II",
+    "Administrative Director",
+    "Assistant Div Director W&S Ops"
+   ],
+   "filings": [
+    {
+     "filingId": 1080654,
+     "formYear": 2025,
+     "formTypeCode": "6",
+     "submissionDate": "2026-06-05T18:54:20",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1080654",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 1038243,
+     "formYear": 2024,
+     "formTypeCode": "6",
+     "submissionDate": "2025-06-29T20:14:01",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1038243",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 976153,
+     "formYear": 2023,
+     "formTypeCode": "6",
+     "submissionDate": "2024-06-29T19:55:55",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=976153",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 904468,
+     "formYear": 2022,
+     "formTypeCode": "6",
+     "submissionDate": "2023-07-02T13:40:33",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=904468",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 860136,
+     "formYear": 2021,
+     "formTypeCode": "6",
+     "submissionDate": "2022-06-14T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/860136"
+    },
+    {
+     "filingId": 808732,
+     "formYear": 2020,
+     "formTypeCode": "6",
+     "submissionDate": "2021-06-30T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/808732"
+    },
+    {
+     "filingId": 763535,
+     "formYear": 2019,
+     "formTypeCode": "6",
+     "submissionDate": "2020-06-04T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/763535"
+    },
+    {
+     "filingId": 708793,
+     "formYear": 2018,
+     "formTypeCode": "6",
+     "submissionDate": "2019-06-07T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/708793"
+    },
+    {
+     "filingId": 671338,
+     "formYear": 2017,
+     "formTypeCode": "6",
+     "submissionDate": "2018-06-08T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/671338"
+    },
+    {
+     "filingId": 646817,
+     "formYear": 2016,
+     "formTypeCode": "1",
+     "submissionDate": "2017-06-30T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 602927,
+     "formYear": 2015,
+     "formTypeCode": "1",
+     "submissionDate": "2016-06-30T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": null
+    }
+   ]
+  },
+  {
+   "slug": "angie-nixon",
+   "name": "Angie Nixon",
+   "given_name": "Angie",
+   "family_name": "Nixon",
+   "chamber": "lower",
+   "district": "13",
+   "want_title": "State Representative, District 13",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant State Attorney",
+    "Asst CCR",
+    "Board Member",
+    "Board of Massage Therapy",
+    "Circuit Director",
+    "City Clerk",
+    "City Manager"
+   ]
+  },
+  {
+   "slug": "anna-eskamani",
+   "name": "Anna Eskamani",
+   "given_name": "Anna",
+   "family_name": "Eskamani",
+   "chamber": "lower",
+   "district": "42",
+   "want_title": "State Representative, District 42",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Legislative Aide, District 49",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "anne-gerwig",
+   "name": "Anne Gerwig",
+   "given_name": "Anne",
+   "family_name": "Gerwig",
+   "chamber": "lower",
+   "district": "93",
+   "want_title": "State Representative, District 93",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Building Official",
+    "Building Official/Chief Cty Building Code Insp"
+   ]
+  },
+  {
+   "slug": "ashley-gantt",
+   "name": "Ashley Gantt",
+   "given_name": "Ashley",
+   "family_name": "Gantt",
+   "chamber": "lower",
+   "district": "109",
+   "want_title": "State Representative, District 109",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Superintendent",
+    "Finance Director",
+    "Planning & Zoning Board Member",
+    "Procurement Contracting Assc",
+    "Purchasing & Contracts Director",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "barbara-sharief",
+   "name": "Barbara Sharief",
+   "given_name": "Barbara",
+   "family_name": "Sharief",
+   "chamber": "upper",
+   "district": "35",
+   "want_title": "State Senator, District 35",
+   "n_hits": 1,
+   "filer_user_ids": [
+    78775
+   ],
+   "names": [
+    "Barbara M Sharief"
+   ],
+   "titles_seen": [
+    "State Senator, District 35"
+   ]
+  },
+  {
+   "slug": "ben-albritton",
+   "name": "Ben Albritton",
+   "given_name": "Ben",
+   "family_name": "Albritton",
+   "chamber": "upper",
+   "district": "27",
+   "want_title": "State Senator, District 27",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant Warden-DC",
+    "Circuit Judge",
+    "City Attorney",
+    "Commissioner",
+    "Coordinator of Business Services",
+    "County Manager",
+    "DISTRICT TRANSPORTATION SUPPT MANAGER"
+   ]
+  },
+  {
+   "slug": "berny-jacques",
+   "name": "Berny Jacques",
+   "given_name": "Berny",
+   "family_name": "Jacques",
+   "chamber": "lower",
+   "district": "59",
+   "want_title": "State Representative, District 59",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Certified Legal Intern",
+    "Finance Director",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "bill-conerly",
+   "name": "Bill Conerly",
+   "given_name": "Bill",
+   "family_name": "Conerly",
+   "chamber": "lower",
+   "district": "72",
+   "want_title": "State Representative, District 72",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "City Manager",
+    "Finance Director",
+    "Municipal Attorney"
+   ]
+  },
+  {
+   "slug": "bill-partington",
+   "name": "Bill Partington",
+   "given_name": "Bill",
+   "family_name": "Partington",
+   "chamber": "lower",
+   "district": "28",
+   "want_title": "State Representative, District 28",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "brad-yeager",
+   "name": "Brad Yeager",
+   "given_name": "Brad",
+   "family_name": "Yeager",
+   "chamber": "lower",
+   "district": "56",
+   "want_title": "State Representative, District 56",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant State Attorney",
+    "Biological Administrator I",
+    "County Commissioner - District 4",
+    "Development Review Board",
+    "Emergency Communications Manager, Police Dept.",
+    "Finance Director",
+    "Legislative Fellow",
+    "P & Z Board Member"
+   ]
+  },
+  {
+   "slug": "brian-hodgers",
+   "name": "Brian Hodgers",
+   "given_name": "Brian",
+   "family_name": "Hodgers",
+   "chamber": "lower",
+   "district": "32",
+   "want_title": "State Representative, District 32",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant State Attorney",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "brian-nathan",
+   "name": "Brian Nathan",
+   "given_name": "Brian",
+   "family_name": "Nathan",
+   "chamber": "upper",
+   "district": "14",
+   "want_title": "State Senator, District 14",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Chief Of Police",
+    "Citizen",
+    "Deputy Legislative Affairs Director",
+    "Member",
+    "Principal",
+    "Principal Elementary"
+   ]
+  },
+  {
+   "slug": "bruce-antone",
+   "name": "Bruce Antone",
+   "given_name": "Bruce",
+   "family_name": "Antone",
+   "chamber": "lower",
+   "district": "41",
+   "want_title": "State Representative, District 41",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant State Attorney",
+    "Sr. Assoc Dean - ED Affairs Operations"
+   ]
+  },
+  {
+   "slug": "carlos-smith",
+   "name": "Carlos Smith",
+   "given_name": "Carlos",
+   "family_name": "Smith",
+   "chamber": "upper",
+   "district": "17",
+   "want_title": "State Senator, District 17",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Assistant",
+    "Administrative Secretary",
+    "Appeals Deputy",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Attorney",
+    "Board Member"
+   ]
+  },
+  {
+   "slug": "chad-johnson",
+   "name": "Chad Johnson",
+   "given_name": "Chad",
+   "family_name": "Johnson",
+   "chamber": "lower",
+   "district": "22",
+   "want_title": "State Representative, District 22",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Area 8 Commissioner Appointee",
+    "Assist Dir., Univ Computer Systems",
+    "Assistant  Public Defender",
+    "Assistant Attorney General",
+    "Assistant City Manager",
+    "Assistant County Administrator",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel"
+   ]
+  },
+  {
+   "slug": "chase-tramont",
+   "name": "Chase Tramont",
+   "given_name": "Chase",
+   "family_name": "Tramont",
+   "chamber": "lower",
+   "district": "30",
+   "want_title": "State Representative, District 30",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "chip-lamarca",
+   "name": "Chip LaMarca",
+   "given_name": "Chip",
+   "family_name": "LaMarca",
+   "chamber": "lower",
+   "district": "100",
+   "want_title": "State Representative, District 100",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "christine-hunschofsky",
+   "name": "Christine Hunschofsky",
+   "given_name": "Christine",
+   "family_name": "Hunschofsky",
+   "chamber": "lower",
+   "district": "95",
+   "want_title": "State Representative, District 95",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "chuck-brannan",
+   "name": "Chuck Brannan",
+   "given_name": "Chuck",
+   "family_name": "Brannan",
+   "chamber": "lower",
+   "district": "10",
+   "want_title": "State Representative, District 10",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Chief Probation Officer",
+    "Member of HFA",
+    "Plummer",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "clay-yarborough",
+   "name": "Clay Yarborough",
+   "given_name": "Clay",
+   "family_name": "Yarborough",
+   "chamber": "upper",
+   "district": "4",
+   "want_title": "State Senator, District 4",
+   "n_hits": 1,
+   "filer_user_ids": [
+    72347
+   ],
+   "names": [
+    "Clay Yarborough"
+   ],
+   "titles_seen": [
+    "Assistant City Manager",
+    "Board Member",
+    "Operations Manager",
+    "Planming Board Member",
+    "Public Utilities Director",
+    "State Senator, District 4"
+   ]
+  },
+  {
+   "slug": "colleen-burton",
+   "name": "Colleen Burton",
+   "given_name": "Colleen",
+   "family_name": "Burton",
+   "chamber": "upper",
+   "district": "12",
+   "want_title": "State Senator, District 12",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant State Attorney",
+    "Associate Director, Purchasing",
+    "Board Member",
+    "Certified Legal Intern",
+    "Chair Emeritus",
+    "Chairman",
+    "Chief of Operations and Support"
+   ]
+  },
+  {
+   "slug": "corey-simon",
+   "name": "Corey Simon",
+   "given_name": "Corey",
+   "family_name": "Simon",
+   "chamber": "upper",
+   "district": "3",
+   "want_title": "State Senator, District 3",
+   "n_hits": 1,
+   "filer_user_ids": [
+    102321
+   ],
+   "names": [
+    "Corey Simon"
+   ],
+   "titles_seen": [
+    "Assistant Attorney General",
+    "Assistant Finance & Accounting Dir l-SES",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Board Member",
+    "Board of Directors",
+    "Chairman"
+   ],
+   "filings": [
+    {
+     "filingId": 1114591,
+     "formYear": 2025,
+     "formTypeCode": "6",
+     "submissionDate": "2026-08-19T11:44:57",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1114591",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 1028239,
+     "formYear": 2024,
+     "formTypeCode": "6",
+     "submissionDate": "2025-06-24T10:42:13",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1028239",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 964134,
+     "formYear": 2023,
+     "formTypeCode": "6",
+     "submissionDate": "2024-06-07T10:59:20",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=964134",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 906630,
+     "formYear": 2022,
+     "formTypeCode": "6",
+     "submissionDate": "2023-07-01T14:20:33",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=906630",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 861597,
+     "formYear": 2021,
+     "formTypeCode": "6",
+     "submissionDate": "2022-06-13T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/861597"
+    },
+    {
+     "filingId": 815206,
+     "formYear": 2020,
+     "formTypeCode": "1",
+     "submissionDate": "2021-08-18T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": null
+    }
+   ]
+  },
+  {
+   "slug": "dan-daley",
+   "name": "Dan Daley",
+   "given_name": "Dan",
+   "family_name": "Daley",
+   "chamber": "lower",
+   "district": "96",
+   "want_title": "State Representative, District 96",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Attorney General",
+    "Assistant State Attorney",
+    "Board Member",
+    "Board member",
+    "Budget Specialist",
+    "Director of Finance",
+    "Mayor",
+    "Planning and Zoning Board Member"
+   ]
+  },
+  {
+   "slug": "dana-trabulsy",
+   "name": "Dana Trabulsy",
+   "given_name": "Dana",
+   "family_name": "Trabulsy",
+   "chamber": "lower",
+   "district": "84",
+   "want_title": "State Representative, District 84",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Board Member",
+    "Commissioner",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "danny-alvarez",
+   "name": "Danny Alvarez",
+   "given_name": "Danny",
+   "family_name": "Alvarez",
+   "chamber": "lower",
+   "district": "69",
+   "want_title": "State Representative, District 69",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ASSISTANT STATE ATTORNEY",
+    "Administrative Director",
+    "Administrative Director of Business Development",
+    "Area 10 Subarea 101",
+    "Assistant Detention Center Superintendent II- SES",
+    "Assistant General Counsel",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel"
+   ]
+  },
+  {
+   "slug": "danny-burgess",
+   "name": "Danny Burgess",
+   "given_name": "Danny",
+   "family_name": "Burgess",
+   "chamber": "upper",
+   "district": "23",
+   "want_title": "State Senator, District 23",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assist Dir. of Financial Services/City Treasurer",
+    "Assistant Controller",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Associate General Counsel",
+    "Board Member",
+    "CONSTRUCTION MANAGER 2"
+   ]
+  },
+  {
+   "slug": "danny-nix",
+   "name": "Danny Nix",
+   "given_name": "Danny",
+   "family_name": "Nix",
+   "chamber": "lower",
+   "district": "75",
+   "want_title": "State Representative, District 75",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant State Attorney",
+    "Asst CCR",
+    "Board Member",
+    "Board Supervisor",
+    "Board of Massage Therapy",
+    "Building Official",
+    "Circuit Director"
+   ]
+  },
+  {
+   "slug": "darryl-rouson",
+   "name": "Darryl Rouson",
+   "given_name": "Darryl",
+   "family_name": "Rouson",
+   "chamber": "upper",
+   "district": "16",
+   "want_title": "State Senator, District 16",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Commissioner"
+   ]
+  },
+  {
+   "slug": "daryl-campbell",
+   "name": "Daryl Campbell",
+   "given_name": "Daryl",
+   "family_name": "Campbell",
+   "chamber": "lower",
+   "district": "99",
+   "want_title": "State Representative, District 99",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Acting Director - Human Development School",
+    "Administrative Asst. II",
+    "Assistant  Public Defender",
+    "Assistant Attorney General",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Assoc VP Compliance Officer"
+   ]
+  },
+  {
+   "slug": "dave-smith",
+   "name": "Dave Smith",
+   "given_name": "Dave",
+   "family_name": "Smith",
+   "chamber": "lower",
+   "district": "38",
+   "want_title": "State Representative, District 38",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Assistant",
+    "Administrative Secretary",
+    "Appeals Deputy",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Attorney",
+    "Board Member"
+   ]
+  },
+  {
+   "slug": "david-borrero",
+   "name": "David Borrero",
+   "given_name": "David",
+   "family_name": "Borrero",
+   "chamber": "lower",
+   "district": "111",
+   "want_title": "State Representative, District 111",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Secretary",
+    "Commissioner",
+    "Member"
+   ]
+  },
+  {
+   "slug": "dean-black",
+   "name": "Dean Black",
+   "given_name": "Dean",
+   "family_name": "Black",
+   "chamber": "lower",
+   "district": "15",
+   "want_title": "State Representative, District 15",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant  Public Defender",
+    "Assistant Attorney General",
+    "Assistant Manager, Acquisition Services",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Assistant Warden"
+   ]
+  },
+  {
+   "slug": "debbie-mayfield",
+   "name": "Debbie Mayfield",
+   "given_name": "Debbie",
+   "family_name": "Mayfield",
+   "chamber": "upper",
+   "district": "19",
+   "want_title": "State Senator, District 19",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Gas Manager",
+    "Asst. Dir COB Facilities",
+    "Building Official",
+    "Commissioner",
+    "Gen Employee Pension Trust Board Member",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "debra-tendrich",
+   "name": "Debra Tendrich",
+   "given_name": "Debra",
+   "family_name": "Tendrich",
+   "chamber": "lower",
+   "district": "89",
+   "want_title": "State Representative, District 89",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Councilperson"
+   ]
+  },
+  {
+   "slug": "demi-busatta",
+   "name": "Demi Busatta",
+   "given_name": "Demi",
+   "family_name": "Busatta",
+   "chamber": "lower",
+   "district": "114",
+   "want_title": "State Representative, District 114",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "dianne-hart-lowman",
+   "name": "Dianne Hart-Lowman",
+   "given_name": "Dianne",
+   "family_name": "Hart-Lowman",
+   "chamber": "lower",
+   "district": "63",
+   "want_title": "State Representative, District 63",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "don-gaetz",
+   "name": "Don Gaetz",
+   "given_name": "Don",
+   "family_name": "Gaetz",
+   "chamber": "upper",
+   "district": "1",
+   "want_title": "State Senator, District 1",
+   "n_hits": 1,
+   "filer_user_ids": [
+    88395
+   ],
+   "names": [
+    "Donald J Gaetz"
+   ],
+   "titles_seen": [
+    "State Senator, District 1"
+   ]
+  },
+  {
+   "slug": "dotie-joseph",
+   "name": "Dotie Joseph",
+   "given_name": "Dotie",
+   "family_name": "Joseph",
+   "chamber": "lower",
+   "district": "108",
+   "want_title": "State Representative, District 108",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Accountant 2",
+    "Appeals Referee",
+    "Assistant Attorney General",
+    "Assistant Director",
+    "Assistant Finance Director",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Associate Auditor"
+   ]
+  },
+  {
+   "slug": "doug-bankson",
+   "name": "Doug Bankson",
+   "given_name": "Doug",
+   "family_name": "Bankson",
+   "chamber": "lower",
+   "district": "39",
+   "want_title": "State Representative, District 39",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "ed-hooper",
+   "name": "Ed Hooper",
+   "given_name": "Ed",
+   "family_name": "Hooper",
+   "chamber": "upper",
+   "district": "21",
+   "want_title": "State Senator, District 21",
+   "n_hits": 1,
+   "filer_user_ids": [
+    75196
+   ],
+   "names": [
+    "Edwin D. Hooper"
+   ],
+   "titles_seen": [
+    "Assistant  Public Defender",
+    "Assistant State Attorney",
+    "Board Member",
+    "Chief Assistant",
+    "City Commissioner",
+    "Deputy Chief Judge",
+    "Finance Director",
+    "Network Systems Administrator"
+   ]
+  },
+  {
+   "slug": "emily-gregory",
+   "name": "Emily Gregory",
+   "given_name": "Emily",
+   "family_name": "Gregory",
+   "chamber": "lower",
+   "district": "87",
+   "want_title": "State Representative, District 87",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ASST DIR OF RECREATION AND PARKS",
+    "Administrative Assistant",
+    "Appointed Officer",
+    "Assistant Chief Human Resources Officer",
+    "Assistant Public Defender",
+    "Attorney Supervisor",
+    "Board Member",
+    "Chairman"
+   ]
+  },
+  {
+   "slug": "erika-booth",
+   "name": "Erika Booth",
+   "given_name": "Erika",
+   "family_name": "Booth",
+   "chamber": "lower",
+   "district": "35",
+   "want_title": "State Representative, District 35",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Board Member",
+    "Board member",
+    "Bureau Chief",
+    "Chair",
+    "City Manager"
+   ]
+  },
+  {
+   "slug": "erin-grall",
+   "name": "Erin Grall",
+   "given_name": "Erin",
+   "family_name": "Grall",
+   "chamber": "upper",
+   "district": "29",
+   "want_title": "State Senator, District 29",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Secretary",
+    "Board Member",
+    "District 1 Appointee"
+   ]
+  },
+  {
+   "slug": "fabian-basabe",
+   "name": "Fabi\u00e1n Basabe",
+   "given_name": "Fabi\u00e1n",
+   "family_name": "Basabe",
+   "chamber": "lower",
+   "district": "106",
+   "want_title": "State Representative, District 106",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "felicia-robinson",
+   "name": "Felicia Robinson",
+   "given_name": "Felicia",
+   "family_name": "Robinson",
+   "chamber": "lower",
+   "district": "104",
+   "want_title": "State Representative, District 104",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "AVP-Chief Maintenance Officer",
+    "Assistant  Public Defender",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel, 2nd DCA",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Assistant Warden",
+    "Assistant to the City Manager"
+   ]
+  },
+  {
+   "slug": "fentrice-driskell",
+   "name": "Fentrice Driskell",
+   "given_name": "Fentrice",
+   "family_name": "Driskell",
+   "chamber": "lower",
+   "district": "67",
+   "want_title": "State Representative, District 67",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "fiona-mcfarland",
+   "name": "Fiona McFarland",
+   "given_name": "Fiona",
+   "family_name": "McFarland",
+   "chamber": "lower",
+   "district": "73",
+   "want_title": "State Representative, District 73",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Animal Services & Enforcement Director",
+    "Assistant Director-Career and Professional Develop",
+    "Bureau Chief, Community Health Assessment",
+    "Chairman/Treasurer",
+    "County Judge",
+    "Deputy Press Secretary",
+    "ESE Supervisor",
+    "Information Systems Engineer"
+   ]
+  },
+  {
+   "slug": "gallop-franklin",
+   "name": "Gallop Franklin",
+   "given_name": "Gallop",
+   "family_name": "Franklin",
+   "chamber": "lower",
+   "district": "8",
+   "want_title": "State Representative, District 8",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Director",
+    "Assistant City Manager",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Associate Controller",
+    "Board Member",
+    "Board Member - Alternate",
+    "Circuit Judge"
+   ]
+  },
+  {
+   "slug": "gayle-harrell",
+   "name": "Gayle Harrell",
+   "given_name": "Gayle",
+   "family_name": "Harrell",
+   "chamber": "upper",
+   "district": "31",
+   "want_title": "State Senator, District 31",
+   "n_hits": 1,
+   "filer_user_ids": [
+    65801
+   ],
+   "names": [
+    "Gayle B. Harrell"
+   ],
+   "titles_seen": [
+    ".Net Developer",
+    "ASST CHIEF OF INVESTIGATIONS - DC",
+    "Administrative Law Judge",
+    "Administrative Lead",
+    "Administrator",
+    "Alternate Member",
+    "Assistant Attorney General",
+    "Assistant Secretary"
+   ],
+   "filings": [
+    {
+     "filingId": 1099083,
+     "formYear": 2025,
+     "formTypeCode": "6",
+     "submissionDate": "2026-06-26T10:35:43",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1099083",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 1021723,
+     "formYear": 2024,
+     "formTypeCode": "6",
+     "submissionDate": "2025-06-24T16:24:36",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1021723",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 953845,
+     "formYear": 2023,
+     "formTypeCode": "6",
+     "submissionDate": "2024-05-20T16:03:59",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=953845",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 896902,
+     "formYear": 2022,
+     "formTypeCode": "6",
+     "submissionDate": "2023-06-20T10:44:39",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=896902",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 845377,
+     "formYear": 2021,
+     "formTypeCode": "6",
+     "submissionDate": "2022-06-02T12:01:31",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/845377"
+    },
+    {
+     "filingId": 807411,
+     "formYear": 2020,
+     "formTypeCode": "6",
+     "submissionDate": "2021-06-28T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/807411"
+    },
+    {
+     "filingId": 763486,
+     "formYear": 2019,
+     "formTypeCode": "6",
+     "submissionDate": "2020-06-01T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/763486"
+    },
+    {
+     "filingId": 719893,
+     "formYear": 2018,
+     "formTypeCode": "6",
+     "submissionDate": "2019-07-03T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/719893"
+    },
+    {
+     "filingId": 671348,
+     "formYear": 2017,
+     "formTypeCode": "6",
+     "submissionDate": "2018-06-18T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/671348"
+    },
+    {
+     "filingId": 628592,
+     "formYear": 2016,
+     "formTypeCode": "6",
+     "submissionDate": "2017-07-03T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/628592"
+    },
+    {
+     "filingId": 576338,
+     "formYear": 2015,
+     "formTypeCode": "6",
+     "submissionDate": "2016-06-14T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/576338"
+    },
+    {
+     "filingId": 575428,
+     "formYear": 2015,
+     "formTypeCode": "6",
+     "submissionDate": "2016-06-15T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/575428"
+    }
+   ]
+  },
+  {
+   "slug": "griff-griffitts",
+   "name": "Griff Griffitts",
+   "given_name": "Griff",
+   "family_name": "Griffitts",
+   "chamber": "lower",
+   "district": "6",
+   "want_title": "State Representative, District 6",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "hilary-holley",
+   "name": "Hilary Holley",
+   "given_name": "Hilary",
+   "family_name": "Holley",
+   "chamber": "lower",
+   "district": "51",
+   "want_title": "State Representative, District 51",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant  Public Defender",
+    "Assistant secretary",
+    "Associate Dean",
+    "Board of Supervisors, #5",
+    "City Administrator",
+    "City Attorney",
+    "City of Milton",
+    "Commission Member"
+   ]
+  },
+  {
+   "slug": "hillary-cassel",
+   "name": "Hillary Cassel",
+   "given_name": "Hillary",
+   "family_name": "Cassel",
+   "chamber": "lower",
+   "district": "101",
+   "want_title": "State Representative, District 101",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Alternate #2",
+    "Assistant Secretary",
+    "Board Member",
+    "County Attorney",
+    "Fire Chief",
+    "Town Manager"
+   ]
+  },
+  {
+   "slug": "ileana-garcia",
+   "name": "Ileana Garcia",
+   "given_name": "Ileana",
+   "family_name": "Garcia",
+   "chamber": "upper",
+   "district": "36",
+   "want_title": "State Senator, District 36",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Officer 3",
+    "Assistant  Public Defender",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Assoc VP Student Health & Well",
+    "Associate General Counsel",
+    "Bldg Management Sys Supt"
+   ]
+  },
+  {
+   "slug": "j-j-grow",
+   "name": "J.J. Grow",
+   "given_name": "J.J.",
+   "family_name": "Grow",
+   "chamber": "lower",
+   "district": "23",
+   "want_title": "State Representative, District 23",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Certified Legal Intern",
+    "Chief Legal Counsel",
+    "Chief of Staff",
+    "Commissioner",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "james-buchanan",
+   "name": "James Buchanan",
+   "given_name": "James",
+   "family_name": "Buchanan",
+   "chamber": "lower",
+   "district": "74",
+   "want_title": "State Representative, District 74",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Alternate for Fire Chief",
+    "Assistant Director of Quality and Accountability",
+    "Assistant Public Defender",
+    "Assistant State Attorney",
+    "Associate VP for Fac Dev & Adv",
+    "Audit Coordinator",
+    "Board Member",
+    "CEO, Human Resources"
+   ]
+  },
+  {
+   "slug": "jason-brodeur",
+   "name": "Jason Brodeur",
+   "given_name": "Jason",
+   "family_name": "Brodeur",
+   "chamber": "upper",
+   "district": "10",
+   "want_title": "State Senator, District 10",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant State Attorney",
+    "Business Analyst",
+    "Chair of UF Faculty Senate/UF Board of Trustees",
+    "Commissioner",
+    "Sr Assoc Dean for Admin & Fin Affairs",
+    "Subarea 121",
+    "Supervisor"
+   ]
+  },
+  {
+   "slug": "jason-pizzo",
+   "name": "Jason Pizzo",
+   "given_name": "Jason",
+   "family_name": "Pizzo",
+   "chamber": "upper",
+   "district": "37",
+   "want_title": "State Senator, District 37",
+   "n_hits": 1,
+   "filer_user_ids": [
+    79707
+   ],
+   "names": [
+    "Jason William Barnet Pizzo"
+   ],
+   "titles_seen": [
+    "Assistant State Attorney",
+    "Commissioner",
+    "Ex-Officio",
+    "State Senator, District 37"
+   ]
+  },
+  {
+   "slug": "jason-shoaf",
+   "name": "Jason Shoaf",
+   "given_name": "Jason",
+   "family_name": "Shoaf",
+   "chamber": "lower",
+   "district": "7",
+   "want_title": "State Representative, District 7",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "City Commissioner",
+    "Executive Assistant"
+   ]
+  },
+  {
+   "slug": "jay-trumbull",
+   "name": "Jay Trumbull",
+   "given_name": "Jay",
+   "family_name": "Trumbull",
+   "chamber": "upper",
+   "district": "2",
+   "want_title": "State Senator, District 2",
+   "n_hits": 1,
+   "filer_user_ids": [
+    90761
+   ],
+   "names": [
+    "Jay Trumbull Jr"
+   ],
+   "titles_seen": [
+    "Chairman",
+    "Member",
+    "State Senator, District 2"
+   ]
+  },
+  {
+   "slug": "jeff-holcomb",
+   "name": "Jeff Holcomb",
+   "given_name": "Jeff",
+   "family_name": "Holcomb",
+   "chamber": "lower",
+   "district": "53",
+   "want_title": "State Representative, District 53",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Asst Dir., Human Resources",
+    "Board Member",
+    "Buyer",
+    "Councilman",
+    "Holt Fire Commissioner",
+    "Information Systems Engineer",
+    "Member",
+    "SENIOR MANAGEMENT ANALYST II - SES"
+   ]
+  },
+  {
+   "slug": "jennifer-bradley",
+   "name": "Jennifer Bradley",
+   "given_name": "Jennifer",
+   "family_name": "Bradley",
+   "chamber": "upper",
+   "district": "6",
+   "want_title": "State Senator, District 6",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrator",
+    "Assistant General Counsel",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel",
+    "Assistant State Attorney",
+    "Asst. Secretary",
+    "Board Member",
+    "Building Code Board of Adjustment and Appeals"
+   ]
+  },
+  {
+   "slug": "jennifer-canady",
+   "name": "Jennifer Canady",
+   "given_name": "Jennifer",
+   "family_name": "Canady",
+   "chamber": "lower",
+   "district": "50",
+   "want_title": "State Representative, District 50",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Board Member",
+    "Community Development Director",
+    "PUBLIC WORKS DIRECTOR",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "jennifer-kincart-jonsson",
+   "name": "Jennifer Kincart Jonsson",
+   "given_name": "Jennifer",
+   "family_name": "Kincart Jonsson",
+   "chamber": "lower",
+   "district": "49",
+   "want_title": "State Representative, District 49",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "jessica-baker",
+   "name": "Jessica Baker",
+   "given_name": "Jessica",
+   "family_name": "Baker",
+   "chamber": "lower",
+   "district": "17",
+   "want_title": "State Representative, District 17",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ATTORNEY OPS",
+    "Assistant  Public Defender",
+    "Assistant Director, PIOD",
+    "Assistant Director/Acadmic Program",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Assistant VP for Facilities"
+   ]
+  },
+  {
+   "slug": "jim-boyd",
+   "name": "Jim Boyd",
+   "given_name": "Jim",
+   "family_name": "Boyd",
+   "chamber": "upper",
+   "district": "20",
+   "want_title": "State Senator, District 20",
+   "n_hits": 1,
+   "filer_user_ids": [
+    65664
+   ],
+   "names": [
+    "James E. Boyd"
+   ],
+   "titles_seen": [
+    "ASSISTANT EXECUTIVE DIRECTOR-FWC",
+    "Administrative Law Judge",
+    "Alternate",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant Warden",
+    "Assoc VP, Student Affairs",
+    "Attorney Supervisor"
+   ],
+   "filings": [
+    {
+     "filingId": 1068362,
+     "formYear": 2025,
+     "formTypeCode": "6",
+     "submissionDate": "2026-05-19T09:35:38",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1068362",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 1040491,
+     "formYear": 2024,
+     "formTypeCode": "6",
+     "submissionDate": "2025-06-30T16:06:58",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1040491",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 962915,
+     "formYear": 2023,
+     "formTypeCode": "6",
+     "submissionDate": "2024-06-05T16:29:31",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=962915",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 911489,
+     "formYear": 2022,
+     "formTypeCode": "6",
+     "submissionDate": "2023-08-18T14:41:55",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=911489",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 860076,
+     "formYear": 2021,
+     "formTypeCode": "6",
+     "submissionDate": "2022-06-06T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/860076"
+    },
+    {
+     "filingId": 860079,
+     "formYear": 2021,
+     "formTypeCode": "6",
+     "submissionDate": "2022-06-08T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/860079"
+    },
+    {
+     "filingId": 800999,
+     "formYear": 2020,
+     "formTypeCode": "6",
+     "submissionDate": "2021-06-14T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/800999"
+    },
+    {
+     "filingId": 679078,
+     "formYear": 2018,
+     "formTypeCode": "6F",
+     "submissionDate": "2018-11-13T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 672201,
+     "formYear": 2017,
+     "formTypeCode": "6",
+     "submissionDate": "2018-06-29T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/672201"
+    },
+    {
+     "filingId": 631043,
+     "formYear": 2016,
+     "formTypeCode": "6",
+     "submissionDate": "2017-07-31T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/631043"
+    },
+    {
+     "filingId": 578626,
+     "formYear": 2015,
+     "formTypeCode": "6",
+     "submissionDate": "2016-06-20T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/578626"
+    }
+   ]
+  },
+  {
+   "slug": "jim-mooney",
+   "name": "Jim Mooney",
+   "given_name": "Jim",
+   "family_name": "Mooney",
+   "chamber": "lower",
+   "district": "120",
+   "want_title": "State Representative, District 120",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Asst. Superintendent",
+    "Chief School Police & Dist Sec",
+    "Circuit Director",
+    "City Clerk",
+    "Cultural Affairs Project Chief",
+    "Manager",
+    "North Broward Hospital District"
+   ]
+  },
+  {
+   "slug": "joe-gruters",
+   "name": "Joe Gruters",
+   "given_name": "Joe",
+   "family_name": "Gruters",
+   "chamber": "upper",
+   "district": "22",
+   "want_title": "State Senator, District 22",
+   "n_hits": 1,
+   "filer_user_ids": [
+    65794
+   ],
+   "names": [
+    "Joseph R. Gruters"
+   ],
+   "titles_seen": [
+    "State Senator, District 22",
+    "Vice President of Advancement"
+   ]
+  },
+  {
+   "slug": "johanna-lopez",
+   "name": "Johanna L\u00f3pez",
+   "given_name": "Johanna",
+   "family_name": "L\u00f3pez",
+   "chamber": "lower",
+   "district": "43",
+   "want_title": "State Representative, District 43",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "john-snyder",
+   "name": "John Snyder",
+   "given_name": "John",
+   "family_name": "Snyder",
+   "chamber": "lower",
+   "district": "86",
+   "want_title": "State Representative, District 86",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "06/12/2023",
+    "Accountant Supervisor",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Assoc. VP, Planning/Institutional Performance",
+    "Associate Director, F & A",
+    "Attorney-Assistant Attorney General"
+   ]
+  },
+  {
+   "slug": "jon-albert",
+   "name": "Jon Albert",
+   "given_name": "Jon",
+   "family_name": "Albert",
+   "chamber": "lower",
+   "district": "48",
+   "want_title": "State Representative, District 48",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Attorney PSU",
+    "Board Member",
+    "Board Member - Treasurer",
+    "Calusa Financial Corporation",
+    "Chairperson"
+   ]
+  },
+  {
+   "slug": "jonathan-martin",
+   "name": "Jonathan Martin",
+   "given_name": "Jonathan",
+   "family_name": "Martin",
+   "chamber": "upper",
+   "district": "33",
+   "want_title": "State Senator, District 33",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ASA",
+    "ASSISTANT STATE ATTORNEY",
+    "Administrative Director",
+    "Administrator",
+    "Assistant Attorney General",
+    "Assistant City Manager",
+    "Assistant Director, Student Affairs",
+    "Assistant Public Defender"
+   ]
+  },
+  {
+   "slug": "jose-alvarez",
+   "name": "Jose Alvarez",
+   "given_name": "Jose",
+   "family_name": "Alvarez",
+   "chamber": "lower",
+   "district": "46",
+   "want_title": "State Representative, District 46",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ASSISTANT STATE ATTORNEY",
+    "Administrative Director",
+    "Administrative Director of Business Development",
+    "Area 10 Subarea 101",
+    "Assistant Detention Center Superintendent II- SES",
+    "Assistant General Counsel",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel"
+   ]
+  },
+  {
+   "slug": "juan-porras",
+   "name": "Juan Porras",
+   "given_name": "Juan",
+   "family_name": "Porras",
+   "chamber": "lower",
+   "district": "119",
+   "want_title": "State Representative, District 119",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Fleet Management Supt. \u2013 Fleet Services Division",
+    "Internal Services",
+    "Senior Auditor"
+   ]
+  },
+  {
+   "slug": "judson-sapp",
+   "name": "Judson Sapp",
+   "given_name": "Judson",
+   "family_name": "Sapp",
+   "chamber": "lower",
+   "district": "20",
+   "want_title": "State Representative, District 20",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant Regional Counsel",
+    "Assistant Warden-DC",
+    "Asst Secy of Institutions",
+    "Board Member",
+    "Code Enforcement Board Alternate Member",
+    "Commissioner",
+    "County Commissioner District 3"
+   ]
+  },
+  {
+   "slug": "karen-gonzalez-pittman",
+   "name": "Karen Gonzalez Pittman",
+   "given_name": "Karen",
+   "family_name": "Gonzalez Pittman",
+   "chamber": "lower",
+   "district": "65",
+   "want_title": "State Representative, District 65",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "kathleen-passidomo",
+   "name": "Kathleen Passidomo",
+   "given_name": "Kathleen",
+   "family_name": "Passidomo",
+   "chamber": "upper",
+   "district": "28",
+   "want_title": "State Senator, District 28",
+   "n_hits": 1,
+   "filer_user_ids": [
+    79696
+   ],
+   "names": [
+    "Kathleen Passidomo"
+   ],
+   "titles_seen": [
+    "Commissioner",
+    "State Senator, District 28"
+   ]
+  },
+  {
+   "slug": "kaylee-tuck",
+   "name": "Kaylee Tuck",
+   "given_name": "Kaylee",
+   "family_name": "Tuck",
+   "chamber": "lower",
+   "district": "83",
+   "want_title": "State Representative, District 83",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Operations Manager",
+    "Alternate",
+    "Assistant CHD Director",
+    "Assistant Chairman",
+    "Assistant Director-Career and Professional Develop",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel, 2nd DCA",
+    "Assistant State Attorney"
+   ]
+  },
+  {
+   "slug": "keith-truenow",
+   "name": "Keith Truenow",
+   "given_name": "Keith",
+   "family_name": "Truenow",
+   "chamber": "upper",
+   "district": "13",
+   "want_title": "State Senator, District 13",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "kelly-skidmore",
+   "name": "Kelly Skidmore",
+   "given_name": "Kelly",
+   "family_name": "Skidmore",
+   "chamber": "lower",
+   "district": "92",
+   "want_title": "State Representative, District 92",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant City Manager/COO",
+    "Board Supervisor",
+    "County Commissioner, District 3",
+    "County Judge",
+    "Human Resources Director"
+   ]
+  },
+  {
+   "slug": "kevin-chambliss",
+   "name": "Kevin Chambliss",
+   "given_name": "Kevin",
+   "family_name": "Chambliss",
+   "chamber": "lower",
+   "district": "117",
+   "want_title": "State Representative, District 117",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Mayor",
+    "Payroll Manager",
+    "Public Utility Analyst II",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "kim-berfield",
+   "name": "Kim Berfield",
+   "given_name": "Kim",
+   "family_name": "Berfield",
+   "chamber": "lower",
+   "district": "58",
+   "want_title": "State Representative, District 58",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Legislative Assistant",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "kim-daniels",
+   "name": "Kim Daniels",
+   "given_name": "Kim",
+   "family_name": "Daniels",
+   "chamber": "lower",
+   "district": "14",
+   "want_title": "State Representative, District 14",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Officer 3",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Assistnat Public Defender",
+    "Associate Controller",
+    "Board Member",
+    "Board member",
+    "Budget Manager"
+   ]
+  },
+  {
+   "slug": "kim-kendall",
+   "name": "Kim Kendall",
+   "given_name": "Kim",
+   "family_name": "Kendall",
+   "chamber": "lower",
+   "district": "18",
+   "want_title": "State Representative, District 18",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Board Member",
+    "Chair",
+    "County Appointee",
+    "District Aide/Legislative Aide",
+    "Environmental Manager",
+    "Legislative Aide"
+   ]
+  },
+  {
+   "slug": "kiyan-michael",
+   "name": "Kiyan Michael",
+   "given_name": "Kiyan",
+   "family_name": "Michael",
+   "chamber": "lower",
+   "district": "16",
+   "want_title": "State Representative, District 16",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Asst II",
+    "Administrative Hearing Officer I",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Attorney-Assistant Attorney General",
+    "Board Member",
+    "Board of Supervisors Member"
+   ]
+  },
+  {
+   "slug": "kristen-arrington",
+   "name": "Kristen Arrington",
+   "given_name": "Kristen",
+   "family_name": "Arrington",
+   "chamber": "upper",
+   "district": "25",
+   "want_title": "State Senator, District 25",
+   "n_hits": 1,
+   "filer_user_ids": [
+    81101
+   ],
+   "names": [
+    "Kristen A Arrington"
+   ],
+   "titles_seen": [
+    "AUDIT COORDINATOR",
+    "Administrative Assistant",
+    "Administrative Law Judge",
+    "Alternate Board Member",
+    "Alternate Member",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Board Member"
+   ],
+   "filings": [
+    {
+     "filingId": 1108845,
+     "formYear": 2025,
+     "formTypeCode": "6",
+     "submissionDate": "2026-07-06T23:03:50",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1108845",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 1041161,
+     "formYear": 2024,
+     "formTypeCode": "6",
+     "submissionDate": "2025-06-30T18:25:07",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1041161",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 961795,
+     "formYear": 2023,
+     "formTypeCode": "6",
+     "submissionDate": "2024-06-03T19:51:39",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=961795",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 908056,
+     "formYear": 2022,
+     "formTypeCode": "6",
+     "submissionDate": "2023-07-03T10:32:44",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=908056",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 859521,
+     "formYear": 2021,
+     "formTypeCode": "6",
+     "submissionDate": "2022-06-13T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/859521"
+    },
+    {
+     "filingId": 811548,
+     "formYear": 2020,
+     "formTypeCode": "6",
+     "submissionDate": "2021-07-06T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/811548"
+    }
+   ]
+  },
+  {
+   "slug": "lauren-melo",
+   "name": "Lauren Melo",
+   "given_name": "Lauren",
+   "family_name": "Melo",
+   "chamber": "lower",
+   "district": "82",
+   "want_title": "State Representative, District 82",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Commisssioner",
+    "Contracting Agent/Purchasing Agent",
+    "Fire Commissioner-Seat 1",
+    "Manager",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "lavon-bracy-davis",
+   "name": "LaVon Bracy Davis",
+   "given_name": "LaVon",
+   "family_name": "Bracy Davis",
+   "chamber": "upper",
+   "district": "15",
+   "want_title": "State Senator, District 15",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Senator, 15th District"
+   ]
+  },
+  {
+   "slug": "lawrence-mcclure",
+   "name": "Lawrence McClure",
+   "given_name": "Lawrence",
+   "family_name": "McClure",
+   "chamber": "lower",
+   "district": "68",
+   "want_title": "State Representative, District 68",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Budget Manager",
+    "Bureau Chief",
+    "Citizen",
+    "Communications Coordinator",
+    "County Commissioner District 3",
+    "General Employees  Pension Board",
+    "Government Operations Consultant I"
+   ]
+  },
+  {
+   "slug": "leonard-spencer",
+   "name": "Leonard Spencer",
+   "given_name": "Leonard",
+   "family_name": "Spencer",
+   "chamber": "lower",
+   "district": "45",
+   "want_title": "State Representative, District 45",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "AT&T",
+    "Accounting and Revenue Specialist",
+    "Assistant Dean",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Board Member",
+    "Board of Directors - Member",
+    "Board of Supervisor"
+   ]
+  },
+  {
+   "slug": "linda-chaney",
+   "name": "Linda Chaney",
+   "given_name": "Linda",
+   "family_name": "Chaney",
+   "chamber": "lower",
+   "district": "61",
+   "want_title": "State Representative, District 61",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "BOARD OF COUNTY COMMISSIONERS",
+    "Board Member",
+    "Building Inspector",
+    "Commissioner",
+    "Interim Dean, College of Education",
+    "Legislative Affairs Director",
+    "Purchasing Agent II",
+    "Regular"
+   ]
+  },
+  {
+   "slug": "lindsay-cross",
+   "name": "Lindsay Cross",
+   "given_name": "Lindsay",
+   "family_name": "Cross",
+   "chamber": "lower",
+   "district": "60",
+   "want_title": "State Representative, District 60",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Regional Counsel",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Attorney",
+    "Audit Coordinator",
+    "Board Member",
+    "Board Supervisor",
+    "Chair"
+   ]
+  },
+  {
+   "slug": "lisa-dunkley",
+   "name": "Lisa Dunkley",
+   "given_name": "Lisa",
+   "family_name": "Dunkley",
+   "chamber": "lower",
+   "district": "97",
+   "want_title": "State Representative, District 97",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Detention Center Superintendent II- SES",
+    "Chief Financial Officer",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "lori-berman",
+   "name": "Lori Berman",
+   "given_name": "Lori",
+   "family_name": "Berman",
+   "chamber": "upper",
+   "district": "26",
+   "want_title": "State Senator, District 26",
+   "n_hits": 1,
+   "filer_user_ids": [
+    103294
+   ],
+   "names": [
+    "Lori Berman"
+   ],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant Secretary for Probation and Intervention",
+    "Assistant State Attorney",
+    "Asst. Director",
+    "Board Member",
+    "Board Supervisor",
+    "Chairman"
+   ]
+  },
+  {
+   "slug": "mack-bernard",
+   "name": "Mack Bernard",
+   "given_name": "Mack",
+   "family_name": "Bernard",
+   "chamber": "upper",
+   "district": "24",
+   "want_title": "State Senator, District 24",
+   "n_hits": 1,
+   "filer_user_ids": [
+    96262
+   ],
+   "names": [
+    "Mackenson Bernard"
+   ],
+   "titles_seen": [
+    "Alternate Board Member",
+    "Assistant Public Defender",
+    "Board Member",
+    "Building & License Manager",
+    "Business Manager II",
+    "Chief of Police",
+    "Circuit Administrator",
+    "City Clerk"
+   ]
+  },
+  {
+   "slug": "marie-woodson",
+   "name": "Marie Woodson",
+   "given_name": "Marie",
+   "family_name": "Woodson",
+   "chamber": "lower",
+   "district": "105",
+   "want_title": "State Representative, District 105",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Building Official",
+    "Deputy Superintendent"
+   ]
+  },
+  {
+   "slug": "meg-weinberger",
+   "name": "Meg Weinberger",
+   "given_name": "Meg",
+   "family_name": "Weinberger",
+   "chamber": "lower",
+   "district": "94",
+   "want_title": "State Representative, District 94",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Hearing Officer"
+   ]
+  },
+  {
+   "slug": "michael-owen",
+   "name": "Michael Owen",
+   "given_name": "Michael",
+   "family_name": "Owen",
+   "chamber": "lower",
+   "district": "70",
+   "want_title": "State Representative, District 70",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Airport Advisory Committee Member",
+    "Arbitrator",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Asst. State Attorney",
+    "At Large - 2"
+   ]
+  },
+  {
+   "slug": "michele-rayner",
+   "name": "Michele Rayner",
+   "given_name": "Michele",
+   "family_name": "Rayner",
+   "chamber": "lower",
+   "district": "62",
+   "want_title": "State Representative, District 62",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Secretary",
+    "Sfwib Special Projects Admin 2",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "michelle-salzman",
+   "name": "Michelle Salzman",
+   "given_name": "Michelle",
+   "family_name": "Salzman",
+   "chamber": "lower",
+   "district": "1",
+   "want_title": "State Representative, District 1",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Auditor",
+    "City Attorney",
+    "Code Enforcement Board member",
+    "Planning Board Member",
+    "Senior Program Attorney",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "mike-giallombardo",
+   "name": "Mike Giallombardo",
+   "given_name": "Mike",
+   "family_name": "Giallombardo",
+   "chamber": "lower",
+   "district": "79",
+   "want_title": "State Representative, District 79",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "mike-gottlieb",
+   "name": "Mike Gottlieb",
+   "given_name": "Mike",
+   "family_name": "Gottlieb",
+   "chamber": "lower",
+   "district": "102",
+   "want_title": "State Representative, District 102",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Councilmember",
+    "County Judge",
+    "District Legislative Assistant II",
+    "Mayor",
+    "State Attorney's Office",
+    "State Representative",
+    "VP, Human Resources"
+   ]
+  },
+  {
+   "slug": "mike-redondo",
+   "name": "Mike Redondo",
+   "given_name": "Mike",
+   "family_name": "Redondo",
+   "chamber": "lower",
+   "district": "118",
+   "want_title": "State Representative, District 118",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Secretary",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "mitch-rosenwald",
+   "name": "Mitch Rosenwald",
+   "given_name": "Mitch",
+   "family_name": "Rosenwald",
+   "chamber": "lower",
+   "district": "98",
+   "want_title": "State Representative, District 98",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "monique-miller",
+   "name": "Monique Miller",
+   "given_name": "Monique",
+   "family_name": "Miller",
+   "chamber": "lower",
+   "district": "33",
+   "want_title": "State Representative, District 33",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ATTORNEY SUPERVISOR",
+    "Appellate Judge",
+    "Architectural Review Board Member",
+    "Assistant City Attorney",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel",
+    "Assistant Secretary",
+    "Assistant State Attorney"
+   ]
+  },
+  {
+   "slug": "nan-cobb",
+   "name": "Nan Cobb",
+   "given_name": "Nan",
+   "family_name": "Cobb",
+   "chamber": "lower",
+   "district": "26",
+   "want_title": "State Representative, District 26",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant Statewide Prosecutor",
+    "Board Member",
+    "Board member",
+    "Board of Trustees",
+    "Chair",
+    "Chief of Police",
+    "Chief of Tuberculosis & Refugee Health"
+   ]
+  },
+  {
+   "slug": "nathan-boyles",
+   "name": "Nathan Boyles",
+   "given_name": "Nathan",
+   "family_name": "Boyles",
+   "chamber": "lower",
+   "district": "3",
+   "want_title": "State Representative, District 3",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Public Works Director",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "nick-diceglie",
+   "name": "Nick DiCeglie",
+   "given_name": "Nick",
+   "family_name": "DiCeglie",
+   "chamber": "upper",
+   "district": "18",
+   "want_title": "State Senator, District 18",
+   "n_hits": 1,
+   "filer_user_ids": [
+    90340
+   ],
+   "names": [
+    "Nick DiCeglie"
+   ],
+   "titles_seen": [
+    "Assistant Secretary",
+    "State Senator, District 18"
+   ],
+   "filings": [
+    {
+     "filingId": 1068020,
+     "formYear": 2025,
+     "formTypeCode": "6",
+     "submissionDate": "2026-05-28T13:36:17",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1068020",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 1030949,
+     "formYear": 2024,
+     "formTypeCode": "6",
+     "submissionDate": "2025-06-24T11:45:33",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1030949",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 961665,
+     "formYear": 2023,
+     "formTypeCode": "6",
+     "submissionDate": "2024-06-24T11:19:23",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=961665",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 893177,
+     "formYear": 2022,
+     "formTypeCode": "6",
+     "submissionDate": "2023-05-22T14:18:11",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=893177",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 862281,
+     "formYear": 2021,
+     "formTypeCode": "6",
+     "submissionDate": "2022-06-13T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/862281"
+    },
+    {
+     "filingId": 893181,
+     "formYear": 2021,
+     "formTypeCode": "6X",
+     "submissionDate": "2023-05-22T14:21:54",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=893181",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 804254,
+     "formYear": 2020,
+     "formTypeCode": "6",
+     "submissionDate": "2021-06-21T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/804254"
+    },
+    {
+     "filingId": 893180,
+     "formYear": 2020,
+     "formTypeCode": "6X",
+     "submissionDate": "2023-05-22T14:20:06",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=893180",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 763425,
+     "formYear": 2019,
+     "formTypeCode": "6",
+     "submissionDate": "2020-05-28T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/763425"
+    },
+    {
+     "filingId": 893179,
+     "formYear": 2019,
+     "formTypeCode": "6X",
+     "submissionDate": "2023-05-22T14:22:32",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=893179",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 714860,
+     "formYear": 2018,
+     "formTypeCode": "6",
+     "submissionDate": "2019-06-25T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/714860"
+    },
+    {
+     "filingId": 893176,
+     "formYear": 2018,
+     "formTypeCode": "6X",
+     "submissionDate": "2023-05-22T14:23:07",
+     "isScannedForm": false,
+     "printUrl": "https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=893176",
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 691957,
+     "formYear": 2017,
+     "formTypeCode": "1",
+     "submissionDate": "2018-06-21T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 671322,
+     "formYear": 2017,
+     "formTypeCode": "6",
+     "submissionDate": "2018-06-05T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/671322"
+    },
+    {
+     "filingId": 671324,
+     "formYear": 2017,
+     "formTypeCode": "6",
+     "submissionDate": "2018-06-20T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": "https://disclosure.floridaethics.gov/DownloadScannedForm/671324"
+    },
+    {
+     "filingId": 640918,
+     "formYear": 2016,
+     "formTypeCode": "1",
+     "submissionDate": "2017-06-22T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": null
+    },
+    {
+     "filingId": 601973,
+     "formYear": 2015,
+     "formTypeCode": "1",
+     "submissionDate": "2016-06-24T00:00:00",
+     "isScannedForm": true,
+     "printUrl": null,
+     "scannedFormUrl": null
+    }
+   ]
+  },
+  {
+   "slug": "omar-blanco",
+   "name": "Omar Blanco",
+   "given_name": "Omar",
+   "family_name": "Blanco",
+   "chamber": "lower",
+   "district": "115",
+   "want_title": "State Representative, District 115",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Airport Inv Control Spec",
+    "Assistant Chief",
+    "Board member",
+    "Building Official",
+    "Chairperson",
+    "Collier County Code Enforcement Bd. - REG",
+    "Construction Manager 3",
+    "Dir. of Finance/Admin. (College of Busines)"
+   ]
+  },
+  {
+   "slug": "patt-maney",
+   "name": "Patt Maney",
+   "given_name": "Patt",
+   "family_name": "Maney",
+   "chamber": "lower",
+   "district": "4",
+   "want_title": "State Representative, District 4",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Asst Secretary"
+   ]
+  },
+  {
+   "slug": "paula-stark",
+   "name": "Paula Stark",
+   "given_name": "Paula",
+   "family_name": "Stark",
+   "chamber": "lower",
+   "district": "47",
+   "want_title": "State Representative, District 47",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Accountant II-SES",
+    "Assistant Chief of Police",
+    "Assistant Director",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Board Member",
+    "Board Member - Community Redevelopment Agency"
+   ]
+  },
+  {
+   "slug": "peggy-gossett-seidman",
+   "name": "Peggy Gossett-Seidman",
+   "given_name": "Peggy",
+   "family_name": "Gossett-Seidman",
+   "chamber": "lower",
+   "district": "91",
+   "want_title": "State Representative, District 91",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "rachel-plakon",
+   "name": "Rachel Plakon",
+   "given_name": "Rachel",
+   "family_name": "Plakon",
+   "chamber": "lower",
+   "district": "36",
+   "want_title": "State Representative, District 36",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "ralph-massullo",
+   "name": "Ralph Massullo",
+   "given_name": "Ralph",
+   "family_name": "Massullo",
+   "chamber": "upper",
+   "district": "11",
+   "want_title": "State Senator, District 11",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "randy-maggard",
+   "name": "Randy Maggard",
+   "given_name": "Randy",
+   "family_name": "Maggard",
+   "chamber": "lower",
+   "district": "54",
+   "want_title": "State Representative, District 54",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "City Attorney",
+    "Committee Member",
+    "Fifth Member",
+    "State Representative",
+    "Vice Chair"
+   ]
+  },
+  {
+   "slug": "rashon-young",
+   "name": "RaShon Young",
+   "given_name": "RaShon",
+   "family_name": "Young",
+   "chamber": "lower",
+   "district": "40",
+   "want_title": "State Representative, District 40",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Assistant I",
+    "Administrative Support",
+    "Assistant  Public Defender",
+    "Assistant Attorney General",
+    "Assistant General Counsel",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel",
+    "Assistant Secretary"
+   ]
+  },
+  {
+   "slug": "richard-gentry",
+   "name": "Richard Gentry",
+   "given_name": "Richard",
+   "family_name": "Gentry",
+   "chamber": "lower",
+   "district": "27",
+   "want_title": "State Representative, District 27",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Assistant I",
+    "Assistant State Attorney",
+    "Board Member",
+    "Board Supervisor/Assistant Secretary",
+    "Board of Directors",
+    "Chief of Dealer Services",
+    "City Clerk",
+    "Commissioner"
+   ]
+  },
+  {
+   "slug": "rita-harris",
+   "name": "Rita Harris",
+   "given_name": "Rita",
+   "family_name": "Harris",
+   "chamber": "lower",
+   "district": "44",
+   "want_title": "State Representative, District 44",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ASSISTANT WARDEN-DC",
+    "ASST CHIEF OF INVESTIGATIONS - DC",
+    "Acting Director",
+    "Administrative Assistant",
+    "Assistant Detention Center Superintendent II- SES",
+    "Assistant Principal Secondary Level",
+    "Assistant Public Defender",
+    "Assistant Secreary"
+   ]
+  },
+  {
+   "slug": "rob-long",
+   "name": "Rob Long",
+   "given_name": "Rob",
+   "family_name": "Long",
+   "chamber": "lower",
+   "district": "90",
+   "want_title": "State Representative, District 90",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrator",
+    "Assistant Director of State Lands",
+    "Assistant General Counsel",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Assistant Warden"
+   ]
+  },
+  {
+   "slug": "robbie-brackett",
+   "name": "Robbie Brackett",
+   "given_name": "Robbie",
+   "family_name": "Brackett",
+   "chamber": "lower",
+   "district": "34",
+   "want_title": "State Representative, District 34",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Attorney General",
+    "Assistant Secretary",
+    "CHIEF ANALYST - EOG",
+    "Government Operations Consultant I"
+   ]
+  },
+  {
+   "slug": "robin-bartleman",
+   "name": "Robin Bartleman",
+   "given_name": "Robin",
+   "family_name": "Bartleman",
+   "chamber": "lower",
+   "district": "103",
+   "want_title": "State Representative, District 103",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "rosalind-osgood",
+   "name": "Rosalind Osgood",
+   "given_name": "Rosalind",
+   "family_name": "Osgood",
+   "chamber": "upper",
+   "district": "32",
+   "want_title": "State Senator, District 32",
+   "n_hits": 1,
+   "filer_user_ids": [
+    67377
+   ],
+   "names": [
+    "Rosalind Osgood"
+   ],
+   "titles_seen": [
+    "CHIEF OF POLICE",
+    "Principal",
+    "State Senator, District 32"
+   ]
+  },
+  {
+   "slug": "ryan-chamberlin",
+   "name": "Ryan Chamberlin",
+   "given_name": "Ryan",
+   "family_name": "Chamberlin",
+   "chamber": "lower",
+   "district": "24",
+   "want_title": "State Representative, District 24",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant  Public Defender",
+    "Communications Director",
+    "Member"
+   ]
+  },
+  {
+   "slug": "sam-garrison",
+   "name": "Sam Garrison",
+   "given_name": "Sam",
+   "family_name": "Garrison",
+   "chamber": "lower",
+   "district": "11",
+   "want_title": "State Representative, District 11",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant Secretary-Treasurer",
+    "Board Member",
+    "Chairman",
+    "Correctional Officer Major",
+    "Council Member",
+    "County Court Judge Group 6",
+    "Dean"
+   ]
+  },
+  {
+   "slug": "sam-greco",
+   "name": "Sam Greco",
+   "given_name": "Sam",
+   "family_name": "Greco",
+   "chamber": "lower",
+   "district": "19",
+   "want_title": "State Representative, District 19",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Alternate",
+    "Assistant Public Defender",
+    "Assistant State Attorney",
+    "Assistant Superintendent",
+    "Board Member",
+    "CEB",
+    "CRAC Member District 1",
+    "County Judge"
+   ]
+  },
+  {
+   "slug": "samantha-scott",
+   "name": "Samantha Scott",
+   "given_name": "Samantha",
+   "family_name": "Scott",
+   "chamber": "lower",
+   "district": "52",
+   "want_title": "State Representative, District 52",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Director",
+    "Alternate",
+    "Arbitrator",
+    "Assist. AD Game Mgmt/Operations",
+    "Assistant Public Defender",
+    "Assistant State Attorney",
+    "Associate Vice President",
+    "Attorney"
+   ]
+  },
+  {
+   "slug": "shane-abbott",
+   "name": "Shane Abbott",
+   "given_name": "Shane",
+   "family_name": "Abbott",
+   "chamber": "lower",
+   "district": "5",
+   "want_title": "State Representative, District 5",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Secretary",
+    "Biological Administrator II",
+    "Board Member",
+    "Chairman",
+    "Chief, Human Resources",
+    "City Attorney",
+    "Code Enforcement Board",
+    "Commissioner, District 4"
+   ]
+  },
+  {
+   "slug": "shev-jones",
+   "name": "Shev Jones",
+   "given_name": "Shev",
+   "family_name": "Jones",
+   "chamber": "upper",
+   "district": "34",
+   "want_title": "State Senator, District 34",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Accountant I",
+    "Administrative Support",
+    "Administrator",
+    "Alternate Board Member",
+    "Appeals Deputy",
+    "Assistant City Manager",
+    "Assistant Director Business Service",
+    "Assistant Public Defender"
+   ]
+  },
+  {
+   "slug": "stan-mcclain",
+   "name": "Stan McClain",
+   "given_name": "Stan",
+   "family_name": "McClain",
+   "chamber": "upper",
+   "district": "9",
+   "want_title": "State Senator, District 9",
+   "n_hits": 1,
+   "filer_user_ids": [
+    76721
+   ],
+   "names": [
+    "Stanley E McClain"
+   ],
+   "titles_seen": [
+    "Assistant Attorney General",
+    "Assistant Public Defender",
+    "Asst CCR",
+    "Chairman",
+    "Council Member",
+    "District 2",
+    "GOC II-Contract Manager",
+    "HART Appt"
+   ]
+  },
+  {
+   "slug": "susan-plasencia",
+   "name": "Susan Plasencia",
+   "given_name": "Susan",
+   "family_name": "Plasencia",
+   "chamber": "lower",
+   "district": "37",
+   "want_title": "State Representative, District 37",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Secretary",
+    "Chief of Police",
+    "Internal Services",
+    "State Representative",
+    "Supervisor"
+   ]
+  },
+  {
+   "slug": "susan-valdes",
+   "name": "Susan Vald\u00e9s",
+   "given_name": "Susan",
+   "family_name": "Vald\u00e9s",
+   "chamber": "lower",
+   "district": "64",
+   "want_title": "State Representative, District 64",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "tae-edmonds",
+   "name": "Tae Edmonds",
+   "given_name": "Tae",
+   "family_name": "Edmonds",
+   "chamber": "lower",
+   "district": "88",
+   "want_title": "State Representative, District 88",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ADM ASSISTANT",
+    "Assistant State Attorney",
+    "Assistant VP for Communications",
+    "Business Manager",
+    "City Commissioner",
+    "Councilmember",
+    "County Commissioner, District 5",
+    "Director of Communications"
+   ]
+  },
+  {
+   "slug": "taylor-yarkosky",
+   "name": "Taylor Yarkosky",
+   "given_name": "Taylor",
+   "family_name": "Yarkosky",
+   "chamber": "lower",
+   "district": "25",
+   "want_title": "State Representative, District 25",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "tiffany-esposito",
+   "name": "Tiffany Esposito",
+   "given_name": "Tiffany",
+   "family_name": "Esposito",
+   "chamber": "lower",
+   "district": "77",
+   "want_title": "State Representative, District 77",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Principal",
+    "Assistant Public Defender",
+    "Board Member",
+    "City Manager",
+    "Commissioner",
+    "Director of FDLE Pensacola, FL",
+    "Government Affairs Liaison",
+    "Senior Assistant Attorney General"
+   ]
+  },
+  {
+   "slug": "tina-polsky",
+   "name": "Tina Polsky",
+   "given_name": "Tina",
+   "family_name": "Polsky",
+   "chamber": "upper",
+   "district": "30",
+   "want_title": "State Senator, District 30",
+   "n_hits": 1,
+   "filer_user_ids": [
+    79708
+   ],
+   "names": [
+    "Tina S. Polsky"
+   ],
+   "titles_seen": [
+    "Alternate",
+    "State Senator, District 30"
+   ]
+  },
+  {
+   "slug": "toby-overdorf",
+   "name": "Toby Overdorf",
+   "given_name": "Toby",
+   "family_name": "Overdorf",
+   "chamber": "lower",
+   "district": "85",
+   "want_title": "State Representative, District 85",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "tom-fabricio",
+   "name": "Tom Fabricio",
+   "given_name": "Tom",
+   "family_name": "Fabricio",
+   "chamber": "lower",
+   "district": "110",
+   "want_title": "State Representative, District 110",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Subarea 52"
+   ]
+  },
+  {
+   "slug": "tom-leek",
+   "name": "Tom Leek",
+   "given_name": "Tom",
+   "family_name": "Leek",
+   "chamber": "upper",
+   "district": "7",
+   "want_title": "State Senator, District 7",
+   "n_hits": 1,
+   "filer_user_ids": [
+    85626
+   ],
+   "names": [
+    "Thomas J Leek"
+   ],
+   "titles_seen": [
+    "Board member at Large",
+    "Chairman",
+    "State Senator, District 7"
+   ]
+  },
+  {
+   "slug": "tommy-wright",
+   "name": "Tommy Wright",
+   "given_name": "Tommy",
+   "family_name": "Wright",
+   "chamber": "upper",
+   "district": "8",
+   "want_title": "State Senator, District 8",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ASSISTANT REGIONAL COUNSEL",
+    "Adm. Director",
+    "Administrative Asst. II",
+    "Administrative Hearing Officer I",
+    "Alternate Member",
+    "Assistant Director of Finance",
+    "Assistant Public Defender",
+    "Assistant Secretary"
+   ]
+  },
+  {
+   "slug": "traci-koster",
+   "name": "Traci Koster",
+   "given_name": "Traci",
+   "family_name": "Koster",
+   "chamber": "lower",
+   "district": "66",
+   "want_title": "State Representative, District 66",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "tracie-davis",
+   "name": "Tracie Davis",
+   "given_name": "Tracie",
+   "family_name": "Davis",
+   "chamber": "upper",
+   "district": "5",
+   "want_title": "State Senator, District 5",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Administrative Assistant",
+    "Alternate Planning and Zoning Board Member",
+    "Assistant Attorney General - Capital Collateral",
+    "Assistant Regional Counsel",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Assistant Vice President, Facilities Planning and Construction",
+    "Assistant Warden"
+   ]
+  },
+  {
+   "slug": "tyler-sirois",
+   "name": "Tyler Sirois",
+   "given_name": "Tyler",
+   "family_name": "Sirois",
+   "chamber": "lower",
+   "district": "31",
+   "want_title": "State Representative, District 31",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "vanessa-oliver",
+   "name": "Vanessa Oliver",
+   "given_name": "Vanessa",
+   "family_name": "Oliver",
+   "chamber": "lower",
+   "district": "76",
+   "want_title": "State Representative, District 76",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "ASSISTANT SECRETARY",
+    "Administrative Services Manager",
+    "Airport Facilities Supt",
+    "Alternate",
+    "Assistant Building Official",
+    "Assistant Public Defender",
+    "Assistant Secretary",
+    "Attorney"
+   ]
+  },
+  {
+   "slug": "wallace-aristide",
+   "name": "Wallace Aristide",
+   "given_name": "Wallace",
+   "family_name": "Aristide",
+   "chamber": "lower",
+   "district": "107",
+   "want_title": "State Representative, District 107",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "webster-barnaby",
+   "name": "Webster Barnaby",
+   "given_name": "Webster",
+   "family_name": "Barnaby",
+   "chamber": "lower",
+   "district": "29",
+   "want_title": "State Representative, District 29",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "District Senior Legislative Aide"
+   ]
+  },
+  {
+   "slug": "will-robinson",
+   "name": "Will Robinson",
+   "given_name": "Will",
+   "family_name": "Robinson",
+   "chamber": "lower",
+   "district": "71",
+   "want_title": "State Representative, District 71",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "AVP-Chief Maintenance Officer",
+    "Assistant  Public Defender",
+    "Assistant Public Defender",
+    "Assistant Regional Counsel, 2nd DCA",
+    "Assistant Secretary",
+    "Assistant State Attorney",
+    "Assistant Warden",
+    "Assistant to the City Manager"
+   ]
+  },
+  {
+   "slug": "wyman-duggan",
+   "name": "Wyman Duggan",
+   "given_name": "Wyman",
+   "family_name": "Duggan",
+   "chamber": "lower",
+   "district": "12",
+   "want_title": "State Representative, District 12",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant Public Defender",
+    "Assistant State Attorney",
+    "PROGRAM ADMINISTRATOR - SES",
+    "State Representative"
+   ]
+  },
+  {
+   "slug": "yvette-benarroch",
+   "name": "Yvette Benarroch",
+   "given_name": "Yvette",
+   "family_name": "Benarroch",
+   "chamber": "lower",
+   "district": "81",
+   "want_title": "State Representative, District 81",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": []
+  },
+  {
+   "slug": "yvonne-hinson",
+   "name": "Yvonne Hinson",
+   "given_name": "Yvonne",
+   "family_name": "Hinson",
+   "chamber": "lower",
+   "district": "21",
+   "want_title": "State Representative, District 21",
+   "n_hits": 0,
+   "filer_user_ids": [],
+   "names": [],
+   "titles_seen": [
+    "Assistant  Public Defender",
+    "Asst. Secretary",
+    "Benefits Program Supervisor/Aanalyst FL Office of",
+    "Board Member",
+    "Board Trustee",
+    "Bureau Chief",
+    "Business Service Manager",
+    "Chief Special Investigative Unit"
+   ]
+  }
+ ],
+ "samples": [
+  {
+   "slug": "ana-maria-rodriguez",
+   "filing_id": 1080654,
+   "year": 2025,
+   "bytes": 619322,
+   "is_pdf": true,
+   "pages": 5,
+   "chars": 4499,
+   "net_worth_lines": [
+    "Net Worth",
+    "My Net Worth as of December 31, 2025 was $ 623,135.56."
+   ]
+  },
+  {
+   "slug": "corey-simon",
+   "filing_id": 1114591,
+   "year": 2025,
+   "bytes": 622557,
+   "is_pdf": true,
+   "pages": 5,
+   "chars": 4936,
+   "net_worth_lines": [
+    "Net Worth",
+    "My Net Worth as of December 31, 2025 was $ 1,731,868.24."
+   ]
+  },
+  {
+   "slug": "gayle-harrell",
+   "filing_id": 1099083,
+   "year": 2025,
+   "bytes": 642670,
+   "is_pdf": true,
+   "pages": 10,
+   "chars": 13150,
+   "net_worth_lines": [
+    "Net Worth",
+    "My Net Worth as of December 31, 2025 was $ 6,693,650.00."
+   ]
+  },
+  {
+   "slug": "jim-boyd",
+   "filing_id": 1068362,
+   "year": 2025,
+   "bytes": 810190,
+   "is_pdf": true,
+   "pages": 9,
+   "chars": 4782,
+   "net_worth_lines": [
+    "Net Worth",
+    "My Net Worth as of December 31, 2025 was $ 21,654,542.00."
+   ]
+  },
+  {
+   "slug": "kristen-arrington",
+   "filing_id": 1108845,
+   "year": 2025,
+   "bytes": 618041,
+   "is_pdf": true,
+   "pages": 4,
+   "chars": 3536,
+   "net_worth_lines": [
+    "Net Worth",
+    "My Net Worth as of December 31, 2025 was $ 263,000.00."
+   ]
+  },
+  {
+   "slug": "nick-diceglie",
+   "filing_id": 1068020,
+   "year": 2025,
+   "bytes": 622902,
+   "is_pdf": true,
+   "pages": 5,
+   "chars": 4239,
+   "net_worth_lines": [
+    "Net Worth",
+    "My Net Worth as of December 31, 2025 was $ 4,956,671.90."
+   ]
+  }
+ ]
+}
