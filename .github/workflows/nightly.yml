@@ -46,7 +46,7 @@ jobs:
         with:
           path: |
             pipeline/cache/bills_*.json.gz
-            pipeline/cache/money_*.json
+            pipeline/cache/money_ny.json
           key: bills-cache-${{ github.run_id }}
           restore-keys: bills-cache-
 
@@ -82,7 +82,7 @@ jobs:
         with:
           path: |
             pipeline/cache/bills_*.json.gz
-            pipeline/cache/money_*.json
+            pipeline/cache/money_ny.json
           key: bills-cache-${{ github.run_id }}
 
       - uses: actions/setup-node@v4
