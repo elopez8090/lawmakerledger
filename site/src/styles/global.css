@@ -361,3 +361,13 @@ a.person-row:hover:last-child { border-bottom-color: var(--green); }
 .fds-chip:hover { background: #ffefc9; border-color: #e7c06a; }
 .fds-year { font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 1.15rem; }
 .fds-kind { font-size: .82rem; color: #6b6656; }
+
+/* net worth as stated (e-filed disclosures) */
+.nw { margin: 12px 0 4px; padding: 14px 16px; border-radius: 14px; background: #f3f8f5; border: 1px solid #d6e7dd; }
+.nw-head { font-weight: 700; font-size: .9rem; color: #0e3b2e; margin-bottom: 10px; }
+.nw-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.nw-cell { display: flex; flex-direction: column; gap: 2px; padding: 8px 12px; border-radius: 10px; background: #fff;
+  border: 1px solid #d6e7dd; text-decoration: none; color: var(--ink, #1d2a24); min-width: 128px; }
+.nw-cell:hover { border-color: #0e3b2e; }
+.nw-year { font-size: .78rem; color: #5d6b63; }
+.nw-val { font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 1.1rem; }
