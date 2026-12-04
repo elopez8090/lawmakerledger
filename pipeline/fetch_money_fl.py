@@ -203,7 +203,8 @@ def fetch(legislators):
         for r in rows:
             labels[(r.get("Candidate/Committee") or "").strip()].append(r)
         fam_w = words(plain(fam))
-        fn = first_names(plain(leg["given_name"] or leg["name"])) | legal.get(leg["id"], set())
+        given = plain(leg["given_name"] or leg["name"])
+        fn = first_names(given) | words(given) | legal.get(leg["id"], set())
         good = [lab for lab in labels if fam_w <= label_name(plain(lab))[0] and fn & label_name(plain(lab))[1]]
         good = [lab for lab in good if lab not in removes.get(leg["slug"], set())]
         good += [lab for lab in adds.get(leg["slug"], set()) if lab in labels and lab not in good]
