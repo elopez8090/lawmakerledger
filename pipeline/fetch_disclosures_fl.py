@@ -260,6 +260,8 @@ def main():
     cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
     raw = cache if cache.get("filings") else None
     try:
+        if "--no-fetch" in sys.argv and not raw:
+            raise RuntimeError("--no-fetch and no saved copy yet")
         if raw:
             age = (time.time() - calendar.timegm(time.strptime(raw["fetched_at"], "%Y-%m-%dT%H:%M:%SZ"))) / 86400
             if "--no-fetch" in sys.argv or ("--force" not in sys.argv and age < REFRESH_DAYS):
