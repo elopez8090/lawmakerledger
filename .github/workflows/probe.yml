@@ -24,7 +24,9 @@ jobs:
           git clone --depth 1 https://github.com/openstates/people.git ../people
           cd pipeline && python build_db.py --people ../../people --out ../data --site-data ../site/src/data
       - name: Run the probe
-        run: pip install pdfplumber && python pipeline/probe_fl_fds.py
+        env:
+          OPENSTATES_API_KEY: ${{ secrets.OPENSTATES_API_KEY }}
+        run: python pipeline/probe_states.py
       - name: Save the samples
         run: |
           git config user.name "ledger-bot"

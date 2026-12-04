@@ -13,12 +13,12 @@ import urllib.request
 
 KEY = os.environ["OPENSTATES_API_KEY"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STATES = ["tx", "fl", "ca", "pa", "il", "oh", "ga", "nc", "mi", "nj", "va", "wa", "az", "ma"]
+STATES = ["fl"]
 
 
 def api(path, **params):
     q = urllib.parse.urlencode(params, doseq=True)
-    for attempt in range(5):
+    for attempt in range(2):
         try:
             req = urllib.request.Request(f"https://v3.openstates.org{path}?{q}", headers={"X-API-KEY": KEY})
             with urllib.request.urlopen(req, timeout=60) as r:
@@ -35,14 +35,16 @@ for st in STATES:
     sessions = [s for s in j.get("legislative_sessions", []) if s.get("classification") in ("primary", None, "")]
     sessions = sessions or j.get("legislative_sessions", [])
     sessions.sort(key=lambda s: s.get("start_date") or s["identifier"])
-    recent = [s["identifier"] for s in sessions[-2:]]
+    recent = [s["identifier"] for s in sessions if s["identifier"].startswith(("2025", "2026"))][-3:] or [s["identifier"] for s in sessions[-2:]]
+    row_all = [s["identifier"] for s in sessions[-8:]]
+    print("sessions:", row_all, flush=True)
     row = {"sessions": recent}
     for sess in recent:
         first = api("/bills", jurisdiction=st, session=sess, per_page=1, page=1)
         total = first.get("pagination", {}).get("total_items", 0)
         bills_with_votes = votes = linked = voters = 0
         sample = 0
-        for page in (1, 2, 3):
+        for page in (1,):
             b = api("/bills", jurisdiction=st, session=sess, sort="updated_desc", per_page=20, page=page, include="votes")
             for bill in b.get("results", []):
                 sample += 1
@@ -55,7 +57,7 @@ for st in STATES:
                         voters += 1
                         if (pv.get("voter") or {}).get("id"):
                             linked += 1
-            time.sleep(7)
+            time.sleep(3)
         row[sess] = {"total_bills": total, "sample": sample, "sample_with_votes": bills_with_votes,
                      "votes_in_sample": votes, "voter_rows": voters, "voter_rows_linked": linked}
         print(st, sess, row[sess], flush=True)
