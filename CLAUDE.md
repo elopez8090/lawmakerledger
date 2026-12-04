@@ -31,6 +31,19 @@ ethics.ny.gov (COELIG "Financial Disclosure Statements of Elected Officials", fi
       (re-crawls weekly, else reuses committed pipeline/cache/fds_ny.json; site returns 429 if hit fast -> retries;
        match = full last name + first name/nickname; fixes in pipeline/overrides/ny_disclosures.csv (legislator_slug,url,action,note);
        review list reports/ny_disclosures_review.md; new year = add its filter ID to YEARS (auto-discovered too))
+FLORIDA (2nd deep-data state, chosen 2026-12-04)
+   └─ pipeline/fetch_money_fl.py → site/src/data/money/fl.json (Division of Elections contrib.exe CGI, tab-delimited;
+      candidate account for CURRENT office+district, 2025-26; name match last+first/nickname/legal first names from ethics roster;
+      same-account spelling variants combined; NO contributor-type field -> name org only with explicit markers (Inc/LLC/PAC/
+      Assn/Union...) or occupation 'POLITICAL ORG.'/'LABOR UNION'; never P.A./Trust names; loans excluded; cache committed
+      pipeline/cache/money_fl.json (aggregates only); review reports/fl_money_review.md; overrides pipeline/overrides/fl_money.csv)
+   └─ pipeline/fetch_disclosures_fl.py → site/src/data/disclosures/fl.json (Commission on Ethics EFDMS public JSON API;
+      members = org Senate / House Of Representatives, suborg 'Elected Constitutional Officer' (org IDs per form year via
+      autocomplete); match last+first name, else unique last name in chamber (closed member list); Form 6 PDFs are generated
+      text (2022+): publish ONLY net worth exactly as stated + filing links; never asset descriptions/addresses (forms contain
+      home addresses); filers' own arithmetic often differs from listed sums -> sums kept in cache for review only;
+      weekly re-check; parsed PDFs cached by filing id in committed pipeline/cache/fds_fl.json)
+   └─ votes: pending Open States check (daily API allowance was used up 2026-12-04)
    └─ pipeline/fetch_events.py → pipeline/cache/events_raw.json (committed nightly) + site/src/data/events.json
       (links events to committees/people by exact ID or exact committee name only; reuses cache if the API fails;
        on code pushes it reuses the cache instead of refetching)
@@ -74,4 +87,4 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
    - Campaign finance: NYS Board of Elections bulk CSV (publicreporting.elections.ny.gov) / data.ny.gov dataset e9ss-239a; filer file Commcand.zip maps filer IDs. Known: CSV totals sometimes differ from the BOE website summaries.
    - Financial disclosures LIVE (2026-12-03): links only. Tested 24 statements: ~all are image scans (~20 pages, no text layer, empty form fields; 2 had poor OCR). So NO figures are extracted (would need OCR of ~55k pages + human checks). 2,959 statements; all 212 linked; 10 name variants/typos fixed by hand (e.g. 'Sempolinski, Joesph', 'Novakhov, Michael' for Misha). State site gaps: Senate 2021-2022 mostly missing, 2023 partial.
    - Money LIVE (2026-12-03): 2026 cycle (2025-2026). Committees count if own-committee type with 2025-26 money AND (BOE official candidate->committee link in pipeline/overrides/ny_committees.csv, copied from publicreporting.elections.ny.gov Candidate search 'Disclosure Reported By' -- needs a real browser, site errors intermittently -- plus PCFB matching-funds payment notices (pcfb.ny.gov PDFs list candidate/office/district/filer ID; pipeline/probe_pcfb.py); or first+last name in committee name). Surname-only rule REMOVED (it attached e.g. 'Judy Kim for Supreme Court' to Ron Kim). Shared party/multi-candidate committees (IDC, DSA For The Many, Get Organized Bk, county GOP...) excluded. Gounardes $432,515.10 matches raw data. Changing overrides forces a refetch on push.
-3. Bills and votes for that state via Open States API (key needed).
+3. Florida (2026-12-04): money 121/155 (verified Arrington $44,100/50 and Alvarez $270,267.70/292 exactly vs DOE); disclosures 151/155 linked, 144 with net worth (4 missing = March 2026 special-election members, first filing due July 2027). Votes: TODO after Open States allowance resets. Open States daily allowance is tight: NY nightly bills+events can use it up; bulk session CSVs need a logged-in Open States account.
