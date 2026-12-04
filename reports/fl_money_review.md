@@ -1,0 +1,164 @@
+# Florida campaign money review (2026-12-04)
+
+Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add|remove],note).
+
+## Not shown (41)
+
+- Alex Andrade (`alex-andrade`): no matching account with contributions in the cycle; accounts seen: none
+- Angie Nixon (`angie-nixon`): no matching account with contributions in the cycle; accounts seen: none
+- Anna Eskamani (`anna-eskamani`): no matching account with contributions in the cycle; accounts seen: none
+- Ashley Gantt (`ashley-gantt`): no matching account with contributions in the cycle; accounts seen: none
+- Barbara Sharief (`barbara-sharief`): more than one matching account; accounts seen: Sharief, Barbara  (DEM)(STS), Sharief, Barbara Muhammad (DEM)(STS)
+- Ben Albritton (`ben-albritton`): no matching account with contributions in the cycle; accounts seen: none
+- Bruce Antone (`bruce-antone`): no matching account with contributions in the cycle; accounts seen: none
+- Chip LaMarca (`chip-lamarca`): no matching account with contributions in the cycle; accounts seen: none
+- Chuck Brannan (`chuck-brannan`): no matching account with contributions in the cycle; accounts seen: Brannan, Chase  (REP)(STR)
+- Danny Burgess (`danny-burgess`): no matching account with contributions in the cycle; accounts seen: none
+- Darryl Rouson (`darryl-rouson`): no matching account with contributions in the cycle; accounts seen: none
+- Dave Smith (`dave-smith`): no matching account with contributions in the cycle; accounts seen: none
+- Dianne Hart-Lowman (`dianne-hart-lowman`): no matching account with contributions in the cycle; accounts seen: none
+- Dotie Joseph (`dotie-joseph`): no matching account with contributions in the cycle; accounts seen: none
+- Ed Hooper (`ed-hooper`): no matching account with contributions in the cycle; accounts seen: none
+- Fentrice Driskell (`fentrice-driskell`): no matching account with contributions in the cycle; accounts seen: none
+- Gallop Franklin (`gallop-franklin`): more than one matching account; accounts seen: Franklin, Gallop P. (DEM)(STR), Franklin, Gallop P (DEM)(STR)
+- Gayle Harrell (`gayle-harrell`): no matching account with contributions in the cycle; accounts seen: none
+- J.J. Grow (`j-j-grow`): no matching account with contributions in the cycle; accounts seen: Grow, J.J.  (REP)(STR)
+- James Buchanan (`james-buchanan`): no matching account with contributions in the cycle; accounts seen: none
+- Jason Pizzo (`jason-pizzo`): no matching account with contributions in the cycle; accounts seen: none
+- Jennifer Kincart Jonsson (`jennifer-kincart-jonsson`): no matching account with contributions in the cycle; accounts seen: none
+- Joe Gruters (`joe-gruters`): no matching account with contributions in the cycle; accounts seen: none
+- Johanna López (`johanna-lopez`): no matching account with contributions in the cycle; accounts seen: none
+- Kathleen Passidomo (`kathleen-passidomo`): no matching account with contributions in the cycle; accounts seen: none
+- Lauren Melo (`lauren-melo`): no matching account with contributions in the cycle; accounts seen: none
+- Lawrence McClure (`lawrence-mcclure`): no matching account with contributions in the cycle; accounts seen: none
+- Lori Berman (`lori-berman`): no matching account with contributions in the cycle; accounts seen: none
+- Meg Weinberger (`meg-weinberger`): no matching account with contributions in the cycle; accounts seen: Weinberger, Megan  (REP)(STR)
+- Michele Rayner (`michele-rayner`): no matching account with contributions in the cycle; accounts seen: none
+- Mike Gottlieb (`mike-gottlieb`): no matching account with contributions in the cycle; accounts seen: none
+- Rita Harris (`rita-harris`): more than one matching account; accounts seen: Harris, Rita  (DEM)(STR), Harris, Jennifer Rita (DEM)(STR)
+- Robbie Brackett (`robbie-brackett`): no matching account with contributions in the cycle; accounts seen: Brackett, Robert  (REP)(STR)
+- Shev Jones (`shev-jones`): no matching account with contributions in the cycle; accounts seen: Jones, Shevrin  (DEM)(STS)
+- Susan Valdés (`susan-valdes`): no matching account with contributions in the cycle; accounts seen: none
+- Toby Overdorf (`toby-overdorf`): no matching account with contributions in the cycle; accounts seen: none
+- Tommy Wright (`tommy-wright`): no matching account with contributions in the cycle; accounts seen: none
+- Tyler Sirois (`tyler-sirois`): no matching account with contributions in the cycle; accounts seen: none
+- Will Robinson (`will-robinson`): no matching account with contributions in the cycle; accounts seen: none
+- Wyman Duggan (`wyman-duggan`): no matching account with contributions in the cycle; accounts seen: none
+- Yvonne Hinson (`yvonne-hinson`): no matching account with contributions in the cycle; accounts seen: none
+
+## Totals (spot-check on the Division of Elections site)
+
+- Adam Anderson: $157,303.86 from 188 contributions; account Anderson, Adam C. (REP)(STR)
+- Adam Botana: $152,603.66 from 142 contributions; account Botana, Adam  (REP)(STR)
+- Alex Rizo: $43,500.00 from 46 contributions; account Rizo, Alex  (REP)(STR)
+- Alexis Calatayud: $1,062,524.13 from 807 contributions; account Calatayud, Alexis Maria (REP)(STS)
+- Allison Tant: $497,261.00 from 1190 contributions; account Tant, Allison  (DEM)(STR)
+- Ana Maria Rodriguez: $555,168.16 from 385 contributions; account Rodriguez, Ana Maria (REP)(STS)
+- Anne Gerwig: $507,416.06 from 272 contributions; account Gerwig, Anne  (REP)(STR)
+- Berny Jacques: $227,845.59 from 387 contributions; account Jacques, Berny  (REP)(STR)
+- Bill Conerly: $283,663.03 from 275 contributions; account Conerly, William "Bill" (REP)(STR)
+- Bill Partington: $159,900.17 from 192 contributions; account Partington, Bill  (REP)(STR)
+- Brad Yeager: $108,528.34 from 120 contributions; account Yeager, Brad  (REP)(STR)
+- Brian Hodgers: $307,711.85 from 689 contributions; account Hodgers, Brian  (REP)(STR)
+- Brian Nathan: $590,277.66 from 1377 contributions; account Nathan, Brian  (DEM)(STS)
+- Carlos Smith: $3,800.00 from 47 contributions; account Smith, Carlos Guillermo (DEM)(STS)
+- Chad Johnson: $250,102.47 from 270 contributions; account Johnson, Chad  (REP)(STR)
+- Chase Tramont: $162,672.65 from 229 contributions; account Tramont, Chase  (REP)(STR)
+- Christine Hunschofsky: $111,070.00 from 189 contributions; account Hunschofsky, Christine  (DEM)(STR)
+- Clay Yarborough: $68,550.00 from 86 contributions; account Yarborough, Clay  (REP)(STS)
+- Colleen Burton: $210,266.78 from 192 contributions; account Burton, Colleen  (REP)(STS)
+- Corey Simon: $46,600.00 from 29 contributions; account Simon, Corey J. (REP)(STS)
+- Dan Daley: $44,250.00 from 61 contributions; account Daley, Dan  (DEM)(STR)
+- Dana Trabulsy: $279,516.74 from 390 contributions; account Trabulsy, Dana  (REP)(STR)
+- Danny Alvarez: $270,267.70 from 292 contributions; account Alvarez, Daniel "Danny" (REP)(STR)
+- Danny Nix: $171,193.39 from 163 contributions; account Nix, Danny  (REP)(STR)
+- Daryl Campbell: $26,000.00 from 28 contributions; account Campbell, Daryl Nevroy (DEM)(STR)
+- David Borrero: $40,500.00 from 41 contributions; account Borrero, David  (REP)(STR)
+- Dean Black: $131,905.97 from 184 contributions; account Black, Dean  (REP)(STR)
+- Debbie Mayfield: $207,768.00 from 253 contributions; account Mayfield, Debbie  (REP)(STS)
+- Debra Tendrich: $149,119.77 from 322 contributions; account Tendrich, Debra  (DEM)(STR)
+- Demi Busatta: $71,250.00 from 58 contributions; account Busatta, Demi  (REP)(STR)
+- Don Gaetz: $46,850.00 from 31 contributions; account Gaetz, Don  (REP)(STS)
+- Doug Bankson: $287,783.28 from 188 contributions; account Bankson, Doug  (REP)(STR)
+- Emily Gregory: $709,624.73 from 7647 contributions; account Gregory, Emily  (DEM)(STR)
+- Erika Booth: $651,870.78 from 496 contributions; account Booth, Erika  (REP)(STR)
+- Erin Grall: $24,770.95 from 14 contributions; account Grall, Erin  (REP)(STS)
+- Fabián Basabe: $240,726.11 from 127 contributions; account Basabe, Fabian  (REP)(STR)
+- Felicia Robinson: $25,533.04 from 62 contributions; account Robinson, Felicia Simone (DEM)(STR)
+- Fiona McFarland: $384,325.89 from 270 contributions; account McFarland, Fiona  (REP)(STR)
+- Griff Griffitts: $45,350.00 from 48 contributions; account Griffitts, Philip Wayne "Griff" (REP)(STR)
+- Hilary Holley: $391,565.20 from 368 contributions; account Holley, Hilary  (REP)(STR)
+- Hillary Cassel: $472,410.72 from 295 contributions; account Cassel, Hillary  (REP)(STR)
+- Ileana Garcia: $410,357.61 from 182 contributions; account Garcia, Ileana  (REP)(STS)
+- Jason Brodeur: $1,017,986.08 from 560 contributions; account Brodeur, Jason  (REP)(STS)
+- Jason Shoaf: $53,630.51 from 39 contributions; account Shoaf, Jason  (REP)(STR)
+- Jay Trumbull: $149,966.78 from 158 contributions; account Trumbull, Jay  (REP)(STS)
+- Jeff Holcomb: $53,180.00 from 83 contributions; account Holcomb, Jeff  (REP)(STR)
+- Jennifer Bradley: $134,419.06 from 121 contributions; account Bradley, Jennifer  (REP)(STS)
+- Jennifer Canady: $189,674.05 from 176 contributions; account Canady, Jennifer  (REP)(STR)
+- Jessica Baker: $160,613.73 from 140 contributions; account Baker, Jessica  (REP)(STR)
+- Jim Boyd: $240,036.78 from 243 contributions; account Boyd, Jim  (REP)(STS)
+- Jim Mooney: $56,800.00 from 45 contributions; account Mooney, James Vernon "Jim" (REP)(STR)
+- John Snyder: $192,701.11 from 239 contributions; account Snyder, John  (REP)(STR)
+- Jon Albert: $158,165.62 from 165 contributions; account Albert, Jonathan  (REP)(STR)
+- Jonathan Martin: $15,100.00 from 18 contributions; account Martin, Jonathan  (REP)(STS)
+- Jose Alvarez: $116,263.50 from 159 contributions; account Alvarez, Jose  (DEM)(STR)
+- Juan Porras: $87,781.91 from 108 contributions; account Porras, Juan Carlos (REP)(STR)
+- Judson Sapp: $132,328.76 from 165 contributions; account Sapp, Judson  (REP)(STR)
+- Karen Gonzalez Pittman: $340,332.91 from 326 contributions; account Gonzalez Pittman, Karen  (REP)(STR)
+- Kaylee Tuck: $195,321.01 from 150 contributions; account Tuck, Kaylee  (REP)(STR)
+- Keith Truenow: $44,750.00 from 49 contributions; account Truenow, Keith  (REP)(STS)
+- Kelly Skidmore: $49,900.00 from 59 contributions; account Skidmore, Kelly  (DEM)(STR)
+- Kevin Chambliss: $124,650.00 from 155 contributions; account Chambliss, Kevin  (DEM)(STR)
+- Kim Berfield: $300,605.91 from 309 contributions; account Berfield, Kimberly "Kim" (REP)(STR)
+- Kim Daniels: $36,040.00 from 96 contributions; account Daniels, Kimberly  (DEM)(STR)
+- Kim Kendall: $161,264.83 from 240 contributions; account Kendall, Kim  (REP)(STR)
+- Kiyan Michael: $12,859.06 from 22 contributions; account Michael, Kiyan Helen (REP)(STR)
+- Kristen Arrington: $44,100.00 from 50 contributions; account Arrington, Kristen Aston (DEM)(STS)
+- LaVon Bracy Davis: $16,350.00 from 19 contributions; account Bracy Davis, LaVon  (DEM)(STS)
+- Leonard Spencer: $169,893.02 from 366 contributions; account Spencer, Leonard  (DEM)(STR)
+- Linda Chaney: $267,336.71 from 230 contributions; account Chaney, Linda  (REP)(STR)
+- Lindsay Cross: $72,781.35 from 300 contributions; account Cross, Lindsay  (DEM)(STR)
+- Lisa Dunkley: $30,858.20 from 25 contributions; account Dunkley, Lisa  (DEM)(STR)
+- Mack Bernard: $54,215.00 from 66 contributions; account Bernard, Mack  (DEM)(STS)
+- Marie Woodson: $36,322.48 from 48 contributions; account Woodson, Marie  (DEM)(STR)
+- Michael Owen: $284,179.64 from 352 contributions; account Owen, Michael  (REP)(STR)
+- Michelle Salzman: $220,303.15 from 339 contributions; account Salzman, Michelle  (REP)(STR)
+- Mike Giallombardo: $55,382.50 from 86 contributions; account Giallombardo, Mike  (REP)(STR)
+- Mike Redondo: $198,539.33 from 180 contributions; account Redondo, Mike  (REP)(STR)
+- Mitch Rosenwald: $74,569.00 from 190 contributions; account Rosenwald, Mitch  (DEM)(STR)
+- Monique Miller: $241,835.32 from 230 contributions; account Miller, Monique  (REP)(STR)
+- Nan Cobb: $166,922.37 from 220 contributions; account Cobb, Nan  (REP)(STR)
+- Nathan Boyles: $283,138.56 from 311 contributions; account Boyles, Nathan  (REP)(STR)
+- Nick DiCeglie: $402,839.09 from 318 contributions; account DiCeglie, Nick  (REP)(STS)
+- Omar Blanco: $270,775.28 from 219 contributions; account Blanco, Omar  (REP)(STR)
+- Patt Maney: $157,959.27 from 191 contributions; account Maney, Patt  (REP)(STR)
+- Paula Stark: $6,715.94 from 62 contributions; account Stark, Paula  (REP)(STR)
+- Peggy Gossett-Seidman: $280,839.51 from 173 contributions; account Gossett-Seidman, Peggy  (REP)(STR)
+- RaShon Young: $113,077.04 from 778 contributions; account Young, RaShon  (DEM)(STR)
+- Rachel Plakon: $332,929.79 from 279 contributions; account Plakon, Rachel  (REP)(STR)
+- Ralph Massullo: $286,780.00 from 404 contributions; account Massullo, Ralph E. (REP)(STS)
+- Randy Maggard: $268,473.56 from 198 contributions; account Maggard, Randy  (REP)(STR)
+- Richard Gentry: $242,088.23 from 268 contributions; account Gentry, Richard  (REP)(STR)
+- Rob Long: $180,035.07 from 869 contributions; account Long, Rob  (DEM)(STR)
+- Robin Bartleman: $157,490.00 from 233 contributions; account Bartleman, Robin  (DEM)(STR)
+- Rosalind Osgood: $64,746.70 from 121 contributions; account Osgood, Rosalind  (DEM)(STS)
+- Ryan Chamberlin: $133,465.91 from 219 contributions; account Chamberlin, Ryan  (REP)(STR)
+- Sam Garrison: $100,186.20 from 156 contributions; account Garrison, Sam  (REP)(STR)
+- Sam Greco: $220,660.52 from 216 contributions; account Greco, Sam  (REP)(STR)
+- Samantha Scott: $264,622.89 from 297 contributions; account Scott, Samantha  (REP)(STR)
+- Shane Abbott: $185,232.31 from 208 contributions; account Abbott, Shane  (REP)(STR)
+- Stan McClain: $40,359.09 from 56 contributions; account McClain, Stan  (REP)(STS)
+- Susan Plasencia: $17,000.00 from 18 contributions; account Plasencia, Susan  (REP)(STR)
+- Tae Edmonds: $125,200.00 from 148 contributions; account Edmonds, Jervonte "Tae" (DEM)(STR)
+- Taylor Yarkosky: $236,595.53 from 270 contributions; account Yarkosky, Taylor  (REP)(STR)
+- Tiffany Esposito: $239,064.67 from 244 contributions; account Esposito, Tiffany  (REP)(STR)
+- Tina Polsky: $13,510.00 from 19 contributions; account Polsky, Tina Scott (DEM)(STS)
+- Tom Fabricio: $60,184.59 from 49 contributions; account Fabricio, Tom  (REP)(STR)
+- Tom Leek: $27,300.00 from 34 contributions; account Leek, Tom  (REP)(STS)
+- Traci Koster: $290,671.98 from 234 contributions; account Koster, Traci  (REP)(STR)
+- Tracie Davis: $20,369.77 from 22 contributions; account Davis, Tracie  (DEM)(STS)
+- Vanessa Oliver: $228,328.88 from 271 contributions; account Oliver, Vanessa  (REP)(STR)
+- Wallace Aristide: $27,800.00 from 43 contributions; account Aristide, Wallace  (DEM)(STR)
+- Webster Barnaby: $134,918.38 from 128 contributions; account Barnaby, Webster  (REP)(STR)
+- Yvette Benarroch: $167,187.44 from 226 contributions; account Benarroch, Yvette  (REP)(STR)

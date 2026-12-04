@@ -5,64 +5,70 @@ Fixes: pipeline/overrides/fl_disclosures.csv (legislator_slug,filer_user_id,acti
 ## Filer accounts matching more than one legislator - not shown (0)
 
 
-## Matched by last name only - check the first name is the same person (0)
+## Matched by last name only - check the first name is the same person (27)
 
+- Alex Rizo (lower 112, `alex-rizo`) = filer "Alejandro Rizo Jr"
+- Angie Nixon (lower 13, `angie-nixon`) = filer "Angela Nixon"
+- Ben Albritton (upper 27, `ben-albritton`) = filer "Benny William Albritton Jr"
+- Brad Yeager (lower 56, `brad-yeager`) = filer "Bradford T Yeager"
+- Chip LaMarca (lower 100, `chip-lamarca`) = filer "Charles LaMarca"
+- Chuck Brannan (lower 10, `chuck-brannan`) = filer "Robert Brannan III"
+- Debra Tendrich (lower 89, `debra-tendrich`) = filer "Deborah K Tendrich"
+- Dianne Hart-Lowman (lower 63, `dianne-hart-lowman`) = filer "Dianne Hart"
+- Don Gaetz (upper 1, `don-gaetz`) = filer "Donald J Gaetz"
+- Griff Griffitts (lower 6, `griff-griffitts`) = filer "Philip W Griffitts Jr"
+- J.J. Grow (lower 23, `j-j-grow`) = filer "Jeffery R Grow"
+- Judson Sapp (lower 20, `judson-sapp`) = filer "Willard J Sapp"
+- Karen Gonzalez Pittman (lower 65, `karen-gonzalez-pittman`) = filer "Karen G Pittman"
+- Mack Bernard (upper 24, `mack-bernard`) = filer "Mackenson Bernard"
+- Meg Weinberger (lower 94, `meg-weinberger`) = filer "Megan G Weinberger"
+- Mitch Rosenwald (lower 98, `mitch-rosenwald`) = filer "Mitchell A Rosenwald"
+- Nan Cobb (lower 26, `nan-cobb`) = filer "Nanette L Cobb"
+- Patt Maney (lower 4, `patt-maney`) = filer "Thomas Maney"
+- Randy Maggard (lower 54, `randy-maggard`) = filer "Randall S. Maggard"
+- Rita Harris (lower 44, `rita-harris`) = filer "Jennifer R Harris"
+- Robbie Brackett (lower 34, `robbie-brackett`) = filer "Robert A Brackett"
+- Shev Jones (upper 34, `shev-jones`) = filer "Shevrin D Jones"
+- Stan McClain (upper 9, `stan-mcclain`) = filer "Stanley E McClain"
+- Tae Edmonds (lower 88, `tae-edmonds`) = filer "Jervonte T Edmonds"
+- Toby Overdorf (lower 85, `toby-overdorf`) = filer "Tobin Rogers Overdorf"
+- Tommy Wright (upper 8, `tommy-wright`) = filer "Tom A. Wright"
+- Yvette Benarroch (lower 81, `yvette-benarroch`) = filer "Gladyvette Benarroch"
 
-## Legislators with no filings linked (31)
+## Legislators with no filings linked (4)
 
-- Alex Rizo (lower 112, `alex-rizo`)
-- Angie Nixon (lower 13, `angie-nixon`)
-- Ben Albritton (upper 27, `ben-albritton`)
-- Brad Yeager (lower 56, `brad-yeager`)
 - Brian Nathan (upper 14, `brian-nathan`)
-- Chip LaMarca (lower 100, `chip-lamarca`)
-- Chuck Brannan (lower 10, `chuck-brannan`)
-- Debra Tendrich (lower 89, `debra-tendrich`)
-- Dianne Hart-Lowman (lower 63, `dianne-hart-lowman`)
-- Don Gaetz (upper 1, `don-gaetz`)
 - Emily Gregory (lower 87, `emily-gregory`)
-- Griff Griffitts (lower 6, `griff-griffitts`)
 - Hilary Holley (lower 51, `hilary-holley`)
-- J.J. Grow (lower 23, `j-j-grow`)
-- Judson Sapp (lower 20, `judson-sapp`)
-- Karen Gonzalez Pittman (lower 65, `karen-gonzalez-pittman`)
-- Mack Bernard (upper 24, `mack-bernard`)
-- Meg Weinberger (lower 94, `meg-weinberger`)
-- Mitch Rosenwald (lower 98, `mitch-rosenwald`)
-- Nan Cobb (lower 26, `nan-cobb`)
-- Patt Maney (lower 4, `patt-maney`)
-- Randy Maggard (lower 54, `randy-maggard`)
-- Rita Harris (lower 44, `rita-harris`)
-- Robbie Brackett (lower 34, `robbie-brackett`)
 - Samantha Scott (lower 52, `samantha-scott`)
-- Shev Jones (upper 34, `shev-jones`)
-- Stan McClain (upper 9, `stan-mcclain`)
-- Tae Edmonds (lower 88, `tae-edmonds`)
-- Toby Overdorf (lower 85, `toby-overdorf`)
-- Tommy Wright (upper 8, `tommy-wright`)
-- Yvette Benarroch (lower 81, `yvette-benarroch`)
 
 ## Net worth as read from the latest e-filed Form 6 (spot-check against the PDF)
 
 - Adam Anderson (lower 57, `adam-anderson`): 2025 net worth $6,414,728.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072228
 - Adam Botana (lower 80, `adam-botana`): 2025 net worth $1,776,318.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1069178
 - Alex Andrade (lower 2, `alex-andrade`): 2025 net worth $1,081,261.49; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1067080
+- Alex Rizo (lower 112, `alex-rizo`): 2025 net worth $1,493,362.91; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1086515
 - Alexis Calatayud (upper 38, `alexis-calatayud`): 2025 net worth $85,000.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1068026
 - Allison Tant (lower 9, `allison-tant`): 2025 net worth $11,554,191.54; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1067596
 - Ana Maria Rodriguez (upper 40, `ana-maria-rodriguez`): 2025 net worth $623,135.56; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1080654
+- Angie Nixon (lower 13, `angie-nixon`): 2023 net worth $12,852.39; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=963615
 - Anna Eskamani (lower 42, `anna-eskamani`): 2025 net worth $161,179.08; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1107146
 - Anne Gerwig (lower 93, `anne-gerwig`): 2026 net worth $4,346,700.25; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1122173
 - Ashley Gantt (lower 109, `ashley-gantt`): no net worth read (9 filings)
 - Barbara Sharief (upper 35, `barbara-sharief`): 2025 net worth $3,459,402.37; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1098800
+- Ben Albritton (upper 27, `ben-albritton`): 2025 net worth $2,417,594.32; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072633
 - Berny Jacques (lower 59, `berny-jacques`): 2025 net worth $63,422.42; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072047
 - Bill Conerly (lower 72, `bill-conerly`): 2025 net worth $3,968,069.42; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072638
 - Bill Partington (lower 28, `bill-partington`): 2025 net worth $136,561.96; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1071528
+- Brad Yeager (lower 56, `brad-yeager`): 2025 net worth $807,537.04; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1081960
 - Brian Hodgers (lower 32, `brian-hodgers`): 2025 net worth $12,757,744.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1069467
 - Bruce Antone (lower 41, `bruce-antone`): 2025 net worth $515,000.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1085037
 - Carlos Smith (upper 17, `carlos-smith`): 2025 net worth $204,120.45; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1101199
 - Chad Johnson (lower 22, `chad-johnson`): 2025 net worth $1,256,365.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1069202
 - Chase Tramont (lower 30, `chase-tramont`): 2025 net worth $191,839.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1067987
+- Chip LaMarca (lower 100, `chip-lamarca`): 2025 net worth $6,198,445.06; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1113296
 - Christine Hunschofsky (lower 95, `christine-hunschofsky`): 2025 net worth $4,597,201.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1066350
+- Chuck Brannan (lower 10, `chuck-brannan`): 2025 net worth $3,256,847.19; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1066521
 - Clay Yarborough (upper 4, `clay-yarborough`): 2025 net worth $91,309.94; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1082963
 - Colleen Burton (upper 12, `colleen-burton`): 2025 net worth $918,458.66; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1078840
 - Corey Simon (upper 3, `corey-simon`): 2025 net worth $1,731,868.24; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1114591
@@ -77,7 +83,10 @@ Fixes: pipeline/overrides/fl_disclosures.csv (legislator_slug,filer_user_id,acti
 - David Borrero (lower 111, `david-borrero`): no net worth read (6 filings)
 - Dean Black (lower 15, `dean-black`): 2025 net worth $4,280,071.45; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072654
 - Debbie Mayfield (upper 19, `debbie-mayfield`): 2025 net worth $5,888,844.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1103077
+- Debra Tendrich (lower 89, `debra-tendrich`): 2025 net worth $103,686.99; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1071521
 - Demi Busatta (lower 114, `demi-busatta`): 2025 net worth $391,779.56; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1085871
+- Dianne Hart-Lowman (lower 63, `dianne-hart-lowman`): 2025 net worth $641,000.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1110593
+- Don Gaetz (upper 1, `don-gaetz`): 2025 net worth $36,409,662.42; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1100262
 - Dotie Joseph (lower 108, `dotie-joseph`): 2025 net worth $1,120,153.21; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1087593
 - Doug Bankson (lower 39, `doug-bankson`): 2025 net worth $1,212,544.86; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1069214
 - Ed Hooper (upper 21, `ed-hooper`): 2025 net worth $2,078,717.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072237
@@ -89,8 +98,10 @@ Fixes: pipeline/overrides/fl_disclosures.csv (legislator_slug,filer_user_id,acti
 - Fiona McFarland (lower 73, `fiona-mcfarland`): 2025 net worth $5,343,540.36; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1079311
 - Gallop Franklin (lower 8, `gallop-franklin`): 2025 net worth $1,591,818.63; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1067473
 - Gayle Harrell (upper 31, `gayle-harrell`): 2025 net worth $6,693,650.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1099083
+- Griff Griffitts (lower 6, `griff-griffitts`): 2025 net worth $559,000.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1105137
 - Hillary Cassel (lower 101, `hillary-cassel`): 2025 net worth $4,049,551.52; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1086365
 - Ileana Garcia (upper 36, `ileana-garcia`): 2025 net worth $475,208.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072422
+- J.J. Grow (lower 23, `j-j-grow`): 2025 net worth $22,410,532.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072780
 - James Buchanan (lower 74, `james-buchanan`): 2025 net worth $2,364,786.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1066110
 - Jason Brodeur (upper 10, `jason-brodeur`): 2025 net worth $890,401.33; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1066680
 - Jason Pizzo (upper 37, `jason-pizzo`): 2025 net worth $52,137,058.43; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1117862
@@ -110,6 +121,8 @@ Fixes: pipeline/overrides/fl_disclosures.csv (legislator_slug,filer_user_id,acti
 - Jonathan Martin (upper 33, `jonathan-martin`): 2025 net worth $1,548,466.70; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1107204
 - Jose Alvarez (lower 46, `jose-alvarez`): 2025 net worth $458,895.42; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1075024
 - Juan Porras (lower 119, `juan-porras`): 2025 net worth $296,456.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1077493
+- Judson Sapp (lower 20, `judson-sapp`): 2025 net worth $22,955,343.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1069247
+- Karen Gonzalez Pittman (lower 65, `karen-gonzalez-pittman`): 2025 net worth $1,615,446.79; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1085781
 - Kathleen Passidomo (upper 28, `kathleen-passidomo`): 2026 net worth $24,848,116.90; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1121769
 - Kaylee Tuck (lower 83, `kaylee-tuck`): 2025 net worth $244,210.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1083365
 - Keith Truenow (upper 13, `keith-truenow`): 2025 net worth $8,362,699.36; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1094856
@@ -128,37 +141,50 @@ Fixes: pipeline/overrides/fl_disclosures.csv (legislator_slug,filer_user_id,acti
 - Lindsay Cross (lower 60, `lindsay-cross`): 2025 net worth $1,281,200.38; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1098052
 - Lisa Dunkley (lower 97, `lisa-dunkley`): 2025 net worth $60,500.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1085698
 - Lori Berman (upper 26, `lori-berman`): 2025 net worth $6,665,240.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1097696
+- Mack Bernard (upper 24, `mack-bernard`): 2025 net worth $950,475.28; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1060300
 - Marie Woodson (lower 105, `marie-woodson`): 2025 net worth $1,073,667.60; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072400
+- Meg Weinberger (lower 94, `meg-weinberger`): 2025 net worth $43,049,177.71; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1068594
 - Michael Owen (lower 70, `michael-owen`): 2025 net worth $827,313.45; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1068761
 - Michele Rayner (lower 62, `michele-rayner`): 2025 net worth $115,261.50; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1080089
 - Michelle Salzman (lower 1, `michelle-salzman`): 2025 net worth $508,548.13; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1083573
 - Mike Giallombardo (lower 79, `mike-giallombardo`): 2025 net worth $3,183,642.84; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1079471
 - Mike Gottlieb (lower 102, `mike-gottlieb`): 2025 net worth $4,528,000.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1068233
 - Mike Redondo (lower 118, `mike-redondo`): 2025 net worth $3,684,364.37; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1084514
+- Mitch Rosenwald (lower 98, `mitch-rosenwald`): 2025 net worth $1,133,000.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1069041
 - Monique Miller (lower 33, `monique-miller`): 2025 net worth $1,889,723.09; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1068745
+- Nan Cobb (lower 26, `nan-cobb`): 2025 net worth $633,090.38; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1076639
 - Nathan Boyles (lower 3, `nathan-boyles`): 2025 net worth $29,839,971.87; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1058534
 - Nick DiCeglie (upper 18, `nick-diceglie`): 2025 net worth $4,956,671.90; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1068020
 - Omar Blanco (lower 115, `omar-blanco`): 2025 net worth $1,635,678.02; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1084441
+- Patt Maney (lower 4, `patt-maney`): 2025 net worth $2,482,389.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1067888
 - Paula Stark (lower 47, `paula-stark`): 2025 net worth $497,900.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1088689
 - Peggy Gossett-Seidman (lower 91, `peggy-gossett-seidman`): 2025 net worth $28,306,366.34; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1086641
 - RaShon Young (lower 40, `rashon-young`): no net worth read (7 filings)
 - Rachel Plakon (lower 36, `rachel-plakon`): 2025 net worth $4,093,097.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1083535
 - Ralph Massullo (upper 11, `ralph-massullo`): 2025 net worth $152,243,420.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1092203
+- Randy Maggard (lower 54, `randy-maggard`): 2025 net worth $5,440,736.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1067570
 - Richard Gentry (lower 27, `richard-gentry`): 2025 net worth $4,540,239.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1071796
+- Rita Harris (lower 44, `rita-harris`): 2025 net worth $42,259.69; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1065899
 - Rob Long (lower 90, `rob-long`): 2025 net worth $390,000.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1071895
+- Robbie Brackett (lower 34, `robbie-brackett`): 2025 net worth $16,681,608.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072596
 - Robin Bartleman (lower 103, `robin-bartleman`): 2025 net worth $1,995,117.64; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1063460
 - Rosalind Osgood (upper 32, `rosalind-osgood`): 2025 net worth $782,022.37; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1075302
 - Ryan Chamberlin (lower 24, `ryan-chamberlin`): 2025 net worth $1,820,500.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1084346
 - Sam Garrison (lower 11, `sam-garrison`): 2025 net worth $1,061,238.09; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1084315
 - Sam Greco (lower 19, `sam-greco`): 2025 net worth $794,844.98; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1082799
 - Shane Abbott (lower 5, `shane-abbott`): 2025 net worth $7,258,617.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1069380
+- Shev Jones (upper 34, `shev-jones`): 2025 net worth $103,800.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1117744
+- Stan McClain (upper 9, `stan-mcclain`): 2025 net worth $730,000.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1083414
 - Susan Plasencia (lower 37, `susan-plasencia`): 2025 net worth $437,939.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1071757
 - Susan Valdés (lower 64, `susan-valdes`): 2025 net worth $143,500.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1109983
+- Tae Edmonds (lower 88, `tae-edmonds`): no net worth read (5 filings)
 - Taylor Yarkosky (lower 25, `taylor-yarkosky`): 2025 net worth $6,610,000.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1086635
 - Tiffany Esposito (lower 77, `tiffany-esposito`): 2025 net worth $1,474,943.26; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1066287
 - Tina Polsky (upper 30, `tina-polsky`): 2025 net worth $475,000.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1105493
+- Toby Overdorf (lower 85, `toby-overdorf`): 2025 net worth $2,507,846.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1110037
 - Tom Fabricio (lower 110, `tom-fabricio`): 2025 net worth $847,787.42; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1082501
 - Tom Leek (upper 7, `tom-leek`): 2025 net worth $21,132,966.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1092193
+- Tommy Wright (upper 8, `tommy-wright`): 2025 net worth $43,790,039.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1117301
 - Traci Koster (lower 66, `traci-koster`): 2025 net worth $722,008.24; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1067692
 - Tracie Davis (upper 5, `tracie-davis`): 2025 net worth $249,520.21; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1118019
 - Tyler Sirois (lower 31, `tyler-sirois`): 2025 net worth $723,404.51; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1067423
@@ -167,4 +193,5 @@ Fixes: pipeline/overrides/fl_disclosures.csv (legislator_slug,filer_user_id,acti
 - Webster Barnaby (lower 29, `webster-barnaby`): 2025 net worth $455,377.02; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1075375
 - Will Robinson (lower 71, `will-robinson`): 2025 net worth $15,279,789.83; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1095230
 - Wyman Duggan (lower 12, `wyman-duggan`): 2025 net worth $4,143,336.95; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1071592
+- Yvette Benarroch (lower 81, `yvette-benarroch`): 2025 net worth $3,100,129.47; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1072354
 - Yvonne Hinson (lower 21, `yvonne-hinson`): 2025 net worth $552,788.32; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1112779
