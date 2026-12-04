@@ -2,13 +2,12 @@
 
 Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add|remove],note).
 
-## Not shown (41)
+## Not shown (34)
 
 - Alex Andrade (`alex-andrade`): no matching account with contributions in the cycle; accounts seen: none
 - Angie Nixon (`angie-nixon`): no matching account with contributions in the cycle; accounts seen: none
 - Anna Eskamani (`anna-eskamani`): no matching account with contributions in the cycle; accounts seen: none
 - Ashley Gantt (`ashley-gantt`): no matching account with contributions in the cycle; accounts seen: none
-- Barbara Sharief (`barbara-sharief`): more than one matching account; accounts seen: Sharief, Barbara  (DEM)(STS), Sharief, Barbara Muhammad (DEM)(STS)
 - Ben Albritton (`ben-albritton`): no matching account with contributions in the cycle; accounts seen: none
 - Bruce Antone (`bruce-antone`): no matching account with contributions in the cycle; accounts seen: none
 - Chip LaMarca (`chip-lamarca`): no matching account with contributions in the cycle; accounts seen: none
@@ -20,24 +19,18 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Dotie Joseph (`dotie-joseph`): no matching account with contributions in the cycle; accounts seen: none
 - Ed Hooper (`ed-hooper`): no matching account with contributions in the cycle; accounts seen: none
 - Fentrice Driskell (`fentrice-driskell`): no matching account with contributions in the cycle; accounts seen: none
-- Gallop Franklin (`gallop-franklin`): more than one matching account; accounts seen: Franklin, Gallop P. (DEM)(STR), Franklin, Gallop P (DEM)(STR)
 - Gayle Harrell (`gayle-harrell`): no matching account with contributions in the cycle; accounts seen: none
 - J.J. Grow (`j-j-grow`): no matching account with contributions in the cycle; accounts seen: Grow, J.J.  (REP)(STR)
 - James Buchanan (`james-buchanan`): no matching account with contributions in the cycle; accounts seen: none
 - Jason Pizzo (`jason-pizzo`): no matching account with contributions in the cycle; accounts seen: none
 - Jennifer Kincart Jonsson (`jennifer-kincart-jonsson`): no matching account with contributions in the cycle; accounts seen: none
 - Joe Gruters (`joe-gruters`): no matching account with contributions in the cycle; accounts seen: none
-- Johanna López (`johanna-lopez`): no matching account with contributions in the cycle; accounts seen: none
 - Kathleen Passidomo (`kathleen-passidomo`): no matching account with contributions in the cycle; accounts seen: none
 - Lauren Melo (`lauren-melo`): no matching account with contributions in the cycle; accounts seen: none
 - Lawrence McClure (`lawrence-mcclure`): no matching account with contributions in the cycle; accounts seen: none
 - Lori Berman (`lori-berman`): no matching account with contributions in the cycle; accounts seen: none
-- Meg Weinberger (`meg-weinberger`): no matching account with contributions in the cycle; accounts seen: Weinberger, Megan  (REP)(STR)
 - Michele Rayner (`michele-rayner`): no matching account with contributions in the cycle; accounts seen: none
 - Mike Gottlieb (`mike-gottlieb`): no matching account with contributions in the cycle; accounts seen: none
-- Rita Harris (`rita-harris`): more than one matching account; accounts seen: Harris, Rita  (DEM)(STR), Harris, Jennifer Rita (DEM)(STR)
-- Robbie Brackett (`robbie-brackett`): no matching account with contributions in the cycle; accounts seen: Brackett, Robert  (REP)(STR)
-- Shev Jones (`shev-jones`): no matching account with contributions in the cycle; accounts seen: Jones, Shevrin  (DEM)(STS)
 - Susan Valdés (`susan-valdes`): no matching account with contributions in the cycle; accounts seen: none
 - Toby Overdorf (`toby-overdorf`): no matching account with contributions in the cycle; accounts seen: none
 - Tommy Wright (`tommy-wright`): no matching account with contributions in the cycle; accounts seen: none
@@ -55,6 +48,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Allison Tant: $497,261.00 from 1190 contributions; account Tant, Allison  (DEM)(STR)
 - Ana Maria Rodriguez: $555,168.16 from 385 contributions; account Rodriguez, Ana Maria (REP)(STS)
 - Anne Gerwig: $507,416.06 from 272 contributions; account Gerwig, Anne  (REP)(STR)
+- Barbara Sharief: $24,055.00 from 44 contributions; account Sharief, Barbara  (DEM)(STS) / Sharief, Barbara Muhammad (DEM)(STS)
 - Berny Jacques: $227,845.59 from 387 contributions; account Jacques, Berny  (REP)(STR)
 - Bill Conerly: $283,663.03 from 275 contributions; account Conerly, William "Bill" (REP)(STR)
 - Bill Partington: $159,900.17 from 192 contributions; account Partington, Bill  (REP)(STR)
@@ -86,6 +80,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Fabián Basabe: $240,726.11 from 127 contributions; account Basabe, Fabian  (REP)(STR)
 - Felicia Robinson: $25,533.04 from 62 contributions; account Robinson, Felicia Simone (DEM)(STR)
 - Fiona McFarland: $384,325.89 from 270 contributions; account McFarland, Fiona  (REP)(STR)
+- Gallop Franklin: $100,145.00 from 129 contributions; account Franklin, Gallop P (DEM)(STR) / Franklin, Gallop P. (DEM)(STR)
 - Griff Griffitts: $45,350.00 from 48 contributions; account Griffitts, Philip Wayne "Griff" (REP)(STR)
 - Hilary Holley: $391,565.20 from 368 contributions; account Holley, Hilary  (REP)(STR)
 - Hillary Cassel: $472,410.72 from 295 contributions; account Cassel, Hillary  (REP)(STR)
@@ -99,6 +94,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Jessica Baker: $160,613.73 from 140 contributions; account Baker, Jessica  (REP)(STR)
 - Jim Boyd: $240,036.78 from 243 contributions; account Boyd, Jim  (REP)(STS)
 - Jim Mooney: $56,800.00 from 45 contributions; account Mooney, James Vernon "Jim" (REP)(STR)
+- Johanna López: $16,664.15 from 28 contributions; account Lopez, Johanna  (DEM)(STR)
 - John Snyder: $192,701.11 from 239 contributions; account Snyder, John  (REP)(STR)
 - Jon Albert: $158,165.62 from 165 contributions; account Albert, Jonathan  (REP)(STR)
 - Jonathan Martin: $15,100.00 from 18 contributions; account Martin, Jonathan  (REP)(STS)
@@ -122,6 +118,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Lisa Dunkley: $30,858.20 from 25 contributions; account Dunkley, Lisa  (DEM)(STR)
 - Mack Bernard: $54,215.00 from 66 contributions; account Bernard, Mack  (DEM)(STS)
 - Marie Woodson: $36,322.48 from 48 contributions; account Woodson, Marie  (DEM)(STR)
+- Meg Weinberger: $619,458.29 from 508 contributions; account Weinberger, Megan  (REP)(STR)
 - Michael Owen: $284,179.64 from 352 contributions; account Owen, Michael  (REP)(STR)
 - Michelle Salzman: $220,303.15 from 339 contributions; account Salzman, Michelle  (REP)(STR)
 - Mike Giallombardo: $55,382.50 from 86 contributions; account Giallombardo, Mike  (REP)(STR)
@@ -140,7 +137,9 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Ralph Massullo: $286,780.00 from 404 contributions; account Massullo, Ralph E. (REP)(STS)
 - Randy Maggard: $268,473.56 from 198 contributions; account Maggard, Randy  (REP)(STR)
 - Richard Gentry: $242,088.23 from 268 contributions; account Gentry, Richard  (REP)(STR)
+- Rita Harris: $79,030.00 from 273 contributions; account Harris, Jennifer Rita (DEM)(STR) / Harris, Rita  (DEM)(STR)
 - Rob Long: $180,035.07 from 869 contributions; account Long, Rob  (DEM)(STR)
+- Robbie Brackett: $121,763.73 from 160 contributions; account Brackett, Robert  (REP)(STR)
 - Robin Bartleman: $157,490.00 from 233 contributions; account Bartleman, Robin  (DEM)(STR)
 - Rosalind Osgood: $64,746.70 from 121 contributions; account Osgood, Rosalind  (DEM)(STS)
 - Ryan Chamberlin: $133,465.91 from 219 contributions; account Chamberlin, Ryan  (REP)(STR)
@@ -148,6 +147,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Sam Greco: $220,660.52 from 216 contributions; account Greco, Sam  (REP)(STR)
 - Samantha Scott: $264,622.89 from 297 contributions; account Scott, Samantha  (REP)(STR)
 - Shane Abbott: $185,232.31 from 208 contributions; account Abbott, Shane  (REP)(STR)
+- Shev Jones: $8,383.25 from 28 contributions; account Jones, Shevrin  (DEM)(STS)
 - Stan McClain: $40,359.09 from 56 contributions; account McClain, Stan  (REP)(STS)
 - Susan Plasencia: $17,000.00 from 18 contributions; account Plasencia, Susan  (REP)(STR)
 - Tae Edmonds: $125,200.00 from 148 contributions; account Edmonds, Jervonte "Tae" (DEM)(STR)
