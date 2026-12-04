@@ -31,6 +31,7 @@ import re
 import sqlite3
 import sys
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 from collections import defaultdict
@@ -166,26 +167,53 @@ def aggregate(rows):
             "in_state_pct": round(100 * instate / known_state, 1) if known_state else None, "top_orgs": top}
 
 
+def plain(s):
+    return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+
+
+def legal_first_names(legislators):
+    """First/middle names each legislator files under with the Commission on Ethics
+    (member list saved in pipeline/cache/fds_fl.json), e.g. Shev Jones -> Shevrin.
+    Uses the same matching as the disclosures page, so it is an official record of the same person."""
+    path = os.path.join(ROOT, "pipeline", "cache", "fds_fl.json")
+    out = defaultdict(set)
+    if not os.path.exists(path):
+        return out
+    from fetch_disclosures_fl import match
+    roster = json.load(open(path)).get("roster") or {}
+    by_leg, _ = match(legislators, roster)
+    for lid, uids in by_leg.items():
+        for uid in uids:
+            m = roster.get(str(uid)) or {}
+            out[lid] |= {w for w in words(plain(m.get("first", "") + " " + m.get("middle", ""))) if len(w) > 1}  # no initials
+    return out
+
+
 def fetch(legislators):
     date_from = f"01/01/{CYCLE['years'][0]}"
     date_to = f"12/31/{CYCLE['years'][-1]}"
     adds, removes = load_overrides()
+    legal = legal_first_names(legislators)
     people, review = {}, []
     for leg in legislators:
         fam = leg["family_name"] or leg["name"].split()[-1]
-        search = re.split(r"[\s\-]+", fam.strip())[0]
+        search = re.split(r"[\s\-]+", plain(fam).strip())[0]
         rows = query(search, OFFICE[leg["chamber"]], leg["district"], date_from, date_to)
         labels = defaultdict(list)
         for r in rows:
             labels[(r.get("Candidate/Committee") or "").strip()].append(r)
-        fam_w = words(fam)
-        fn = first_names(leg["given_name"] or leg["name"])
-        good = [lab for lab in labels if fam_w <= label_name(lab)[0] and fn & label_name(lab)[1]]
+        fam_w = words(plain(fam))
+        fn = first_names(plain(leg["given_name"] or leg["name"])) | legal.get(leg["id"], set())
+        good = [lab for lab in labels if fam_w <= label_name(plain(lab))[0] and fn & label_name(plain(lab))[1]]
         good = [lab for lab in good if lab not in removes.get(leg["slug"], set())]
         good += [lab for lab in adds.get(leg["slug"], set()) if lab in labels and lab not in good]
-        if len(good) == 1:
-            agg = aggregate(labels[good[0]])
-            agg["accounts"] = [{"name": good[0], "office": OFFICE[leg["chamber"]], "district": leg["district"]}]
+        # The same account sometimes appears under two spellings ("Franklin, Gallop P." / "Franklin,
+        # Gallop P"). They are combined only when every matching label has the same party and office.
+        tails = {re.search(r"(\([A-Z]+\)\([A-Z]+\))\s*$", lab).group(1) if re.search(r"(\([A-Z]+\)\([A-Z]+\))\s*$", lab) else lab for lab in good}
+        if good and (len(good) == 1 or len(tails) == 1):
+            rows_all = [r for lab in good for r in labels[lab]]
+            agg = aggregate(rows_all)
+            agg["accounts"] = [{"name": " / ".join(sorted(good)), "office": OFFICE[leg["chamber"]], "district": leg["district"]}]
             people[leg["id"]] = agg
         elif len(good) > 1:
             review.append({"slug": leg["slug"], "name": leg["name"], "why": "more than one matching account", "labels": good})

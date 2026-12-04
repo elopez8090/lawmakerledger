@@ -21,7 +21,7 @@ const ABOUT = {
     accountWord: 'account',
     bandsTitle: 'Size of gifts not from named organizations',
     bandsNote: "Florida's data doesn't mark whether a contributor is a person or an organization, so these are all gifts from contributors we don't name.",
-    noMatch: "We couldn't match a single Florida campaign account with contributions in this cycle to NAME, so no totals are shown rather than a guess.",
+    noMatch: "We didn't find contributions in 2025–2026 to a campaign account for NAME's current seat in the Division of Elections database, so no totals are shown. Legislators who aren't seeking this seat again often have none. If we've missed an account, please let us know.",
     note: 'Counts contributions to the candidate account for this seat only. Political committees a legislator may lead are not included, because state records do not link them to the candidate. Loans are not counted as contributions.',
   },
 };
