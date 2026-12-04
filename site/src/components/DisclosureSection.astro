@@ -42,7 +42,7 @@ const nw = years
         <div class="nw-row">
           {nw.map(({ y, it }) => (
             <a class="nw-cell" href={it.url} rel="nofollow noopener">
-              <span class="nw-year">Dec. 31, {y}</span>
+              <span class="nw-year">{it.net_worth_date ? it.net_worth_date.replace(/^(\w{3})\w*/, '$1.').replace('May.', 'May') : y}</span>
               <span class="nw-val">{exact(it.net_worth)}</span>
             </a>
           ))}

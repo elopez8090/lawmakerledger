@@ -4,6 +4,8 @@ import SectionTitle from './SectionTitle.astro';
 import { usd, GROUP_COLOR } from '../lib/money.js';
 const { m, person, stateName } = Astro.props;   // m = moneyFor(...)
 const d = m.data;
+const a = m.about;
+const accounts = d ? (d.committees || d.accounts || []) : [];
 const maxBand = d ? Math.max(1, ...d.bands.map((b) => b.amt)) : 1;
 const updated = m.fetchedAt ? new Date(m.fetchedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }) : '';
 ---
@@ -11,20 +13,24 @@ const updated = m.fetchedAt ? new Date(m.fetchedAt).toLocaleDateString('en-US', 
 {!d ? (
   <div class="notice">
     <strong>No campaign committee linked yet</strong>
-    We haven't confirmed which campaign committee belongs to {person.name}, so no totals are shown rather than a guess.
-    Committee names don't always include the candidate's name; we review these by hand.
+    {a.noMatch.replace('NAME', person.name)}
   </div>
 ) : (
   <>
     <p class="muted" style="margin-top:-6px">
-      Contributions to {person.name}'s campaign {d.committees.length > 1 ? 'committees' : 'committee'} in the {m.cycle.label}{' '}
-      ({m.cycle.years.join('–')}), from {stateName} Board of Elections filings. Individual donors are not named on this site.
+      Contributions to {person.name}'s campaign {accounts.length > 1 ? a.accountWord + 's' : a.accountWord} in the {m.cycle.label}{' '}
+      ({m.cycle.years.join('–')}), from {stateName} {a.agency} filings. Individual donors are not named on this site.
+      {a.note && <> {a.note}</>}
     </p>
     <div class="stats">
       <div class="stat"><div class="k">Raised</div><div class="v num">{usd(d.total)}</div></div>
       <div class="stat"><div class="k">Contributions</div><div class="v num">{d.count.toLocaleString('en-US')}</div></div>
-      <div class="stat"><div class="k">From New York donors</div><div class="v num">{d.in_state_pct == null ? '—' : `${d.in_state_pct}%`}</div></div>
-      <div class="stat"><div class="k">{d.public_funds > 0 ? 'Public matching funds' : 'Spent'}</div><div class="v num">{usd(d.public_funds > 0 ? d.public_funds : d.spent)}</div></div>
+      <div class="stat"><div class="k">From {stateName} donors</div><div class="v num">{d.in_state_pct == null ? '—' : `${d.in_state_pct}%`}</div></div>
+      {d.public_funds > 0 || d.spent != null ? (
+        <div class="stat"><div class="k">{d.public_funds > 0 ? 'Public matching funds' : 'Spent'}</div><div class="v num">{usd(d.public_funds > 0 ? d.public_funds : d.spent)}</div></div>
+      ) : (
+        <div class="stat"><div class="k">Average gift</div><div class="v num">{usd(d.count ? d.total / d.count : null)}</div></div>
+      )}
     </div>
 
     <div class="grid two" style="margin-top:18px">
@@ -40,8 +46,8 @@ const updated = m.fetchedAt ? new Date(m.fetchedAt).toLocaleDateString('en-US', 
         </ul>
       </div>
       <div class="card">
-        <h3>Size of individual gifts</h3>
-        <p class="small muted" style="margin:0 0 10px">Itemized contributions from individuals, by amount of each gift.</p>
+        <h3>{a.bandsTitle}</h3>
+        <p class="small muted" style="margin:0 0 10px">{a.bandsNote}</p>
         <ul class="bands">
           {d.bands.map((b) => (
             <li><span>{b.label}</span><span class="band-bar"><i style={`width:${(100 * b.amt) / maxBand}%`}></i></span><span class="num">{usd(b.amt)}</span></li>
@@ -66,9 +72,9 @@ const updated = m.fetchedAt ? new Date(m.fetchedAt).toLocaleDateString('en-US', 
     )}
 
     <p class="small" style="margin-top:14px">
-      <strong>Committees counted:</strong>{' '}
-      {d.committees.map((c, i) => <>{i > 0 && '; '}{c.name} <span class="muted">(Board of Elections filer ID {c.id})</span></>)}.
-      Look them up on the <a href="https://publicreporting.elections.ny.gov/" rel="nofollow noopener">Board of Elections public reporting site</a>.
+      <strong>{accounts.length > 1 ? 'Accounts' : 'Account'} counted:</strong>{' '}
+      {accounts.map((c, i) => <>{i > 0 && '; '}{c.name}{c.id && <span class="muted"> ({a.agency} filer ID {c.id})</span>}{c.district && <span class="muted"> (District {c.district})</span>}</>)}.
+      Look {accounts.length > 1 ? 'them' : 'it'} up on the <a href={a.sourceUrl} rel="nofollow noopener">{a.sourceName}</a>.
       Data updated {updated}. <a href="/methodology/#money">How we count</a> · <a href="/corrections/">Report a mistake</a>
     </p>
   </>

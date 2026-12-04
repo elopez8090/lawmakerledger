@@ -30,7 +30,8 @@ import { updatedLabel } from '../lib/data.js';
 
     <h2 id="money">Campaign money</h2>
     <p><strong>Our donor policy:</strong> LawmakerLedger never names individual donors and never shows anyone's address or employer. We publish totals and patterns, and we name organizations (PACs, unions, companies and associations) exactly as campaigns reported them. Anyone who wants the full detail can look up the official filings, which we link to.</p>
-    <p>For New York, figures come from the State Board of Elections' campaign finance filings, published daily on <a href="https://data.ny.gov/d/e9ss-239a">data.ny.gov</a>.</p>
+    <h3>New York</h3>
+    <p>Figures come from the State Board of Elections' campaign finance filings, published daily on <a href="https://data.ny.gov/d/e9ss-239a">data.ny.gov</a>.</p>
     <ul>
       <li><strong>Which committees count:</strong> only a candidate's own campaign committees that received money in the cycle, and only when an official record ties the committee to the legislator: the Board of Elections' own list of committees reporting for that candidate, or a Public Campaign Finance Board payment notice naming the candidate and committee. A committee whose name includes the legislator's first and last name also counts unless it matches more than one legislator. Shared party and multi-candidate committees are never counted toward one person. When nothing ties a committee to a legislator, we show no totals rather than a guess. Each profile lists the committees counted, with their official filer IDs.</li>
       <li><strong>Raised:</strong> money and in-kind contributions received in the election cycle (Schedules A–D). Transfers between a candidate's own committees, loans and public matching funds are not counted as contributions; matching funds are shown separately.</li>
@@ -38,13 +39,28 @@ import { updatedLabel } from '../lib/data.js';
       <li><strong>From New York donors:</strong> the share of itemized contributions whose reported address is in New York.</li>
       <li><strong>Size of gifts:</strong> itemized contributions from individuals, grouped by the size of each gift.</li>
     </ul>
+    <h3>Florida</h3>
+    <p>Figures come from the <a href="https://dos.elections.myflorida.com/campaign-finance/contributions/">Florida Division of Elections campaign finance database</a>.</p>
+    <ul>
+      <li><strong>Which account counts:</strong> contributions dated 2025–2026 to the legislator's own candidate account for the seat they hold now (State Senator or State Representative, same district), when the account name has their last and first name and only one account matches. Political committees a legislator may lead are not counted, because state records don't link them to the candidate.</li>
+      <li><strong>Raised:</strong> money and in-kind contributions. Loans are not counted.</li>
+      <li><strong>Who we name:</strong> Florida's records don't say whether a contributor is a person or an organization. We name a contributor only when the filed name clearly marks an organization (for example Inc., LLC, Corporation, PAC, Association or Union, or a contributor the campaign listed as a political organization or labor union). Everyone else is counted only in totals. Firms that carry a person's name, such as "Jane Doe, P.A.", are not named.</li>
+      <li><strong>Where the money came from:</strong> named organizations grouped as businesses, political committees and parties, unions, and associations, based on words in their filed names; all other contributors are shown as one group.</li>
+    </ul>
 
     <h2 id="disclosures">Financial disclosures</h2>
+    <h3>New York</h3>
     <p>New York legislators file an Annual Statement of Financial Disclosure each May covering the previous calendar year: outside jobs and income sources, businesses, investments, real estate and debts. The state's Commission on Ethics and Lobbying in Government posts them for 2012 onward.</p>
     <ul>
       <li><strong>What we show:</strong> a link to each official statement, by year. Most statements are scanned paper forms, so we don't copy figures out of them; reading a scan by machine could introduce errors.</li>
       <li><strong>How we match statements to legislators:</strong> the name on the posted statement must contain the legislator's full last name and their first name (or a common short form, like Ed for Edward). A statement that could belong to more than one current legislator isn't shown until a person checks it.</li>
       <li><strong>Gaps:</strong> some years are incomplete on the state's website (for example, few 2021-2023 Senate statements are posted). New members file their first statement the May after they take office.</li>
+    </ul>
+    <h3>Florida</h3>
+    <p>Florida legislators file a Full and Public Disclosure of Financial Interests (Form 6) by July 1 each year, covering the previous calendar year. The <a href="https://disclosure.floridaethics.gov/PublicSearch/Filings">Florida Commission on Ethics</a> posts them; forms have been filed electronically since the 2022 form year.</p>
+    <ul>
+      <li><strong>What we show:</strong> a link to each filing, and the net worth exactly as the legislator stated it on each electronically filed Form 6 ("My Net Worth as of December 31 … was $…"). We don't add up assets or debts ourselves, and we never show asset descriptions, creditors or addresses; open the filing for the full detail.</li>
+      <li><strong>How we match filings to legislators:</strong> the Commission lists each member under the Senate or House of Representatives as an elected constitutional officer. A filer is matched when their last name contains the legislator's full last name and their first or middle names contain the legislator's first name (or a common short form), in the same chamber, and only one legislator matches.</li>
     </ul>
 
     <h2>How we check the data</h2>

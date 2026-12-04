@@ -5,6 +5,9 @@ Fixes: pipeline/overrides/fl_disclosures.csv (legislator_slug,filer_user_id,acti
 ## Filer accounts matching more than one legislator - not shown (0)
 
 
+## Matched by last name only - check the first name is the same person (0)
+
+
 ## Legislators with no filings linked (31)
 
 - Alex Rizo (lower 112, `alex-rizo`)

@@ -68,6 +68,10 @@ jobs:
         # Statements are filed once a year, so the site is re-checked weekly; otherwise the saved list is reused.
         run: cd pipeline && python fetch_disclosures.py ${{ github.event_name == 'push' && '--no-fetch' || '' }}
 
+      - name: Get campaign money totals (Florida)
+        # Florida Division of Elections public database. Totals only: individual donors are never named.
+        run: cd pipeline && python fetch_money_fl.py ${{ github.event_name == 'push' && '--no-fetch' || '' }}
+
       - name: Get financial disclosures (Florida)
         # Re-checked weekly; each filing's PDF is read once and remembered in pipeline/cache/fds_fl.json.
         run: cd pipeline && python fetch_disclosures_fl.py ${{ github.event_name == 'push' && '--no-fetch' || '' }}
@@ -111,4 +115,5 @@ jobs:
           [ -f reports/ny_committee_review.md ] && git add reports/ny_committee_review.md
           [ -f pipeline/cache/fds_ny.json ] && git add pipeline/cache/fds_ny.json reports/ny_disclosures_review.md
           [ -f pipeline/cache/fds_fl.json ] && git add pipeline/cache/fds_fl.json reports/fl_disclosures_review.md
+          [ -f pipeline/cache/money_fl.json ] && git add pipeline/cache/money_fl.json reports/fl_money_review.md
           git diff --cached --quiet || (git commit -m "Nightly data snapshot" && git pull --rebase && git push)

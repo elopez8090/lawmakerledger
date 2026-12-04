@@ -220,11 +220,21 @@ def fetch(cache, legislators):
                 except Exception as e:  # noqa
                     print(f"  could not read filing {key}: {e}", flush=True)
                 time.sleep(0.6)
+                if len(parsed) % 50 == 0:            # save progress: each PDF is read only once
+                    cache["parsed"] = parsed
+                    os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+                    json.dump(cache, open(CACHE, "w"), separators=(",", ":"))
     return {"fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "roster": roster,
-            "filings": filings, "parsed": parsed, "review": review}
+            "filings": filings, "parsed": parsed, "review": review,
+            "surname_only": getattr(match, "surname_only", {})}
 
 
 def match(legislators, roster):
+    """Rule A: last name + first name/nickname, same chamber, one legislator.
+    Rule B (closed member list, so safe): if rule A finds nothing for a legislator, accept the one
+    member account in the same chamber whose last name matches theirs (all words of the shorter
+    name contained in the longer), when exactly one such account exists and no other legislator
+    claims it. Rule B matches are listed in the review report ("matched by last name only")."""
     claims = defaultdict(set)
     for uid, m in roster.items():
         last_w = words(m["last"])
@@ -235,6 +245,19 @@ def match(legislators, roster):
             fam = words(leg["family_name"] or leg["name"].split()[-1])
             if fam and fam <= last_w and first_names(leg["given_name"] or leg["name"]) & first_w:
                 claims[uid].add(leg["id"])
+    claimed = {lid for ids in claims.values() for lid in ids}
+    surname_only = {}
+    for leg in legislators:
+        if leg["id"] in claimed:
+            continue
+        fam = words(leg["family_name"] or leg["name"].split()[-1])
+        cands = [uid for uid, m in roster.items() if m["chamber"] == leg["chamber"] and uid not in claims
+                 and fam and (fam <= words(m["last"]) or (words(m["last"]) and words(m["last"]) <= fam))]
+        others = [l for l in legislators if l["id"] != leg["id"] and l["chamber"] == leg["chamber"]
+                  and fam & words(l["family_name"] or l["name"].split()[-1])]
+        if len(cands) == 1 and not others:
+            claims[cands[0]].add(leg["id"])
+            surname_only[leg["id"]] = cands[0]
     by_leg, review = defaultdict(list), []
     for uid, ids in claims.items():
         if len(ids) == 1:
@@ -249,6 +272,7 @@ def match(legislators, roster):
     for slug, uids in removes.items():
         if slug in slug_id:
             by_leg[slug_id[slug]] = [u for u in by_leg[slug_id[slug]] if u not in uids]
+    match.surname_only = {lid: roster[uid]["full"] for lid, uid in surname_only.items()}
     return {k: v for k, v in by_leg.items() if v}, review
 
 
@@ -303,6 +327,10 @@ def main():
         fh.write(f"## Filer accounts matching more than one legislator - not shown ({len(raw['review'])})\n\n")
         for r in raw["review"]:
             fh.write(f"- {r['name']} (user {r['user_id']}): " + "; ".join(names.get(i, i) for i in r["legislators"]) + "\n")
+        so = raw.get("surname_only", {})
+        fh.write(f"\n## Matched by last name only - check the first name is the same person ({len(so)})\n\n")
+        for lid, filer in sorted(so.items(), key=lambda kv: names.get(kv[0], "")):
+            fh.write(f"- {names.get(lid, lid)} = filer \"{filer}\"\n")
         none = [l for l in legislators if l["id"] not in people]
         fh.write(f"\n## Legislators with no filings linked ({len(none)})\n\n")
         for l in sorted(none, key=lambda x: x["name"]):

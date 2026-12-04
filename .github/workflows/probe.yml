@@ -13,7 +13,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,10 +24,11 @@ jobs:
           git clone --depth 1 https://github.com/openstates/people.git ../people
           cd pipeline && python build_db.py --people ../../people --out ../data --site-data ../site/src/data
       - name: Run the probe
-        run: pip install pdfplumber && cd pipeline && python fetch_disclosures_fl.py --force
+        run: pip install pdfplumber && cd pipeline && python fetch_disclosures_fl.py --force; python fetch_money_fl.py --force
       - name: Save the samples
+        if: always()
         run: |
           git config user.name "ledger-bot"
           git config user.email "ledger-bot@users.noreply.github.com"
-          git add reports pipeline/cache/fds_fl.json
+          git add reports pipeline/cache/fds_fl.json pipeline/cache/money_fl.json
           git diff --cached --quiet || (git commit -m "New York data probe samples" && git pull --rebase && git push)
