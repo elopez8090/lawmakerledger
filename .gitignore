@@ -9,3 +9,4 @@ __pycache__/
 pipeline/cache/bills_*.json.gz
 pipeline/cache/*.tmp
 pipeline/cache/money_*.json
+!pipeline/cache/money_fl.json

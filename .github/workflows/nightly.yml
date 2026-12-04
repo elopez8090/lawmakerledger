@@ -115,5 +115,5 @@ jobs:
           [ -f reports/ny_committee_review.md ] && git add reports/ny_committee_review.md
           [ -f pipeline/cache/fds_ny.json ] && git add pipeline/cache/fds_ny.json reports/ny_disclosures_review.md
           [ -f pipeline/cache/fds_fl.json ] && git add pipeline/cache/fds_fl.json reports/fl_disclosures_review.md
-          [ -f reports/fl_money_review.md ] && git add reports/fl_money_review.md
+          [ -f pipeline/cache/money_fl.json ] && git add pipeline/cache/money_fl.json reports/fl_money_review.md
           git diff --cached --quiet || (git commit -m "Nightly data snapshot" && git pull --rebase && git push)
