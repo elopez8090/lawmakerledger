@@ -96,6 +96,23 @@ jobs:
       - name: Check the website
         run: python pipeline/check_site.py
 
+      # Pre-launch quality check: only when the commit message contains [qa].
+      - name: Quality check (photos, links)
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[qa]')
+        continue-on-error: true
+        run: |
+          python pipeline/qa_site.py
+          tar czf site-dist.tgz -C site dist
+      - name: Keep the quality report and built site for 3 days
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[qa]')
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-qa
+          path: |
+            reports/site_qa.md
+            site-dist.tgz
+          retention-days: 3
+
       - name: Publish to Cloudflare
         if: env.HAS_CLOUDFLARE == 'true'
         env:
