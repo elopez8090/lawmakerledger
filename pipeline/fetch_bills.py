@@ -43,6 +43,9 @@ API = "https://v3.openstates.org/bills"
 STATES = {
     "ny": {"sessions": ["2025-2026"],
            "bill_url": "https://www.nysenate.gov/legislation/bills/{year}/{id}"},
+    # Florida: the House and Senate number bills separately, so we link each bill to the official
+    # page Open States lists as its source (bill_url None = use that source link).
+    "fl": {"sessions": ["2025", "2026"], "bill_url": None},
 }
 
 PAUSE = 6.5                 # seconds between requests
@@ -134,6 +137,7 @@ def compact_bill(b, pid_ix):
         "first": b.get("first_action_date"), "latest": b.get("latest_action_date"),
         "latest_desc": b.get("latest_action_description"),
         "sponsors": sponsors, "votes": votes, "updated": b.get("updated_at"),
+        "src": next((x.get("url") for x in b.get("sources") or [] if x.get("url")), None),
     }
 
 
@@ -141,7 +145,7 @@ def fetch_state(state, cfg, key, deadline):
     cache = load_cache(state)
     stats = Counter()
     run_started = dt.datetime.now(dt.timezone.utc)
-    include = ["votes", "sponsorships"]
+    include = ["votes", "sponsorships"] + (["sources"] if not cfg.get("bill_url") else [])
 
     cache.setdefault("pids", [])
     lookup = {p: i for i, p in enumerate(cache["pids"])}
@@ -238,7 +242,7 @@ def export_state(state, cfg, cache):
         out_bills.append({
             "id": b["id"], "t": b["title"][:300], "s": b["session"],
             "st": b.get("latest_desc") or "", "d": (b.get("latest") or "")[:10],
-            "u": cfg["bill_url"].format(year=year, id=b["id"].replace(" ", "")),
+            "u": cfg["bill_url"].format(year=year, id=b["id"].replace(" ", "")) if cfg.get("bill_url") else (b.get("src") or ""),
         })
 
     votes_out = []
