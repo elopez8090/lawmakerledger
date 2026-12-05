@@ -83,7 +83,9 @@ const listJoin = (xs) => xs.length <= 1 ? xs.join('') : xs.slice(0, -1).join(', 
 if (kind === 'person') {
   const has = [rec && 'voting record', rec?.summary?.sponsored && 'bills sponsored', mon?.data && 'campaign donors', fds?.items?.length && 'financial disclosures'].filter(Boolean);
   if (has.length) {
-    description = `${p.title} ${p.name} (${p.party_short}), ${districtLabel(p)}, ${st.name} ${p.chamber_name}: ${listJoin(has)}, each linked to the official record.`;
+    description = `${p.title} ${p.name} (${p.party_short}), ${districtLabel(p)}, ${st.name} ${p.chamber_name}: ${listJoin(has)}, all sourced.`;
+    if (description.length > 158) description = `${p.title} ${p.name} (${p.party_short}), ${districtLabel(p)}, ${st.name}: ${listJoin(has)}, all sourced.`;
+    if (description.length > 158) description = `${p.name} (${p.party_short}), ${districtLabel(p)}, ${st.name}: ${listJoin(has.filter((h) => h !== 'bills sponsored'))}, all sourced.`;
   }
 }
 const crumbs = kind === 'person'

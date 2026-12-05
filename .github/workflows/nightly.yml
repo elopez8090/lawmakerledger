@@ -77,7 +77,9 @@ jobs:
         run: cd pipeline && python fetch_disclosures_fl.py ${{ github.event_name == 'push' && '--no-fetch' || '' }}
 
       - name: Save bills, votes and money for the next run
-        if: always()
+        # Only runs that actually fetched save: a code-push run reusing old data must never
+        # save it as the newest copy (it could undo a fetch running at the same time).
+        if: always() && (github.event_name != 'push' || contains(github.event.head_commit.message, '[fetch]'))
         uses: actions/cache/save@v4
         with:
           path: |
