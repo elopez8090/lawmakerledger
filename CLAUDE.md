@@ -72,7 +72,7 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 - `/{state}/{name-slug}/votes/` full voting record + sponsored bills (deep-data states only)
 - `/{state}/calendar/` + `/{state}/calendar.ics` upcoming hearings (only states with >=3 upcoming events)
 - `/api/{state}.json` data for "Find my legislators"
-- `/about/`, `/methodology/`, `/corrections/`, `/search/`
+- `/about/`, `/methodology/`, `/corrections/`, `/search/`, `/privacy/`, `/terms/`, `/sources/`
 
 ## SEO (2026-12-05)
 - Titles: name (party), state + short chamber + district; switch to state code if > 60 chars; ' | LawmakerLedger' only if title <= 42 chars.
@@ -80,6 +80,12 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 - BreadcrumbList JSON-LD on state/chamber/profile/votes/calendar pages (crumbs prop on Base); Person JSON-LD on profiles; WebSite + SearchAction on home.
 - Default share image site/public/og.png (1200x630); profiles use the official photo (twitter 'summary').
 - Sitemap: lastmod = build date; /search/ and 404 excluded; /search/ is noindex.
+
+## Legal pages (2026-12-05) -- keep them TRUE
+- Operator: Eduardo Lopez, New York; governing law New York; contact corrections@lawmakerledger.com.
+- Privacy Policy promises: no accounts, no tracking/ad cookies, no analytics, nothing stored in browsers by our code; address in "Find my legislators" goes browser -> Census only; outside connections = Google Fonts, Census geocoder, legislature photo hotlinks, Cloudflare hosting; correction emails used only to reply, deleted when no longer needed; never name individual donors / show addresses.
+- BEFORE adding analytics, ads, new third-party scripts/fonts, newsletters or forms: update /privacy/ (and effective date) first; ads/analytics will also need a cookie-consent banner.
+- /sources/ lists every data source + license (Open States public domain/CC0; Census public domain; state agencies). Add new states/sources there.
 
 ## Known gaps / decisions
 - Members-elect are hidden until their term starts (pipeline skips future start dates).
