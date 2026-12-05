@@ -102,6 +102,7 @@ jobs:
         continue-on-error: true
         run: |
           python pipeline/qa_site.py
+          cat reports/site_qa.md
           tar czf site-dist.tgz -C site dist
       - name: Keep the quality report and built site for 3 days
         if: github.event_name == 'push' && contains(github.event.head_commit.message, '[qa]')

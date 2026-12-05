@@ -174,6 +174,10 @@ def main():
     section("Photos not loading (status: count " + ", ".join(f"{k}: {v}" for k, v in st_count.most_common()) + ")",
             [f"- {r[0]} {s} {r[1][:40]} — {', '.join(photos[s][:3])}" for s, r in sorted(bad_photos.items())], 400)
     host_bad = collections.Counter(urllib.parse.urlsplit(u).netloc for u in bad_ext)
+    ph = collections.Counter((urllib.parse.urlsplit(s).netloc, r[0], r[1].split(";")[0][:25]) for s, r in bad_photos.items())
+    tot = collections.Counter(urllib.parse.urlsplit(s).netloc for s in photos)
+    section("Photo problems by website (host, status, type: count of total)",
+            [f"- {h} {st} {ct or '-'}: {n} of {tot[h]}" for (h, st, ct), n in ph.most_common()])
     section("Outside link problems by website", [f"- {h}: {n} of {min(15, len(by_host[h]))} sampled (site has {len(by_host[h])} links)"
                                                  for h, n in host_bad.most_common()])
     section("Outside link problems", [f"- {r[0]} {u} {r[2][:60]} (on {sorted(external[u])[0]})" for u, r in sorted(bad_ext.items())], 300)
