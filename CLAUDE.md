@@ -52,6 +52,8 @@ FLORIDA (2nd deep-data state, chosen 2026-12-04)
 site/ (Astro static site)    → npm run build → site/dist (+ Pagefind search index)
    └─ pipeline/check_site.py → every legislator has a page with a title
 .github/workflows/nightly.yml runs all of the above daily, then deploys to Cloudflare
+   (pushes reuse saved data; put [fetch] in a commit message to force a full Open States fetch on that push;
+    GitHub often starts the 09:17 UTC schedule hours late -- don't cancel a 'schedule' run thinking it's a duplicate)
 ```
 
 ## Commands
