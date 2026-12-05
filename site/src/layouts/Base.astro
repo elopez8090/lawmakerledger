@@ -3,9 +3,21 @@ import '../styles/global.css';
 import { updatedLabel } from '../lib/data.js';
 import Logo from '../components/Logo.astro';
 
-const { title, description, jsonld = null, noindex = false, image = null } = Astro.props;
+const { title, description, jsonld = null, noindex = false, image = null, crumbs = null, ogType = 'website', imageAlt = null } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const fullTitle = title.includes('LawmakerLedger') ? title : `${title} | LawmakerLedger`;
+// Google shows about 60 characters of a title: add the site name only when it still fits.
+const fullTitle = title.includes('LawmakerLedger') || title.length > 42 ? title : `${title} | LawmakerLedger`;
+// ...and about 155-160 characters of a description: cut at a word boundary if needed.
+const clip = (t, n = 158) => (t.length <= n ? t : t.slice(0, t.lastIndexOf(' ', n - 1)).replace(/[,;:.\s]+$/, '') + '…');
+const desc = clip(description);
+const ogImage = image || new URL('/og.png', Astro.site).href;
+const ogImageAlt = image ? (imageAlt || title) : 'LawmakerLedger: every state legislator in America';
+// Breadcrumbs ([name, path] pairs) become a BreadcrumbList so search results show the site's structure.
+const breadcrumb = crumbs && {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: new URL(path, Astro.site).href })),
+};
+const ld = [...(Array.isArray(jsonld) ? jsonld : jsonld ? [jsonld] : []), ...(breadcrumb ? [breadcrumb] : [])];
 ---
 <!doctype html>
 <html lang="en">
@@ -13,23 +25,30 @@ const fullTitle = title.includes('LawmakerLedger') ? title : `${title} | Lawmake
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
-  <meta name="description" content={description} />
+  <meta name="description" content={desc} />
   <link rel="canonical" href={canonical} />
   {noindex && <meta name="robots" content="noindex" />}
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content={ogType} />
   <meta property="og:site_name" content="LawmakerLedger" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:title" content={fullTitle} />
-  <meta property="og:description" content={description} />
+  <meta property="og:description" content={desc} />
   <meta property="og:url" content={canonical} />
-  {image && <meta property="og:image" content={image} />}
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:alt" content={ogImageAlt} />
+  {!image && <meta property="og:image:width" content="1200" />}
+  {!image && <meta property="og:image:height" content="630" />}
+  <meta name="twitter:card" content={image ? 'summary' : 'summary_large_image'} />
+  <meta name="twitter:title" content={fullTitle} />
+  <meta name="twitter:description" content={desc} />
+  <meta name="twitter:image" content={ogImage} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <meta name="theme-color" content="#0e3b2e" />
-  {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+  {ld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
 </head>
 <body>
   <header class="site-header">

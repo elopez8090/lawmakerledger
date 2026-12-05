@@ -5,6 +5,9 @@ import MemberTable from '../../components/MemberTable.astro';
 import SectionTitle from '../../components/SectionTitle.astro';
 import { hasCalendar, eventStates } from '../../lib/events.js';
 import { states, byState } from '../../lib/data.js';
+import { hasRecords } from '../../lib/records.js';
+import { money } from '../../lib/money.js';
+import { disclosures } from '../../lib/disclosures.js';
 
 export function getStaticPaths() {
   return states.map((s) => ({ params: { state: s.code }, props: { st: s } }));
@@ -15,14 +18,17 @@ const single = st.chambers.length === 1;
 const bodyName = st.code === 'dc' ? 'Council of the District of Columbia' : `${st.name} Legislature`;
 const cal = hasCalendar(st.code) ? eventStates[st.code] : null;
 const title = `${st.name} State Legislators: All ${st.total} Members`;
-const description = `Every member of the ${bodyName}: ${st.chambers.map((c) => `${c.seats} in the ${c.name}`).join(' and ')}. Party, district, committees and contact details, with sources.`;
+const deep = [hasRecords(st.code) && 'voting records', money[st.code] && 'campaign donors', disclosures[st.code] && 'financial disclosures'].filter(Boolean);
+let description = `Every member of the ${bodyName}: ${st.chambers.map((c) => `${c.seats} in the ${c.name}`).join(' and ')}. ` +
+  (deep.length ? `Party, district, ${deep.slice(0, -1).join(', ')}${deep.length > 1 ? ' and ' : ''}${deep[deep.length - 1]}, all sourced.` : 'Party, district, committees and contacts, all sourced.');
+if (description.length > 158) description = description.replace(/House of (Representatives|Delegates)/, 'House');
 const jsonld = {
   '@context': 'https://schema.org', '@type': 'GovernmentOrganization',
   name: bodyName, url: new URL(`/${st.code}/`, Astro.site).href,
   areaServed: st.name,
 };
 ---
-<Base title={title} description={description} jsonld={jsonld}>
+<Base title={title} description={description} jsonld={jsonld} crumbs={[['Home', '/'], [st.name, `/${st.code}/`]]}>
   <header class="page-head bleed">
     <div class="wrap">
       <nav class="crumbs"><a href="/">Home</a> › {st.name}</nav>

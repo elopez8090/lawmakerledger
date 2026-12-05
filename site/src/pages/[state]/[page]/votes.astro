@@ -23,7 +23,8 @@ const all = rec.votes();
 const sponsored = rec.sponsored();
 const pct = (x) => (x == null ? '—' : `${x}%`);
 ---
-<Base title={`${p.name} Voting Record: All ${rec.summary.votes.toLocaleString('en-US')} Votes (${st.name} ${p.chamber_name})`}
+<Base title={`${p.name} Voting Record: ${rec.summary.votes.toLocaleString('en-US')} Votes, ${st.code.toUpperCase()} ${p.chamber_name.replace(/^House of (Representatives|Delegates)$/, 'House')}`}
+      crumbs={[['Home', '/'], [st.name, `/${st.code}/`], [p.name, legislatorUrl(p)], ['Voting record', `${legislatorUrl(p)}votes/`]]}
       description={`Every roll-call vote cast by ${p.title} ${p.name} (${p.party_short}, ${districtLabel(p)}) in the ${rec.sessions.join(', ')} session, plus the ${rec.summary.sponsored} bills they sponsored, linked to official records.`}>
   <header class="page-head bleed">
     <div class="wrap">

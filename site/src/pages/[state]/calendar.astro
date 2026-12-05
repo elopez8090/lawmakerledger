@@ -18,8 +18,9 @@ const webcal = new URL(feed, Astro.site).href.replace(/^https?:/, 'webcal:');
 const google = `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcal)}`;
 const updated = eventsFetchedAt ? new Date(eventsFetchedAt).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' }) : '';
 ---
-<Base title={`${st.name} Legislature Calendar: Upcoming Hearings and Sessions`}
-      description={`${events.length} upcoming committee hearings and floor sessions in the ${bodyName}, with times, locations and bills on the agenda. Subscribe in Google Calendar or Outlook.`}>
+<Base title={`${st.name} Legislature Calendar: Upcoming Hearings`}
+      crumbs={[['Home', '/'], [st.name, `/${st.code}/`], ['Calendar', `/${st.code}/calendar/`]]}
+      description={`${events.length} upcoming committee hearings and floor sessions in the ${bodyName}, with times, places and agendas. Add them to your calendar app.`}>
   <header class="page-head bleed">
     <div class="wrap">
       <nav class="crumbs"><a href="/">Home</a> › <a href={`/${st.code}/`}>{st.name}</a> › Calendar</nav>
