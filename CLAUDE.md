@@ -74,6 +74,13 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 - `/api/{state}.json` data for "Find my legislators"
 - `/about/`, `/methodology/`, `/corrections/`, `/search/`
 
+## SEO (2026-12-05)
+- Titles: name (party), state + short chamber + district; switch to state code if > 60 chars; ' | LawmakerLedger' only if title <= 42 chars.
+- Descriptions <= 158 chars (Base.astro clips as a safety net); full-data profiles list what's on the page (voting record, donors, disclosures).
+- BreadcrumbList JSON-LD on state/chamber/profile/votes/calendar pages (crumbs prop on Base); Person JSON-LD on profiles; WebSite + SearchAction on home.
+- Default share image site/public/og.png (1200x630); profiles use the official photo (twitter 'summary').
+- Sitemap: lastmod = build date; /search/ and 404 excluded; /search/ is noindex.
+
 ## Known gaps / decisions
 - Members-elect are hidden until their term starts (pipeline skips future start dates).
 - 795 legislators have earlier service without a start date → shown as "since before …" and "N+" years.
@@ -91,4 +98,4 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
    - Campaign finance: NYS Board of Elections bulk CSV (publicreporting.elections.ny.gov) / data.ny.gov dataset e9ss-239a; filer file Commcand.zip maps filer IDs. Known: CSV totals sometimes differ from the BOE website summaries.
    - Financial disclosures LIVE (2026-12-03): links only. Tested 24 statements: ~all are image scans (~20 pages, no text layer, empty form fields; 2 had poor OCR). So NO figures are extracted (would need OCR of ~55k pages + human checks). 2,959 statements; all 212 linked; 10 name variants/typos fixed by hand (e.g. 'Sempolinski, Joesph', 'Novakhov, Michael' for Misha). State site gaps: Senate 2021-2022 mostly missing, 2023 partial.
    - Money LIVE (2026-12-03): 2026 cycle (2025-2026). Committees count if own-committee type with 2025-26 money AND (BOE official candidate->committee link in pipeline/overrides/ny_committees.csv, copied from publicreporting.elections.ny.gov Candidate search 'Disclosure Reported By' -- needs a real browser, site errors intermittently -- plus PCFB matching-funds payment notices (pcfb.ny.gov PDFs list candidate/office/district/filer ID; pipeline/probe_pcfb.py); or first+last name in committee name). Surname-only rule REMOVED (it attached e.g. 'Judy Kim for Supreme Court' to Ron Kim). Shared party/multi-candidate committees (IDC, DSA For The Many, Get Organized Bk, county GOP...) excluded. Gounardes $432,515.10 matches raw data. Changing overrides forces a refetch on push.
-3. Florida (2026-12-04): money 121/155 (verified Arrington $44,100/50 and Alvarez $270,267.70/292 exactly vs DOE); disclosures 151/155 linked, 144 with net worth (4 missing = March 2026 special-election members, first filing due July 2027). Votes added 2026-12-05 (backfilling). Open States daily allowance is tight: NY nightly bills+events can use it up; bulk session CSVs need a logged-in Open States account.
+3. Florida (2026-12-04): money 121/155 (verified Arrington $44,100/50 and Alvarez $270,267.70/292 exactly vs DOE); disclosures 151/155 linked, 144 with net worth (4 missing = March 2026 special-election members, first filing due July 2027). Votes added 2026-12-05 (backfilling; after first fetch 476 bills / 381 roll calls / 145 legislators). Verified: Arrington Nay on CS/HB 1609, 26-10, 05/02/2025 = official Senate roll call. Open States daily allowance is tight: NY nightly bills+events can use it up; bulk session CSVs need a logged-in Open States account.
