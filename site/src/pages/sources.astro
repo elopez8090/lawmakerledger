@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+const groups = [
+  {
+    title: 'All states',
+    items: [
+      { name: 'Open States (Plural)', url: 'https://open.pluralpolicy.com/', use: 'Legislators, districts, committees and contact details for every state; bills, sponsors, roll-call votes and hearing schedules for states where we show them.', terms: 'Legislator data is dedicated to the public domain (CC0); bulk and API data are provided under a public domain dedication. We gratefully credit Open States, which gathers this information from each legislature.' },
+      { name: 'State legislatures', url: null, use: 'Official legislator photos (shown directly from each legislature\'s website), bill pages and roll-call records that our pages link to.', terms: 'Photos and records belong to each legislature.' },
+      { name: 'U.S. Census Bureau Geocoder', url: 'https://geocoding.geo.census.gov/geocoder/', use: '"Find my legislators": turns an address into state legislative districts. Your browser contacts the Census Bureau directly.', terms: 'U.S. government work, in the public domain.' },
+    ],
+  },
+  {
+    title: 'New York',
+    items: [
+      { name: 'New York State Board of Elections', url: 'https://publicreporting.elections.ny.gov/', use: 'Campaign contributions and spending, via the state\'s open data portal, data.ny.gov; candidate and committee links from the public reporting site.', terms: 'Public records published by the State of New York.' },
+      { name: 'NYS Public Campaign Finance Board', url: 'https://pcfb.ny.gov/', use: 'Public matching-funds payment notices, used to confirm which committee belongs to which candidate.', terms: 'Public records published by the State of New York.' },
+      { name: 'NYS Commission on Ethics and Lobbying in Government', url: 'https://ethics.ny.gov/', use: 'Legislators\' annual financial disclosure statements (we link to each official copy).', terms: 'Public records published by the State of New York.' },
+    ],
+  },
+  {
+    title: 'Florida',
+    items: [
+      { name: 'Florida Division of Elections', url: 'https://dos.elections.myflorida.com/campaign-finance/', use: 'Campaign contributions to legislators\' candidate accounts.', terms: 'Public records published by the State of Florida.' },
+      { name: 'Florida Commission on Ethics', url: 'https://disclosure.floridaethics.gov/', use: 'Legislators\' Form 6 financial disclosures (net worth as stated, and links to each filing).', terms: 'Public records published by the State of Florida.' },
+    ],
+  },
+  {
+    title: 'Software and typefaces',
+    items: [
+      { name: 'Astro', url: 'https://astro.build/', use: 'Builds the website.', terms: 'MIT License.' },
+      { name: 'Pagefind', url: 'https://pagefind.app/', use: 'Site search, running in your browser.', terms: 'MIT License.' },
+      { name: 'Fraunces and Public Sans', url: 'https://fonts.google.com/', use: 'The site\'s typefaces, served by Google Fonts.', terms: 'SIL Open Font License.' },
+    ],
+  },
+];
+---
+<Base title="Data Sources & Credits" description="Every source LawmakerLedger uses, what we use it for and its license: Open States, state election and ethics agencies, the Census geocoder and our software."
+      crumbs={[['Home', '/'], ['Data Sources & Credits', '/sources/']]}>
+  <div class="prose">
+    <h1 style="margin-top:28px">Data Sources &amp; Credits</h1>
+    <p>Everything on LawmakerLedger comes from public records and open data. Every fact on a legislator's page also links to the specific record it came from. How we collect, match and check the data is explained in our <a href="/methodology/">methodology</a>.</p>
+    {groups.map((g) => (
+      <>
+        <h2>{g.title}</h2>
+        <ul>
+          {g.items.map((it) => (
+            <li>
+              <strong>{it.url ? <a href={it.url} rel="nofollow noopener">{it.name}</a> : it.name}.</strong> {it.use} <span class="muted">{it.terms}</span>
+            </li>
+          ))}
+        </ul>
+      </>
+    ))}
+    <h2>Found a problem?</h2>
+    <p>If something here is wrong, or a source has asked for different credit, please email <a href="mailto:corrections@lawmakerledger.com">corrections@lawmakerledger.com</a>.</p>
+  </div>
+</Base>

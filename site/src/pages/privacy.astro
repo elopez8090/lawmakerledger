@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+const effective = 'December 5, 2026';
+---
+<Base title="Privacy Policy" description="What LawmakerLedger collects (very little), what it never collects, and the outside services your browser connects to when you use the site."
+      crumbs={[['Home', '/'], ['Privacy Policy', '/privacy/']]}>
+  <div class="prose">
+    <h1 style="margin-top:28px">Privacy Policy</h1>
+    <p class="muted">Effective {effective}</p>
+
+    <p>LawmakerLedger (lawmakerledger.com) is run by Eduardo Lopez, in New York. This policy explains what happens to information about you when you use the site. The short version: we don't have accounts, we don't use tracking cookies or advertising, we don't run analytics, and we don't sell anything about anyone.</p>
+
+    <h2>Information we don't collect</h2>
+    <ul>
+      <li>No accounts, sign-ups or passwords.</li>
+      <li>No tracking or advertising cookies, and nothing stored in your browser by our own code.</li>
+      <li>No analytics or advertising scripts.</li>
+      <li>We never see the address you type into "Find my legislators" (see below).</li>
+    </ul>
+
+    <h2>"Find my legislators"</h2>
+    <p>When you type an address, your browser sends it directly to the <a href="https://geocoding.geo.census.gov/geocoder/" rel="nofollow noopener">U.S. Census Bureau's geocoder</a>, a free public service, which returns your state legislative districts. The address goes from your browser to the Census Bureau, not to us: we don't receive it, store it or log it. Your browser then loads a list of your state's legislators from our site, which doesn't include your address. The Census Bureau's handling of the request is covered by <a href="https://www.census.gov/about/policies/privacy.html" rel="nofollow noopener">its privacy policy</a>.</p>
+
+    <h2>Search</h2>
+    <p>Site search runs inside your browser using a search index downloaded from our site. When you search from the box at the top of a page, your search words appear in the page address (for example <code>/search/?q=smith</code>), so they are part of an ordinary web request to our host (see "Hosting").</p>
+
+    <h2>Hosting and server logs</h2>
+    <p>The site is hosted by <a href="https://www.cloudflare.com/privacypolicy/" rel="nofollow noopener">Cloudflare</a>. Like any web host, Cloudflare receives standard technical information when your browser requests a page, such as your IP address, browser type and the page requested, and uses it to deliver the site and protect it from attacks. Cloudflare may set a strictly necessary security cookie for that purpose. We don't use this information to identify or track visitors.</p>
+
+    <h2>Outside services your browser connects to</h2>
+    <ul>
+      <li><strong>Google Fonts.</strong> The site's typefaces load from Google's servers, so Google receives your IP address and browser information when a page loads. See <a href="https://policies.google.com/privacy" rel="nofollow noopener">Google's privacy policy</a> and its <a href="https://developers.google.com/fonts/faq/privacy" rel="nofollow noopener">Google Fonts privacy notes</a>.</li>
+      <li><strong>Official photos.</strong> Legislators' photos are shown directly from the legislatures' own websites (we don't copy them), so your browser requests each photo from that legislature's site.</li>
+      <li><strong>Links.</strong> When you follow a link to an official record or another website, that site's own privacy policy applies.</li>
+      <li><strong>Calendar subscriptions.</strong> If you add a legislature calendar to Google Calendar, Outlook or another calendar app, that app downloads the calendar file from our site on your behalf.</li>
+    </ul>
+
+    <h2>Emails you send us</h2>
+    <p>If you email <a href="mailto:corrections@lawmakerledger.com">corrections@lawmakerledger.com</a>, we receive your email address and whatever you write, and we use them only to look into your message and reply. We don't add you to any mailing list, and we don't share your email with anyone, except where the law requires it. If we publish a correction, we describe what was fixed, not who reported it. We delete correction emails when they are no longer needed.</p>
+
+    <h2>Information about legislators and donors</h2>
+    <p>The site publishes information about elected officials from public records, such as their districts, votes, campaign finance reports and financial disclosure filings. For campaign donors, we never name individual people and never show any donor's employer or address. We show totals, and we name organizations (such as PACs, unions and companies) only as they appear in official filings. We never show home addresses from disclosure forms. See our <a href="/methodology/#money">methodology</a> for details.</p>
+
+    <h2>Children</h2>
+    <p>The site is a general-audience public information resource. It isn't directed at children under 13, and we don't knowingly collect personal information from them.</p>
+
+    <h2>Your choices</h2>
+    <p>You can use every part of the site without giving us any personal information. You can block Google Fonts in your browser and the site will still work, using standard fonts instead. If you've emailed us and want that message deleted, write to the address below.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we change how the site handles information, for example if we ever add advertising or analytics, we will update this page first and change the effective date above.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy: <a href="mailto:corrections@lawmakerledger.com?subject=Privacy">corrections@lawmakerledger.com</a>.</p>
+  </div>
+</Base>
