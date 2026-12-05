@@ -49,7 +49,7 @@ STATES = {
 }
 
 PAUSE = 6.5                 # seconds between requests
-BACKFILL_PAGES = 220        # pages per night (20 bills each)
+BACKFILL_PAGES = 220        # max pages per state per night (20 bills each)
 TIME_BUDGET = 30 * 60       # stop fetching after 30 minutes either way
 
 
@@ -310,9 +310,13 @@ def main():
     ap.add_argument("--no-fetch", action="store_true")
     args = ap.parse_args()
     key = os.environ.get("OPENSTATES_API_KEY")
-    deadline = time.time() + TIME_BUDGET
+    end = time.time() + TIME_BUDGET
     os.makedirs(OUT_DIR, exist_ok=True)
-    for state, cfg in STATES.items():
+    states = list(STATES.items())
+    for i, (state, cfg) in enumerate(states):
+        # Share the nightly time fairly: each state gets an equal part of what's left,
+        # so one state's long backfill can't starve the others.
+        deadline = time.time() + (end - time.time()) / (len(states) - i)
         if key and not args.no_fetch:
             cache = fetch_state(state, cfg, key, deadline)
         else:

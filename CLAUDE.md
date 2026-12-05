@@ -20,7 +20,9 @@ openstates/people (GitHub, public domain)
    └─ pipeline/checks.py     → blocks publishing if data looks wrong
 Open States events API (key: OPENSTATES_API_KEY)
    └─ pipeline/fetch_bills.py  → bills/sponsors/votes for deep-data states (STATES dict) → site/src/data/records/{state}.json
-      (links ONLY on Open States person IDs; cache pipeline/cache/bills_{state}.json.gz kept in Actions cache)
+      (links ONLY on Open States person IDs; cache pipeline/cache/bills_{state}.json.gz kept in Actions cache;
+       NEVER change the cache 'path:' list in nightly.yml -- it changes the cache version and drops the saved bills (happened 2026-12-04/05);
+       nightly time is split evenly between states)
 data.ny.gov (NY Board of Elections, Socrata: transactions e9ss-239a, filers 7x2g-h32p; optional NY_SOCRATA_APP_TOKEN)
    └─ pipeline/fetch_money.py → site/src/data/money/ny.json (aggregates only; orgs from schedules B/C, never Schedule A individuals)
       (cache pipeline/cache/money_ny.json in Actions cache; --no-fetch on code pushes; links legislators to committees by
