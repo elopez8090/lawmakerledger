@@ -1,5 +1,24 @@
 {
  "fl": {
-  "sessions": []
+  "sessions": [
+   "2025",
+   "2026"
+  ],
+  "2025": {
+   "total_bills": 1986,
+   "sample": 20,
+   "sample_with_votes": 17,
+   "votes_in_sample": 47,
+   "voter_rows": 1894,
+   "voter_rows_linked": 1878
+  },
+  "2026": {
+   "total_bills": 1931,
+   "sample": 20,
+   "sample_with_votes": 20,
+   "votes_in_sample": 69,
+   "voter_rows": 1841,
+   "voter_rows_linked": 1841
+  }
  }
 }
