@@ -1,8 +1,8 @@
-# Florida campaign money review (2026-12-04)
+# Florida campaign money review (2026-12-06)
 
 Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add|remove],note).
 
-## Not shown (34)
+## Not shown (33)
 
 - Alex Andrade (`alex-andrade`): no matching account with contributions in the cycle; accounts seen: none
 - Angie Nixon (`angie-nixon`): no matching account with contributions in the cycle; accounts seen: none
@@ -20,7 +20,6 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Ed Hooper (`ed-hooper`): no matching account with contributions in the cycle; accounts seen: none
 - Fentrice Driskell (`fentrice-driskell`): no matching account with contributions in the cycle; accounts seen: none
 - Gayle Harrell (`gayle-harrell`): no matching account with contributions in the cycle; accounts seen: none
-- J.J. Grow (`j-j-grow`): no matching account with contributions in the cycle; accounts seen: Grow, J.J.  (REP)(STR)
 - James Buchanan (`james-buchanan`): no matching account with contributions in the cycle; accounts seen: none
 - Jason Pizzo (`jason-pizzo`): no matching account with contributions in the cycle; accounts seen: none
 - Jennifer Kincart Jonsson (`jennifer-kincart-jonsson`): no matching account with contributions in the cycle; accounts seen: none
@@ -65,7 +64,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Dan Daley: $44,250.00 from 61 contributions; account Daley, Dan  (DEM)(STR)
 - Dana Trabulsy: $279,516.74 from 390 contributions; account Trabulsy, Dana  (REP)(STR)
 - Danny Alvarez: $270,267.70 from 292 contributions; account Alvarez, Daniel "Danny" (REP)(STR)
-- Danny Nix: $171,193.39 from 163 contributions; account Nix, Danny  (REP)(STR)
+- Danny Nix: $172,193.39 from 164 contributions; account Nix, Danny  (REP)(STR)
 - Daryl Campbell: $26,000.00 from 28 contributions; account Campbell, Daryl Nevroy (DEM)(STR)
 - David Borrero: $40,500.00 from 41 contributions; account Borrero, David  (REP)(STR)
 - Dean Black: $131,905.97 from 184 contributions; account Black, Dean  (REP)(STR)
@@ -85,6 +84,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Hilary Holley: $391,565.20 from 368 contributions; account Holley, Hilary  (REP)(STR)
 - Hillary Cassel: $472,410.72 from 295 contributions; account Cassel, Hillary  (REP)(STR)
 - Ileana Garcia: $410,357.61 from 182 contributions; account Garcia, Ileana  (REP)(STS)
+- J.J. Grow: $256,125.82 from 404 contributions; account Grow, J.J.  (REP)(STR)
 - Jason Brodeur: $1,017,986.08 from 560 contributions; account Brodeur, Jason  (REP)(STS)
 - Jason Shoaf: $53,630.51 from 39 contributions; account Shoaf, Jason  (REP)(STR)
 - Jay Trumbull: $149,966.78 from 158 contributions; account Trumbull, Jay  (REP)(STS)
