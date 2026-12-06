@@ -1,0 +1,914 @@
+{
+"session_year": 2026,
+"saved": "2026-12-05",
+"source": "https://iga.in.gov/api/getLegislators?session_lpid=session_2026",
+"note": "Copy of the official list, saved from a browser (iga.in.gov refuses GitHub's servers). All 151 photos checked loading in a browser 2026-12-05.",
+"legislators": [
+{
+"lastname": "Steuerwald",
+"chamber": "lower",
+"district": 40,
+"lpid": "legislator_gregory_steuerwald_927"
+},
+{
+"lastname": "Clere",
+"chamber": "lower",
+"district": 72,
+"lpid": "legislator_edward_clere_984"
+},
+{
+"lastname": "Buck",
+"chamber": "upper",
+"district": 21,
+"lpid": "legislator_james_buck_124"
+},
+{
+"lastname": "Lauer",
+"chamber": "lower",
+"district": 59,
+"lpid": "legislator_ryan_lauer_1"
+},
+{
+"lastname": "Maxwell",
+"chamber": "upper",
+"district": 43,
+"lpid": "legislator_randy_maxwell_1"
+},
+{
+"lastname": "Walker",
+"chamber": "upper",
+"district": 41,
+"lpid": "legislator_greg_walker_867"
+},
+{
+"lastname": "Mishler",
+"chamber": "upper",
+"district": 9,
+"lpid": "legislator_ryan_mishler_801"
+},
+{
+"lastname": "Crider",
+"chamber": "upper",
+"district": 28,
+"lpid": "legislator_michael_crider_1130"
+},
+{
+"lastname": "Schmitt",
+"chamber": "upper",
+"district": 48,
+"lpid": "legislator_daryl_schmitt_1"
+},
+{
+"lastname": "Donato",
+"chamber": "upper",
+"district": 18,
+"lpid": "legislator_stacey_donato_1"
+},
+{
+"lastname": "Abbott",
+"chamber": "lower",
+"district": 18,
+"lpid": "legislator_david_abbott_1"
+},
+{
+"lastname": "Johnson",
+"chamber": "lower",
+"district": 100,
+"lpid": "legislator_blake_johnson_1"
+},
+{
+"lastname": "Pressel",
+"chamber": "lower",
+"district": 20,
+"lpid": "legislator_jim_pressel_1"
+},
+{
+"lastname": "Smaltz",
+"chamber": "lower",
+"district": 52,
+"lpid": "legislator_ben_smaltz_1118"
+},
+{
+"lastname": "Manning",
+"chamber": "lower",
+"district": 23,
+"lpid": "legislator_ethan_manning_1"
+},
+{
+"lastname": "Karickhoff",
+"chamber": "lower",
+"district": 30,
+"lpid": "legislator_michael_karickhoff_1027"
+},
+{
+"lastname": "Dvorak",
+"chamber": "lower",
+"district": 8,
+"lpid": "legislator_ryan_dvorak_697"
+},
+{
+"lastname": "McGuire",
+"chamber": "lower",
+"district": 93,
+"lpid": "legislator_julie_mcguire_1"
+},
+{
+"lastname": "Genda",
+"chamber": "lower",
+"district": 41,
+"lpid": "legislator_mark_genda_1"
+},
+{
+"lastname": "Wesco",
+"chamber": "lower",
+"district": 21,
+"lpid": "legislator_timothy_wesco_1025"
+},
+{
+"lastname": "Carbaugh",
+"chamber": "lower",
+"district": 81,
+"lpid": "legislator_martin_carbaugh_1125"
+},
+{
+"lastname": "Greene",
+"chamber": "lower",
+"district": 47,
+"lpid": "legislator_robb_greene_1"
+},
+{
+"lastname": "Smith",
+"chamber": "lower",
+"district": 14,
+"lpid": "legislator_vernon_smith_230"
+},
+{
+"lastname": "Snow",
+"chamber": "lower",
+"district": 22,
+"lpid": "legislator_craig_snow_1"
+},
+{
+"lastname": "Patterson",
+"chamber": "lower",
+"district": 55,
+"lpid": "legislator_lindsay_patterson_1"
+},
+{
+"lastname": "Mayfield",
+"chamber": "lower",
+"district": 60,
+"lpid": "legislator_peggy_mayfield_1121"
+},
+{
+"lastname": "King",
+"chamber": "lower",
+"district": 49,
+"lpid": "legislator_joanna_king_1"
+},
+{
+"lastname": "Errington",
+"chamber": "lower",
+"district": 34,
+"lpid": "legislator_sue_errington_866"
+},
+{
+"lastname": "Cash",
+"chamber": "lower",
+"district": 25,
+"lpid": "legislator_becky_cash_1"
+},
+{
+"lastname": "Bassler",
+"chamber": "upper",
+"district": 39,
+"lpid": "legislator_eric_bassler_1"
+},
+{
+"lastname": "Goss-Reaves",
+"chamber": "lower",
+"district": 31,
+"lpid": "legislator_lori_goss_reaves_1"
+},
+{
+"lastname": "Lawson",
+"chamber": "lower",
+"district": 53,
+"lpid": "legislator_ethan_lawson_1"
+},
+{
+"lastname": "Teshka",
+"chamber": "lower",
+"district": 7,
+"lpid": "legislator_jake_teshka_1"
+},
+{
+"lastname": "Isa",
+"chamber": "lower",
+"district": 51,
+"lpid": "legislator_tony_isa_1"
+},
+{
+"lastname": "Tomes",
+"chamber": "upper",
+"district": 49,
+"lpid": "legislator_james_tomes_1041"
+},
+{
+"lastname": "Lucas",
+"chamber": "lower",
+"district": 69,
+"lpid": "legislator_jim_lucas_1123"
+},
+{
+"lastname": "Zay",
+"chamber": "upper",
+"district": null,
+"lpid": "legislator_andy_zay_1"
+},
+{
+"lastname": "Lehman",
+"chamber": "lower",
+"district": 79,
+"lpid": "legislator_matthew_lehman_987"
+},
+{
+"lastname": "Johnson",
+"chamber": "upper",
+"district": 14,
+"lpid": "legislator_tyler_johnson_1"
+},
+{
+"lastname": "Jackson",
+"chamber": "upper",
+"district": 34,
+"lpid": "legislator_la_keisha_jackson_1"
+},
+{
+"lastname": "Randolph",
+"chamber": "upper",
+"district": 2,
+"lpid": "legislator_lonnie_randolph_160"
+},
+{
+"lastname": "Shonkwiler",
+"chamber": "lower",
+"district": 29,
+"lpid": "legislator_alaina_shonkwiler_1"
+},
+{
+"lastname": "Novak",
+"chamber": "lower",
+"district": 9,
+"lpid": "legislator_randy_novak_1"
+},
+{
+"lastname": "Yoder",
+"chamber": "upper",
+"district": 40,
+"lpid": "legislator_shelli_yoder_1"
+},
+{
+"lastname": "GiaQuinta",
+"chamber": "lower",
+"district": 80,
+"lpid": "legislator_philip_giaquinta_879"
+},
+{
+"lastname": "Niezgodski",
+"chamber": "upper",
+"district": 10,
+"lpid": "legislator_david_niezgodski_1"
+},
+{
+"lastname": "Summers",
+"chamber": "lower",
+"district": 99,
+"lpid": "legislator_vanessa_summers_231"
+},
+{
+"lastname": "Hatcher",
+"chamber": "lower",
+"district": 3,
+"lpid": "legislator_ragen_hatcher_1"
+},
+{
+"lastname": "Bauer",
+"chamber": "lower",
+"district": 6,
+"lpid": "legislator_maureen_bauer_1"
+},
+{
+"lastname": "Jeter",
+"chamber": "lower",
+"district": 88,
+"lpid": "legislator_chris_jeter_1"
+},
+{
+"lastname": "Soliday",
+"chamber": "lower",
+"district": 4,
+"lpid": "legislator_edmond_soliday_864"
+},
+{
+"lastname": "Clark",
+"chamber": "upper",
+"district": 24,
+"lpid": "legislator_brett_clark_1"
+},
+{
+"lastname": "Huston",
+"chamber": "lower",
+"district": 37,
+"lpid": "legislator_todd_huston_1114"
+},
+{
+"lastname": "Heine",
+"chamber": "lower",
+"district": 85,
+"lpid": "legislator_dave_heine_1"
+},
+{
+"lastname": "Commons",
+"chamber": "lower",
+"district": 13,
+"lpid": "legislator_matt_commons_1"
+},
+{
+"lastname": "Buchanan",
+"chamber": "upper",
+"district": 7,
+"lpid": "legislator_brian_buchanan_1"
+},
+{
+"lastname": "Alexander",
+"chamber": "upper",
+"district": 26,
+"lpid": "legislator_scott_alexander_1"
+},
+{
+"lastname": "Leising",
+"chamber": "upper",
+"district": 42,
+"lpid": "legislator_jean_leising_136"
+},
+{
+"lastname": "Busch",
+"chamber": "upper",
+"district": 16,
+"lpid": "legislator_justin_busch_1"
+},
+{
+"lastname": "Bartlett",
+"chamber": "lower",
+"district": 95,
+"lpid": "legislator_john_bartlett_942"
+},
+{
+"lastname": "Olthoff",
+"chamber": "lower",
+"district": 19,
+"lpid": "legislator_julie_olthoff_1"
+},
+{
+"lastname": "Engleman",
+"chamber": "lower",
+"district": 70,
+"lpid": "legislator_karen_engleman_1"
+},
+{
+"lastname": "Gore",
+"chamber": "lower",
+"district": 89,
+"lpid": "legislator_mitch_gore_1"
+},
+{
+"lastname": "Garten",
+"chamber": "upper",
+"district": 45,
+"lpid": "legislator_chris_garten_1"
+},
+{
+"lastname": "Glick",
+"chamber": "upper",
+"district": 13,
+"lpid": "legislator_susan_glick_1048"
+},
+{
+"lastname": "Criswell",
+"chamber": "lower",
+"district": 54,
+"lpid": "legislator_cory_criswell_1"
+},
+{
+"lastname": "Bascom",
+"chamber": "lower",
+"district": 68,
+"lpid": "legislator_garrett_bascom_1"
+},
+{
+"lastname": "Yocum",
+"chamber": "lower",
+"district": 42,
+"lpid": "legislator_tim_yocum_1"
+},
+{
+"lastname": "Jackson",
+"chamber": "lower",
+"district": 1,
+"lpid": "legislator_carolyn_jackson_1"
+},
+{
+"lastname": "Morris",
+"chamber": "lower",
+"district": 84,
+"lpid": "legislator_robert_morris_1021"
+},
+{
+"lastname": "Pack",
+"chamber": "lower",
+"district": 92,
+"lpid": "legislator_renee_pack_1"
+},
+{
+"lastname": "Ledbetter",
+"chamber": "lower",
+"district": 75,
+"lpid": "legislator_cindy_ledbetter_1"
+},
+{
+"lastname": "VanNatter",
+"chamber": "lower",
+"district": 38,
+"lpid": "legislator_heath_vannatter_956"
+},
+{
+"lastname": "Heaton",
+"chamber": "lower",
+"district": 46,
+"lpid": "legislator_robert_heaton_1030"
+},
+{
+"lastname": "May",
+"chamber": "lower",
+"district": 65,
+"lpid": "legislator_chris_may_1"
+},
+{
+"lastname": "Judy",
+"chamber": "lower",
+"district": 83,
+"lpid": "legislator_christopher_judy_1"
+},
+{
+"lastname": "Andrade",
+"chamber": "lower",
+"district": 12,
+"lpid": "legislator_mike_andrade_1"
+},
+{
+"lastname": "O'Brien",
+"chamber": "lower",
+"district": 78,
+"lpid": "legislator_timothy_obrien_1"
+},
+{
+"lastname": "Payne",
+"chamber": "lower",
+"district": 66,
+"lpid": "legislator_zach_payne_1"
+},
+{
+"lastname": "Hamilton",
+"chamber": "lower",
+"district": 87,
+"lpid": "legislator_carey_hamilton_1"
+},
+{
+"lastname": "Deery",
+"chamber": "upper",
+"district": 23,
+"lpid": "legislator_spencer_deery_1"
+},
+{
+"lastname": "Smith",
+"chamber": "lower",
+"district": 24,
+"lpid": "legislator_hunter_smith_1"
+},
+{
+"lastname": "Lopez",
+"chamber": "lower",
+"district": 39,
+"lpid": "legislator_danny_lopez_1"
+},
+{
+"lastname": "Rogers",
+"chamber": "upper",
+"district": 11,
+"lpid": "legislator_linda_rogers_1"
+},
+{
+"lastname": "Carrasco",
+"chamber": "upper",
+"district": 36,
+"lpid": "legislator_cyndi_carrasco_1"
+},
+{
+"lastname": "Baldwin",
+"chamber": "upper",
+"district": 20,
+"lpid": "legislator_scott_baldwin_1"
+},
+{
+"lastname": "Brown",
+"chamber": "upper",
+"district": 15,
+"lpid": "legislator_liz_brown_1"
+},
+{
+"lastname": "Byrne",
+"chamber": "upper",
+"district": 47,
+"lpid": "legislator_gary_byrne_1"
+},
+{
+"lastname": "Hunley",
+"chamber": "upper",
+"district": 46,
+"lpid": "legislator_andrea_hunley_1"
+},
+{
+"lastname": "Taylor",
+"chamber": "upper",
+"district": 33,
+"lpid": "legislator_greg_taylor_976"
+},
+{
+"lastname": "Spencer",
+"chamber": "upper",
+"district": 3,
+"lpid": "legislator_mark_spencer_1"
+},
+{
+"lastname": "Behning",
+"chamber": "lower",
+"district": 91,
+"lpid": "legislator_robert_behning_187"
+},
+{
+"lastname": "Haggard",
+"chamber": "lower",
+"district": 57,
+"lpid": "legislator_craig_haggard_1"
+},
+{
+"lastname": "Meltzer",
+"chamber": "lower",
+"district": 73,
+"lpid": "legislator_jennifer_meltzer_1"
+},
+{
+"lastname": "Pierce",
+"chamber": "lower",
+"district": 61,
+"lpid": "legislator_matthew_pierce_708"
+},
+{
+"lastname": "Burton",
+"chamber": "lower",
+"district": 77,
+"lpid": "legislator_alex_burton_1"
+},
+{
+"lastname": "Pol",
+"chamber": "upper",
+"district": 4,
+"lpid": "legislator_rodney_pol_1"
+},
+{
+"lastname": "Ford",
+"chamber": "upper",
+"district": 29,
+"lpid": "legislator_jd_ford_1"
+},
+{
+"lastname": "Jordan",
+"chamber": "lower",
+"district": 17,
+"lpid": "legislator_jack_jordan_1"
+},
+{
+"lastname": "Miller",
+"chamber": "lower",
+"district": 82,
+"lpid": "legislator_kyle_miller_1"
+},
+{
+"lastname": "Dernulc",
+"chamber": "upper",
+"district": 1,
+"lpid": "legislator_dan_dernulc_1"
+},
+{
+"lastname": "Shackleford",
+"chamber": "lower",
+"district": 98,
+"lpid": "legislator_robin_shackleford_1128"
+},
+{
+"lastname": "McKinley",
+"chamber": "upper",
+"district": 17,
+"lpid": "legislator_nick_mckinley_1"
+},
+{
+"lastname": "Gaskill",
+"chamber": "upper",
+"district": 25,
+"lpid": "legislator_mike_gaskill_1"
+},
+{
+"lastname": "Hostettler",
+"chamber": "lower",
+"district": 64,
+"lpid": "legislator_matthew_hostettler_1"
+},
+{
+"lastname": "Slager",
+"chamber": "lower",
+"district": 15,
+"lpid": "legislator_harold_slager_1111"
+},
+{
+"lastname": "Qaddoura",
+"chamber": "upper",
+"district": 30,
+"lpid": "legislator_fady_qaddoura_1"
+},
+{
+"lastname": "Porter",
+"chamber": "lower",
+"district": 96,
+"lpid": "legislator_gregory_porter_115"
+},
+{
+"lastname": "Moseley",
+"chamber": "lower",
+"district": 10,
+"lpid": "legislator_charles_moseley_973"
+},
+{
+"lastname": "Charbonneau",
+"chamber": "upper",
+"district": 5,
+"lpid": "legislator_ed_charbonneau_919"
+},
+{
+"lastname": "Doriot",
+"chamber": "upper",
+"district": 12,
+"lpid": "legislator_blake_doriot_1"
+},
+{
+"lastname": "Culp",
+"chamber": "lower",
+"district": 16,
+"lpid": "legislator_kendell_culp_1"
+},
+{
+"lastname": "Harris",
+"chamber": "lower",
+"district": 2,
+"lpid": "legislator_earl_harris_1"
+},
+{
+"lastname": "Ireland",
+"chamber": "lower",
+"district": 90,
+"lpid": "legislator_andrew_ireland_1"
+},
+{
+"lastname": "Koch",
+"chamber": "upper",
+"district": 44,
+"lpid": "legislator_eric_koch_1"
+},
+{
+"lastname": "Rowray",
+"chamber": "lower",
+"district": 35,
+"lpid": "legislator_elizabeth_rowray_1"
+},
+{
+"lastname": "Campbell",
+"chamber": "lower",
+"district": 26,
+"lpid": "legislator_christine_campbell_1"
+},
+{
+"lastname": "Barrett",
+"chamber": "lower",
+"district": 56,
+"lpid": "legislator_bradford_barrett_1"
+},
+{
+"lastname": "Prescott",
+"chamber": "lower",
+"district": 33,
+"lpid": "legislator_john_prescott_1"
+},
+{
+"lastname": "DeVon",
+"chamber": "lower",
+"district": 5,
+"lpid": "legislator_dale_devon_1108"
+},
+{
+"lastname": "Miller",
+"chamber": "lower",
+"district": 48,
+"lpid": "legislator_doug_miller_1"
+},
+{
+"lastname": "Lindauer",
+"chamber": "lower",
+"district": 63,
+"lpid": "legislator_shane_lindauer_1"
+},
+{
+"lastname": "McNamara",
+"chamber": "lower",
+"district": 76,
+"lpid": "legislator_wendy_mcnamara_1046"
+},
+{
+"lastname": "Bartels",
+"chamber": "lower",
+"district": 74,
+"lpid": "legislator_stephen_bartels_1"
+},
+{
+"lastname": "Pierce",
+"chamber": "lower",
+"district": 36,
+"lpid": "legislator_kyle_pierce_1"
+},
+{
+"lastname": "Borders",
+"chamber": "lower",
+"district": 45,
+"lpid": "legislator_bruce_borders_1"
+},
+{
+"lastname": "Holdman",
+"chamber": "upper",
+"district": 19,
+"lpid": "legislator_travis_holdman_955"
+},
+{
+"lastname": "Klinker",
+"chamber": "lower",
+"district": 27,
+"lpid": "legislator_sheila_klinker_212"
+},
+{
+"lastname": "Garcia Wilburn",
+"chamber": "lower",
+"district": 32,
+"lpid": "legislator_victoria_garcia_wilburn_1"
+},
+{
+"lastname": "Zimmerman",
+"chamber": "lower",
+"district": 67,
+"lpid": "legislator_alex_zimmerman_1"
+},
+{
+"lastname": "Bohacek",
+"chamber": "upper",
+"district": 8,
+"lpid": "legislator_mike_bohacek_1"
+},
+{
+"lastname": "Raatz",
+"chamber": "upper",
+"district": 27,
+"lpid": "legislator_jeff_raatz_1"
+},
+{
+"lastname": "Becker",
+"chamber": "upper",
+"district": 50,
+"lpid": "legislator_vaneta_becker_228"
+},
+{
+"lastname": "Alting",
+"chamber": "upper",
+"district": 22,
+"lpid": "legislator_ron_alting_538"
+},
+{
+"lastname": "Goode",
+"chamber": "upper",
+"district": 38,
+"lpid": "legislator_greg_goode_1"
+},
+{
+"lastname": "Walker",
+"chamber": "upper",
+"district": 31,
+"lpid": "legislator_kyle_walker_1"
+},
+{
+"lastname": "Moed",
+"chamber": "lower",
+"district": 97,
+"lpid": "legislator_justin_moed_908"
+},
+{
+"lastname": "Young",
+"chamber": "upper",
+"district": 35,
+"lpid": "legislator_r_michael_young_645"
+},
+{
+"lastname": "Dant Chesser",
+"chamber": "lower",
+"district": 71,
+"lpid": "legislator_wendy_dant_chesser_1"
+},
+{
+"lastname": "Freeman",
+"chamber": "upper",
+"district": 32,
+"lpid": "legislator_aaron_freeman_1"
+},
+{
+"lastname": "Baird",
+"chamber": "lower",
+"district": 44,
+"lpid": "legislator_beau_baird_1"
+},
+{
+"lastname": "Davis",
+"chamber": "lower",
+"district": 58,
+"lpid": "legislator_michelle_davis_1"
+},
+{
+"lastname": "Aylesworth",
+"chamber": "lower",
+"district": 11,
+"lpid": "legislator_mike_aylesworth_1"
+},
+{
+"lastname": "Thompson",
+"chamber": "lower",
+"district": 28,
+"lpid": "legislator_jeffrey_thompson_529"
+},
+{
+"lastname": "Hall",
+"chamber": "lower",
+"district": 62,
+"lpid": "legislator_david_hall_1"
+},
+{
+"lastname": "DeLaney",
+"chamber": "lower",
+"district": 86,
+"lpid": "legislator_edward_delaney_988"
+},
+{
+"lastname": "Pryor",
+"chamber": "lower",
+"district": 94,
+"lpid": "legislator_cherrish_pryor_990"
+},
+{
+"lastname": "Sweet",
+"chamber": "lower",
+"district": 50,
+"lpid": "legislator_lorissa_sweet_1"
+},
+{
+"lastname": "Pfaff",
+"chamber": "lower",
+"district": 43,
+"lpid": "legislator_tonya_pfaff_1"
+},
+{
+"lastname": "Bray",
+"chamber": "upper",
+"district": 37,
+"lpid": "legislator_rodric_bray_1106"
+},
+{
+"lastname": "Niemeyer",
+"chamber": "upper",
+"district": 6,
+"lpid": "legislator_rick_niemeyer_1109"
+}
+]
+}

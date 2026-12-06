@@ -93,16 +93,31 @@ def nh(people, out, review):
 
 
 # ------------------------------------------------------------------ Indiana
+IN_SAVED = os.path.join(ROOT, "pipeline", "cache", "in_roster.json")
+
+
 def indiana(people, out, review):
     year = time.gmtime().tm_year
-    roster = {}
+    roster, live = {}, True
     for y in (year, year - 1):  # the newer session wins
-        st, _, _, body = get(f"https://iga.in.gov/api/getLegislators?session_lpid=session_{y}")
-        if st != 200:
-            continue
-        for l in json.loads(body).get("legislators", []):
+        try:
+            st, _, _, body = get(f"https://iga.in.gov/api/getLegislators?session_lpid=session_{y}")
+            rows = json.loads(body).get("legislators", []) if st == 200 else []
+        except Exception:
+            rows = []
+        for l in rows:
             ch = "upper" if l.get("honorific") == "Senator" else "lower"
             roster.setdefault((ch, str(l.get("district"))), []).append((y, l))
+    if not roster:
+        # iga.in.gov refuses GitHub's servers: use the saved copy of the official list
+        # (its photos were checked in a browser when it was saved).
+        live = False
+        saved = json.load(open(IN_SAVED))
+        y = saved["session_year"]
+        for l in saved["legislators"]:
+            roster.setdefault((l["chamber"], str(l["district"])), []).append(
+                (y, {"lastname": l["lastname"], "lpid": l["lpid"], "url": f"/legislative/{y}/legislators/{l['lpid']}"}))
+        print(f"in: live list unavailable; using saved official list from {saved['saved']}")
     for p in people:
         cands = [(y, l) for y, l in roster.get((p["chamber"], str(p["district"])), [])
                  if plain(l.get("lastname")) == plain(p["family_name"])]
@@ -113,7 +128,7 @@ def indiana(people, out, review):
         ga = (y - 1777) // 2  # 124th General Assembly = 2025-2026
         ch = "senate" if p["chamber"] == "upper" else "house"
         url = f"https://iga.in.gov/images/legislators/{ga}/{y}/{ch}/{l['lpid']}.jpg"
-        if is_image(url):
+        if not live or is_image(url):
             out[p["id"]] = {"url": url, "source": f"https://iga.in.gov{l.get('url', '')}"}
         else:
             review.append(f"- IN {p['name']} (`{p['slug']}`): photo didn't load: {url}")
