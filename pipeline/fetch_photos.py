@@ -144,6 +144,43 @@ def indiana(people, out, review):
 
 STATES = {"nh": nh, "in": indiana}
 
+# Photos checked by hand in a browser on each legislature's own site (their sites refuse
+# GitHub's servers): OK, LA, MI. Matched on state + chamber + district + last name.
+CHECKED = os.path.join(ROOT, "pipeline", "overrides", "official_photos.csv")
+
+
+def same_last_name(a, b):
+    """Exact, or one full last name begins the other ('Alonso' / 'Alonso Sandoval')."""
+    a, b = plain(a), plain(b)
+    return a == b or (a + " ").startswith(b + " ") or (b + " ").startswith(a + " ")
+
+
+def apply_checked(people, review):
+    import csv
+    if not os.path.exists(CHECKED):
+        return 0
+    rows = list(csv.DictReader(open(CHECKED, encoding="utf-8")))
+    states = {r["state"] for r in rows}
+    by_seat = {}
+    for r in rows:
+        by_seat.setdefault((r["state"], r["chamber"], str(r["district"])), []).append(r)
+    used, added = set(), 0
+    for p in people:
+        if p["state"] not in states or p.get("image"):
+            continue
+        hits = [r for r in by_seat.get((p["state"], p["chamber"], str(p["district"])), [])
+                if same_last_name(r["last_name"], p["family_name"])]
+        if len(hits) == 1:
+            p["image"] = hits[0]["photo_url"]
+            used.add(id(hits[0]))
+            added += 1
+        elif hits:
+            review.append(f"- {p['state'].upper()} {p['name']} (`{p['slug']}`): more than one checked photo for this seat")
+        else:
+            review.append(f"- {p['state'].upper()} {p['name']} (`{p['slug']}`): no official photo for this seat and name "
+                          "(the legislature's list may show a different member)")
+    return added
+
 
 def main():
     people = json.load(open(LEGIS))
@@ -178,16 +215,19 @@ def main():
         if not p.get("image") and p["id"] in cache["photos"]:
             p["image"] = cache["photos"][p["id"]]["url"]
             added += 1
+    checked_review = []
+    added += apply_checked(people, checked_review)
     json.dump(people, open(LEGIS, "w"), ensure_ascii=False, separators=(",", ":"))
     os.makedirs(os.path.dirname(REPORT), exist_ok=True)
     with open(REPORT, "w") as fh:
         fh.write(f"# Official photo review ({cache['fetched_at'][:10]})\n\n")
-        for st in STATES:
+        for st in list(STATES) + ["ok", "la", "mi"]:
             n = sum(1 for p in people if p["state"] == st)
             h = sum(1 for p in people if p["state"] == st and p.get("image"))
             fh.write(f"- {st.upper()}: {h} of {n} legislators have an official photo\n")
-        fh.write(f"\n## Not used - check by hand ({len(cache['review'])})\n\n" + "\n".join(cache["review"]) + "\n")
-    print(f"Photos: {len(cache['photos'])} official photos found; {added} added to profiles; {len(cache['review'])} for review.")
+        rev = cache["review"] + checked_review
+        fh.write(f"\n## Not used - check by hand ({len(rev)})\n\n" + "\n".join(rev) + "\n")
+    print(f"Photos: {len(cache['photos'])} official photos found; {added} added to profiles; {len(cache['review']) + len(checked_review)} for review.")
 
 
 if __name__ == "__main__":
