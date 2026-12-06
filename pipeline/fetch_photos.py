@@ -73,7 +73,11 @@ def nh(people, out, review):
             continue
         page = page.replace("www.gencourt.state.nh.us/Senate/", "gc.nh.gov/senate/").replace(
             "www.gencourt.state.nh.us", "gc.nh.gov").replace("//gencourt.state.nh.us", "//gc.nh.gov")
-        st, final, _, body = get(page)
+        try:
+            st, final, _, body = get(page)
+        except RuntimeError as e:  # one dropped page shouldn't stop the rest
+            review.append(f"- NH {p['name']} (`{p['slug']}`): member page didn't load ({e}); will retry next week")
+            continue
         html = body.decode("utf-8", "replace")
         if st != 200:
             review.append(f"- NH {p['name']} (`{p['slug']}`): member page returned {st}: {page}")
@@ -85,11 +89,15 @@ def nh(people, out, review):
             review.append(f"- NH {p['name']} (`{p['slug']}`): member page doesn't show the name: {page}")
             continue
         url = urllib.parse.urljoin(final, m.group(1))
-        if is_image(url):
+        try:
+            ok = is_image(url)
+        except RuntimeError:
+            ok = False
+        if ok:
             out[p["id"]] = {"url": url, "source": page}
         else:
             review.append(f"- NH {p['name']} (`{p['slug']}`): photo didn't load: {url}")
-        time.sleep(0.3)
+        time.sleep(1)  # be gentle with the legislature's server
 
 
 # ------------------------------------------------------------------ Indiana

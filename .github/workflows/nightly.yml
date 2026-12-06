@@ -33,7 +33,7 @@ jobs:
 
       - name: Get official photos (New Hampshire, Indiana)
         # Reads each legislature's own member pages/list weekly; saved in pipeline/cache/photos.json.
-        run: python pipeline/fetch_photos.py ${{ github.event_name == 'push' && '--no-fetch' || '' }}
+        run: python pipeline/fetch_photos.py ${{ (github.event_name == 'push' && !contains(github.event.head_commit.message, '[photos]')) && '--no-fetch' || '' }}
 
       - name: Check the data
         run: python pipeline/checks.py
