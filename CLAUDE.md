@@ -10,7 +10,7 @@ Full plan: "LawmakerLedger — Production Blueprint" (claude.ai doc). Roadmap: P
 - **Same rules for every legislator.** Never rate, grade, endorse, or label (no "corrupt", "conflict of interest"). Overlaps are shown as neutral side-by-side facts.
 - **Donor data (decided 2026-12-03):** never name individual donors, never show their employers or addresses. Show totals, donor-type mix, gift-size bands, in-state share. Organizations (PACs, unions, companies, associations) are named exactly as filed. Always link the official filings. No bulk download of donor records.
 - **Never guess a data match.** Unsure matches go to a review list.
-- **Photos:** hotlink official legislature photos; don't copy them into the repo.
+- **Photos:** hotlink official government-site photos only (build_db.official_photo: .gov, .state.*.us, palegis.us, senate.mn, SD LRC blob; decided 2026-12-05); never news/campaign/party-caucus/Ballotpedia/Google images; don't copy them into the repo. Missing -> initials.
 - **Never commit secrets** (API keys go in GitHub Actions secrets / Cloudflare settings).
 
 ## How it works
@@ -92,7 +92,7 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 - Result: 0 broken internal links/titles. Many state sites refuse GitHub's servers (403/429/cert-chain errors) but work in browsers; broken photos fall back to initials.
 - Data-feed (API) links are dropped/rewritten (build_db.page_link, fetch_bills.public_link): NY Senate API vote links -> public nysenate.gov bill pages.
 - fetch_events.py stops after 20 min or when Open States says the allowance is used up (the 2026-12-05 scheduled run stalled 6 h and was killed); unrefreshed states keep saved events.
-- ~1,300 photos (18%) come from non-government sites (Ballotpedia, news, campaign sites, Google thumbnails) via Open States -- conflicts with "official photos" on /privacy/ and /sources/; decision pending.
+- Non-government photos (~1,300: Ballotpedia, news, campaign/party-caucus sites, Google thumbnails) DROPPED 2026-12-05 (Eduardo: official only). 5,487 of 7,416 have photos; biggest gaps NH (398), IN (150), OK, LA, MI -- could add official photos by reading those legislatures' own member pages.
 
 ## Known gaps / decisions
 - Members-elect are hidden until their term starts (pipeline skips future start dates).

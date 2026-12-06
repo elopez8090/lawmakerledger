@@ -24,6 +24,7 @@ import re
 import sqlite3
 import subprocess
 import unicodedata
+import urllib.parse
 from collections import defaultdict
 
 import yaml
@@ -116,6 +117,21 @@ def page_link(url):
     return None if not url or API_LINK.search(url) else url
 
 
+# Photos: only from government websites (decided 2026-12-05). Open States also lists photos
+# from Ballotpedia, newspapers, campaign and party-caucus sites and Google thumbnails; those
+# are dropped and the page shows initials instead.
+PHOTO_HOSTS_EXTRA = {"www.palegis.us", "www.senate.mn", "lawmakerdocuments.blob.core.usgovcloudapi.net"}
+
+
+def official_photo(url):
+    if not url:
+        return None
+    host = urllib.parse.urlsplit(url).netloc.lower().split(":")[0]
+    if host.endswith(".gov") or (host.endswith(".us") and ".state." in host) or host in PHOTO_HOSTS_EXTRA:
+        return url
+    return None
+
+
 def official_url(person: dict, website: str | None) -> str | None:
     """Pick the legislature's own page for the member as the citation link."""
     for link in person.get("links", []):
@@ -154,7 +170,7 @@ def load(people_dir: str):
                 "first_start": min(starts) if starts else None,
                 "first_start_exact": 1 if start_known else 0,
                 "current_start": str(role.get("start_date")) if role.get("start_date") else None,
-                "email": p.get("email"), "image": p.get("image"),
+                "email": p.get("email"), "image": official_photo(p.get("image")),
                 "website": page_link(website or homepage),
                 "source_url": official_url(p, homepage),
                 "record_url": "https://github.com/openstates/people/blob/main/data/"
