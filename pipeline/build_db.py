@@ -108,16 +108,24 @@ def repo_date(path: str) -> str:
         return dt.date.today().isoformat()
 
 
+API_LINK = re.compile(r"execute-api\.|//api\.|/api/(v?\d|public)|\.json(\?|$)", re.I)
+
+
+def page_link(url):
+    """A link visitors can open. Data-feed (API) addresses show an error page, so drop them."""
+    return None if not url or API_LINK.search(url) else url
+
+
 def official_url(person: dict, website: str | None) -> str | None:
     """Pick the legislature's own page for the member as the citation link."""
     for link in person.get("links", []):
-        if link.get("note") == "homepage":
+        if link.get("note") == "homepage" and page_link(link.get("url")):
             return link.get("url")
     for src in person.get("sources", []):
         url = src.get("url", "")
-        if any(k in url for k in (".gov", "legis", "senate", "house", "assembly")):
+        if page_link(url) and any(k in url for k in (".gov", "legis", "senate", "house", "assembly")):
             return url
-    return website
+    return page_link(website)
 
 
 def load(people_dir: str):
@@ -147,7 +155,7 @@ def load(people_dir: str):
                 "first_start_exact": 1 if start_known else 0,
                 "current_start": str(role.get("start_date")) if role.get("start_date") else None,
                 "email": p.get("email"), "image": p.get("image"),
-                "website": website or homepage,
+                "website": page_link(website or homepage),
                 "source_url": official_url(p, homepage),
                 "record_url": "https://github.com/openstates/people/blob/main/data/"
                               f"{state}/legislature/{os.path.basename(path)}",
@@ -187,7 +195,7 @@ def load_committees(people_dir: str, ids: set[str]):
                 c = yaml.safe_load(fh)
             if c.get("classification") not in ("committee", "subcommittee"):
                 continue
-            url = next((l.get("url") for l in (c.get("links") or [])[::-1]), None)
+            url = next((l.get("url") for l in (c.get("links") or [])[::-1] if page_link(l.get("url"))), None)
             committees.append((c["id"], state, c.get("chamber", ""), c["name"], c.get("parent"), url))
             for m in c.get("members", []) or []:
                 pid = m.get("person_id")

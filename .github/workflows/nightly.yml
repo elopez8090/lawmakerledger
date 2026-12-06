@@ -36,7 +36,9 @@ jobs:
 
       - name: Get upcoming hearings and sessions
         # Fetches fresh events on the nightly run (about 8 minutes). On a code push it
-        # reuses the saved copy, unless there isn't one yet.
+        # reuses the saved copy, unless there isn't one yet. The script stops itself after
+        # 20 minutes; the step limit is a backstop (a 6-hour stall killed the 2026-12-05 run).
+        timeout-minutes: 40
         env:
           OPENSTATES_API_KEY: ${{ (github.event_name != 'push' || contains(github.event.head_commit.message, '[fetch]') || hashFiles('pipeline/cache/events_raw.json') == '') && secrets.OPENSTATES_API_KEY || '' }}
         run: python pipeline/fetch_events.py

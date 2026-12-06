@@ -25,6 +25,7 @@ import datetime as dt
 import gzip
 import json
 import os
+import re
 import sqlite3
 import sys
 import time
@@ -55,6 +56,22 @@ TIME_BUDGET = 30 * 60       # stop fetching after 30 minutes either way
 
 class SlowDown(Exception):
     pass
+
+
+NY_SENATE_API = re.compile(r"legislation\.nysenate\.gov/api/3/bills/(\d{4})-\d{4}/([A-Za-z]\d+[A-Za-z]?)")
+
+
+def public_link(url):
+    """Visitors can't open data-feed (API) addresses: they need a key and show an error.
+    NY Senate API bill links become the public bill page; other API links are dropped."""
+    if not url:
+        return None
+    m = NY_SENATE_API.search(url)
+    if m:
+        return f"https://www.nysenate.gov/legislation/bills/{m.group(1)}/{m.group(2).upper()}"
+    if re.search(r"execute-api\.|//api\.|/api/(v?\d|public)", url, re.I):
+        return None
+    return url
 
 
 def api_get(key, params):
@@ -242,7 +259,7 @@ def export_state(state, cfg, cache):
         out_bills.append({
             "id": b["id"], "t": b["title"][:300], "s": b["session"],
             "st": b.get("latest_desc") or "", "d": (b.get("latest") or "")[:10],
-            "u": cfg["bill_url"].format(year=year, id=b["id"].replace(" ", "")) if cfg.get("bill_url") else (b.get("src") or ""),
+            "u": cfg["bill_url"].format(year=year, id=b["id"].replace(" ", "")) if cfg.get("bill_url") else (public_link(b.get("src")) or ""),
         })
 
     votes_out = []
@@ -255,7 +272,7 @@ def export_state(state, cfg, cache):
         for v in b.get("votes") or []:
             vi = len(votes_out)
             votes_out.append({"b": bi, "d": v["date"], "m": v["motion"][:120], "o": v["org"],
-                              "r": v["result"], "c": v["counts"], "src": v.get("source")})
+                              "r": v["result"], "c": v["counts"], "src": public_link(v.get("source"))})
             # Party majority position for this vote (yes vs no only).
             decoded = {opt: [pids[i] for i in ixs] for opt, ixs in v["people"].items()}
             party_yes, party_no = Counter(), Counter()

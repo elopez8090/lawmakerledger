@@ -43,7 +43,7 @@ const chambers = [...new Set(rows.map((m) => m.chamber_name))];
             </td>
             {showChamber && <td>{m.chamber_name}</td>}
             <td>{m.district}</td>
-            <td><span class={`dot ${partyClass(m.party_short)}`}></span>{m.party}</td>
+            <td><span class={`dot ${partyClass(m.party_short)}`}></span><span class="party-long">{m.party}</span><abbr class="party-short" title={m.party}>{m.party_short}</abbr></td>
             <td class="num">{m.first_start ? (m.first_start_exact ? m.first_start.slice(0, 4) : `<${m.first_start.slice(0, 4)}`) : '—'}</td>
           </tr>
         ))}

@@ -44,6 +44,15 @@ MAX_PAGES = 15       # safety cap per state
 EXCLUDE = {"az"}
 
 
+# The whole fetch gets at most this long. On 2026-12-05 the daily Open States allowance
+# ran out and per-state retries ran for 6 hours, so GitHub killed the nightly job.
+TIME_LIMIT = 20 * 60
+
+
+class OutOfAllowance(RuntimeError):
+    pass
+
+
 # ---------------------------------------------------------------- fetching
 def api_get(key: str, params: dict) -> dict:
     url = API + "?" + urllib.parse.urlencode(params, doseq=True)
@@ -56,7 +65,9 @@ def api_get(key: str, params: dict) -> dict:
         except urllib.error.HTTPError as e:
             last = f"HTTP {e.code}"
             if e.code == 429:
-                time.sleep(30 * (attempt + 1))
+                if attempt >= 1:  # still refused after a minute's wait: allowance used up
+                    raise OutOfAllowance("Open States allowance used up (HTTP 429)")
+                time.sleep(60)
                 continue
             if e.code >= 500:
                 time.sleep(10)
@@ -72,7 +83,13 @@ def fetch_all(key: str) -> dict:
     start = (dt.date.today() - dt.timedelta(days=DAYS_BACK)).isoformat()
     end = (dt.date.today() + dt.timedelta(days=DAYS_AHEAD)).isoformat()
     by_state, failed = {}, []
-    for code in sorted(STATES):
+    t0 = time.time()
+    for n, code in enumerate(sorted(STATES)):
+        if time.time() - t0 > TIME_LIMIT:
+            rest = sorted(STATES)[n:]
+            failed.extend(rest)
+            print(f"Time limit reached; skipping {len(rest)} states (saved copy is kept).", flush=True)
+            break
         events, page = [], 1
         try:
             while page <= MAX_PAGES:
@@ -88,6 +105,11 @@ def fetch_all(key: str) -> dict:
                 page += 1
             by_state[code] = events
             print(f"{code}: {len(events)} events", flush=True)
+        except OutOfAllowance as e:
+            rest = sorted(STATES)[n:]
+            failed.extend(rest)
+            print(f"{code}: {e}; skipping {len(rest)} states (saved copy is kept).", flush=True)
+            break
         except RuntimeError as e:
             failed.append(code)
             print(f"{code}: FAILED {e}", flush=True)
@@ -297,6 +319,14 @@ def main():
     if key:
         try:
             fresh = fetch_all(key)
+            # States that couldn't be refreshed keep their saved events.
+            if fresh["failed"] and os.path.exists(CACHE):
+                old = json.load(open(CACHE))
+                kept = [c for c in fresh["failed"] if c in old.get("states", {})]
+                for c in kept:
+                    fresh["states"][c] = old["states"][c]
+                fresh["failed"] = [c for c in fresh["failed"] if c not in kept]
+                print(f"Kept saved events for {len(kept)} states not refreshed tonight.")
             # Only replace the cache if most states came back.
             if len(fresh["failed"]) <= 10:
                 raw = fresh
