@@ -1,0 +1,171 @@
+"""Official photos for states where Open States' photo isn't from a government site.
+
+Run after build_db.py:  python pipeline/fetch_photos.py [--no-fetch]
+
+Only official legislature sources, and no name guessing:
+- NH: each member's own official page (the gc.nh.gov link Open States gives for that
+  person). The photo is used only if that page shows the member's last name.
+  House pages show 'nophoto.jpg' for members without a photo; those keep initials.
+- IN: the General Assembly's member list (iga.in.gov/api/getLegislators). A photo is used
+  only when chamber + district + last name all match exactly.
+
+Writes pipeline/cache/photos.json (committed; keyed by Open States person ID) and adds the
+photos to site/src/data/legislators.json. build_db.py also applies the cache.
+Unsure cases: reports/photos_review.md. Re-checked weekly.
+"""
+
+import calendar
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE = os.path.join(ROOT, "pipeline", "cache", "photos.json")
+LEGIS = os.path.join(ROOT, "site", "src", "data", "legislators.json")
+REPORT = os.path.join(ROOT, "reports", "photos_review.md")
+UA = "LawmakerLedger (+https://lawmakerledger.com/about/)"
+REFRESH_DAYS = 7
+
+
+def get(url, method="GET", tries=3):
+    last = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, method=method, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.status, r.geturl(), r.headers.get("Content-Type", ""), (r.read() if method == "GET" else b"")
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return e.code, url, "", b""
+            last = e
+        except Exception as e:  # network hiccup
+            last = e
+        time.sleep(2 * (i + 1))
+    raise RuntimeError(f"{url}: {last}")
+
+
+def plain(s):
+    s = unicodedata.normalize("NFKD", s or "").encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z]+", " ", s).strip()
+
+
+def is_image(url):
+    st, _, ctype, _ = get(url, method="HEAD")
+    return st == 200 and ctype.startswith("image")
+
+
+# ------------------------------------------------------------------ New Hampshire
+NH_PHOTO = re.compile(r'<img[^>]+src="([^"]*(?:/memberpics/|/images/senators/)[^"]+)"', re.I)
+
+
+def nh(people, out, review):
+    for p in people:
+        page = p.get("source_url") or ""
+        host = urllib.parse.urlsplit(page).netloc.lower()
+        if host not in ("gc.nh.gov", "www.gencourt.state.nh.us", "gencourt.state.nh.us"):
+            review.append(f"- NH {p['name']} (`{p['slug']}`): no official member page link")
+            continue
+        page = page.replace("www.gencourt.state.nh.us/Senate/", "gc.nh.gov/senate/").replace(
+            "www.gencourt.state.nh.us", "gc.nh.gov").replace("//gencourt.state.nh.us", "//gc.nh.gov")
+        st, final, _, body = get(page)
+        html = body.decode("utf-8", "replace")
+        if st != 200:
+            review.append(f"- NH {p['name']} (`{p['slug']}`): member page returned {st}: {page}")
+            continue
+        m = NH_PHOTO.search(html)
+        if not m or "nophoto" in m.group(1).lower():
+            continue  # the legislature has no photo for this member
+        if plain(p["family_name"]) not in plain(re.sub(r"<[^>]+>", " ", html)):
+            review.append(f"- NH {p['name']} (`{p['slug']}`): member page doesn't show the name: {page}")
+            continue
+        url = urllib.parse.urljoin(final, m.group(1))
+        if is_image(url):
+            out[p["id"]] = {"url": url, "source": page}
+        else:
+            review.append(f"- NH {p['name']} (`{p['slug']}`): photo didn't load: {url}")
+        time.sleep(0.3)
+
+
+# ------------------------------------------------------------------ Indiana
+def indiana(people, out, review):
+    year = time.gmtime().tm_year
+    roster = {}
+    for y in (year, year - 1):  # the newer session wins
+        st, _, _, body = get(f"https://iga.in.gov/api/getLegislators?session_lpid=session_{y}")
+        if st != 200:
+            continue
+        for l in json.loads(body).get("legislators", []):
+            ch = "upper" if l.get("honorific") == "Senator" else "lower"
+            roster.setdefault((ch, str(l.get("district"))), []).append((y, l))
+    for p in people:
+        cands = [(y, l) for y, l in roster.get((p["chamber"], str(p["district"])), [])
+                 if plain(l.get("lastname")) == plain(p["family_name"])]
+        if not cands:
+            review.append(f"- IN {p['name']} (`{p['slug']}`): no member with this chamber, district and last name in the IGA list")
+            continue
+        y, l = max(cands, key=lambda c: c[0])
+        ga = (y - 1777) // 2  # 124th General Assembly = 2025-2026
+        ch = "senate" if p["chamber"] == "upper" else "house"
+        url = f"https://iga.in.gov/images/legislators/{ga}/{y}/{ch}/{l['lpid']}.jpg"
+        if is_image(url):
+            out[p["id"]] = {"url": url, "source": f"https://iga.in.gov{l.get('url', '')}"}
+        else:
+            review.append(f"- IN {p['name']} (`{p['slug']}`): photo didn't load: {url}")
+
+
+STATES = {"nh": nh, "in": indiana}
+
+
+def main():
+    people = json.load(open(LEGIS))
+    cache = json.load(open(CACHE)) if os.path.exists(CACHE) else None
+    fresh = cache and (time.time() - calendar.timegm(time.strptime(cache["fetched_at"], "%Y-%m-%dT%H:%M:%SZ"))) / 86400 < REFRESH_DAYS
+    if "--no-fetch" in sys.argv and cache:
+        print("Photos: using the saved copy (--no-fetch).")
+    elif fresh:
+        print("Photos: saved copy is less than a week old.")
+    else:
+        photos, review, failed = {}, [], False
+        for st, fn in STATES.items():
+            group = [p for p in people if p["state"] == st]
+            try:
+                fn(group, photos, review)
+            except Exception as e:
+                failed = True
+                print(f"{st}: FAILED {e}; keeping saved photos for this state")
+                if cache:
+                    ids = {p["id"] for p in group}
+                    photos.update({k: v for k, v in cache["photos"].items() if k in ids})
+        # After a failure, date the copy as stale so the next run tries again.
+        stamp = time.gmtime(time.time() - (REFRESH_DAYS + 1) * 86400 if failed else time.time())
+        cache = {"fetched_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", stamp), "photos": photos, "review": review}
+        os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+        json.dump(cache, open(CACHE, "w"), indent=0, sort_keys=True)
+    if not cache:
+        print("Photos: no saved copy yet; skipping.")
+        return
+    added = 0
+    for p in people:
+        if not p.get("image") and p["id"] in cache["photos"]:
+            p["image"] = cache["photos"][p["id"]]["url"]
+            added += 1
+    json.dump(people, open(LEGIS, "w"), ensure_ascii=False, separators=(",", ":"))
+    os.makedirs(os.path.dirname(REPORT), exist_ok=True)
+    with open(REPORT, "w") as fh:
+        fh.write(f"# Official photo review ({cache['fetched_at'][:10]})\n\n")
+        for st in STATES:
+            n = sum(1 for p in people if p["state"] == st)
+            h = sum(1 for p in people if p["state"] == st and p.get("image"))
+            fh.write(f"- {st.upper()}: {h} of {n} legislators have an official photo\n")
+        fh.write(f"\n## Not used - check by hand ({len(cache['review'])})\n\n" + "\n".join(cache["review"]) + "\n")
+    print(f"Photos: {len(cache['photos'])} official photos found; {added} added to profiles; {len(cache['review'])} for review.")
+
+
+if __name__ == "__main__":
+    main()

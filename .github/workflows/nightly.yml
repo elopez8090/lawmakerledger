@@ -31,6 +31,10 @@ jobs:
         working-directory: pipeline
         run: python build_db.py --people ../../people --out ../data --site-data ../site/src/data
 
+      - name: Get official photos (New Hampshire, Indiana)
+        # Reads each legislature's own member pages/list weekly; saved in pipeline/cache/photos.json.
+        run: python pipeline/fetch_photos.py ${{ github.event_name == 'push' && '--no-fetch' || '' }}
+
       - name: Check the data
         run: python pipeline/checks.py
 
@@ -138,4 +142,5 @@ jobs:
           [ -f pipeline/cache/fds_ny.json ] && git add pipeline/cache/fds_ny.json reports/ny_disclosures_review.md
           [ -f pipeline/cache/fds_fl.json ] && git add pipeline/cache/fds_fl.json reports/fl_disclosures_review.md
           [ -f pipeline/cache/money_fl.json ] && git add pipeline/cache/money_fl.json reports/fl_money_review.md
+          [ -f pipeline/cache/photos.json ] && git add pipeline/cache/photos.json reports/photos_review.md
           git diff --cached --quiet || (git commit -m "Nightly data snapshot" && git pull --rebase && git push)

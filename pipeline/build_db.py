@@ -123,6 +123,10 @@ def page_link(url):
 PHOTO_HOSTS_EXTRA = {"www.palegis.us", "www.senate.mn", "lawmakerdocuments.blob.core.usgovcloudapi.net"}
 
 
+_PHOTO_CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache", "photos.json")
+PHOTOS = json.load(open(_PHOTO_CACHE))["photos"] if os.path.exists(_PHOTO_CACHE) else {}  # pipeline/fetch_photos.py
+
+
 def official_photo(url):
     if not url:
         return None
@@ -170,7 +174,7 @@ def load(people_dir: str):
                 "first_start": min(starts) if starts else None,
                 "first_start_exact": 1 if start_known else 0,
                 "current_start": str(role.get("start_date")) if role.get("start_date") else None,
-                "email": p.get("email"), "image": official_photo(p.get("image")),
+                "email": p.get("email"), "image": official_photo(p.get("image")) or (PHOTOS.get(p["id"]) or {}).get("url"),
                 "website": page_link(website or homepage),
                 "source_url": official_url(p, homepage),
                 "record_url": "https://github.com/openstates/people/blob/main/data/"
