@@ -87,6 +87,13 @@ cd site && npx astro preview      # look at it locally: http://localhost:4321
 - BEFORE adding analytics, ads, new third-party scripts/fonts, newsletters or forms: update /privacy/ (and effective date) first; ads/analytics will also need a cookie-consent banner.
 - /sources/ lists every data source + license (Open States public domain/CC0; Census public domain; state agencies). Add new states/sources there.
 
+## Pre-launch QA (2026-12-05)
+- Put [qa] in a commit message: nightly.yml runs pipeline/qa_site.py (internal links, titles, every photo, 15 outside links per website) and prints reports/site_qa.md in the run log (artifact download is blocked from Claude's workspace).
+- Result: 0 broken internal links/titles. Many state sites refuse GitHub's servers (403/429/cert-chain errors) but work in browsers; broken photos fall back to initials.
+- Data-feed (API) links are dropped/rewritten (build_db.page_link, fetch_bills.public_link): NY Senate API vote links -> public nysenate.gov bill pages.
+- fetch_events.py stops after 20 min or when Open States says the allowance is used up (the 2026-12-05 scheduled run stalled 6 h and was killed); unrefreshed states keep saved events.
+- ~1,300 photos (18%) come from non-government sites (Ballotpedia, news, campaign sites, Google thumbnails) via Open States -- conflicts with "official photos" on /privacy/ and /sources/; decision pending.
+
 ## Known gaps / decisions
 - Members-elect are hidden until their term starts (pipeline skips future start dates).
 - 795 legislators have earlier service without a start date → shown as "since before …" and "N+" years.
