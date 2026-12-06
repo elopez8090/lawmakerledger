@@ -1,9 +1,13 @@
 {
-"fetched_at": "2026-11-28T02:15:57Z",
+"fetched_at": "2026-12-06T02:23:39Z",
 "photos": {
 "ocd-person/006e6bcf-0a2c-4eef-92e3-44714f31aa4e": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_craig_haggard_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_craig_haggard_1.jpg"
+},
+"ocd-person/00964fc0-dd57-44c3-87bf-b6d5bbc34560": {
+"source": "https://gc.nh.gov/senate/members/webpages/district14.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/14.jpg"
 },
 "ocd-person/010e5ebe-683c-4fe2-9696-46f7f0b4bea6": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_ryan_mishler_801",
@@ -25,6 +29,14 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11041",
 "url": "https://gc.nh.gov/house/images/memberpics/409196.jpg"
 },
+"ocd-person/027bd13f-0029-48f3-a5dd-76b15a95546d": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=11291",
+"url": "https://gc.nh.gov/house/images/memberpics/409269.jpg"
+},
+"ocd-person/03774445-16e9-4857-8015-317a3d8705a3": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377188",
+"url": "https://gc.nh.gov/house/images/memberpics/377188.jpg"
+},
 "ocd-person/0482a330-c9fb-4f41-b136-88a4aef2de6a": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_brian_buchanan_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_brian_buchanan_1.jpg"
@@ -41,6 +53,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=623",
 "url": "https://gc.nh.gov/house/images/memberpics/376936.jpg"
 },
+"ocd-person/08622297-087a-4e0e-97ad-abd8e81a89d8": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9928",
+"url": "https://gc.nh.gov/house/images/memberpics/409028.jpg"
+},
 "ocd-person/08d4ca65-7f96-4df8-80cf-33b1cb156a47": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_brett_clark_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_brett_clark_1.jpg"
@@ -52,6 +68,10 @@
 "ocd-person/0950736c-1a85-4534-91dd-3538759e75cf": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_hunter_smith_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_hunter_smith_1.jpg"
+},
+"ocd-person/0ac05fa7-143f-4ae9-8ac8-99de42d21779": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9089",
+"url": "https://gc.nh.gov/house/images/memberpics/408861.jpg"
 },
 "ocd-person/0acb3367-1e1e-404e-89c8-82e3c6754235": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_peggy_mayfield_1121",
@@ -73,6 +93,18 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_greg_walker_867",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_greg_walker_867.jpg"
 },
+"ocd-person/0d4bc96e-c56f-42a3-b602-54222dfdd883": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9936",
+"url": "https://gc.nh.gov/house/images/memberpics/409036.jpg"
+},
+"ocd-person/0dbeb05f-3510-48d3-9918-a929a6069ac2": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=755",
+"url": "https://gc.nh.gov/house/images/memberpics/377150.jpg"
+},
+"ocd-person/0e6f806c-ba57-4dc6-b6b4-f2a926288ca3": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=368423",
+"url": "https://gc.nh.gov/house/images/memberpics/368423.jpg"
+},
 "ocd-person/0f78413a-b328-4856-ab48-21a5d4d614c0": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=377778",
 "url": "https://gc.nh.gov/house/images/memberpics/377778.jpg"
@@ -89,13 +121,29 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_heath_vannatter_956",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_heath_vannatter_956.jpg"
 },
+"ocd-person/129a2970-07b9-4136-aae1-15c689edca40": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377031",
+"url": "https://gc.nh.gov/house/images/memberpics/377031.jpg"
+},
 "ocd-person/12a4df88-7cf2-453c-9cb8-dc5d4a2f6b55": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_jack_jordan_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_jack_jordan_1.jpg"
 },
+"ocd-person/14936ed1-5203-4f3e-be18-4243f1fff521": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9294",
+"url": "https://gc.nh.gov/house/images/memberpics/409179.jpg"
+},
 "ocd-person/14aac431-636f-483e-ac39-bf45be53af2f": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_mike_andrade_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_mike_andrade_1.jpg"
+},
+"ocd-person/14d0ff58-3340-4344-bb79-c6acd5f8ba6c": {
+"source": "https://gc.nh.gov/senate/members/webpages/district20.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/20.jpg"
+},
+"ocd-person/16654889-3b48-44d6-a6d3-8da5d7a434f1": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=376521",
+"url": "https://gc.nh.gov/house/images/memberpics/376521.jpg"
 },
 "ocd-person/16b01fca-3a93-41a3-ad6a-f2bf9209ddf7": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_ryan_dvorak_697",
@@ -117,6 +165,14 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_charles_moseley_973",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_charles_moseley_973.jpg"
 },
+"ocd-person/18d80f49-9f78-441e-bf28-1ed0929b5fd3": {
+"source": "https://gc.nh.gov/senate/members/webpages/district11.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/11.jpg"
+},
+"ocd-person/19278cc6-c610-4ae1-b1eb-b33f60658f0b": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=11364",
+"url": "https://gc.nh.gov/house/images/memberpics/409287.jpg"
+},
 "ocd-person/19404ada-b556-4609-9814-f19db9c0a0ad": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=332247",
 "url": "https://gc.nh.gov/house/images/memberpics/332247.jpg"
@@ -132,6 +188,14 @@
 "ocd-person/1bd6c569-f2dd-4670-bf82-ef3ea4b15960": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=582",
 "url": "https://gc.nh.gov/house/images/memberpics/376832.jpg"
+},
+"ocd-person/1bf3d6c4-3325-4571-b2f7-6a28422dada6": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9099",
+"url": "https://gc.nh.gov/house/images/memberpics/408958.jpg"
+},
+"ocd-person/1d64c012-42cd-433e-9e51-d449279fe57e": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377176",
+"url": "https://gc.nh.gov/house/images/memberpics/377176.jpg"
 },
 "ocd-person/1e2b57f6-dbb9-4069-a71b-d40828c80cfa": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=720",
@@ -165,9 +229,17 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?member=376645",
 "url": "https://gc.nh.gov/house/images/memberpics/376645.jpg"
 },
+"ocd-person/236f5df6-87b6-488d-86cd-a1ed3a5adb81": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9950",
+"url": "https://gc.nh.gov/house/images/memberpics/409050.jpg"
+},
 "ocd-person/24af30d5-efc3-40b2-9493-b9ef94217ada": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11395",
 "url": "https://gc.nh.gov/house/images/memberpics/409208.jpg"
+},
+"ocd-person/2520dc46-648c-44d0-ba1f-fe09b17a9d8b": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377264",
+"url": "https://gc.nh.gov/house/images/memberpics/377264.jpg"
 },
 "ocd-person/25d71e57-9def-4149-8257-2bfb3c5e5415": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10769",
@@ -176,6 +248,10 @@
 "ocd-person/26d443c0-53fe-480b-bf4c-7b7a28a109e9": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=573",
 "url": "https://gc.nh.gov/house/images/memberpics/376814.jpg"
+},
+"ocd-person/27254294-07b6-4c08-90be-466800c312bc": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=408537",
+"url": "https://gc.nh.gov/house/images/memberpics/408537.jpg"
 },
 "ocd-person/27343a14-0487-4a7a-8ddd-1e0991c4a694": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_andrew_ireland_1",
@@ -193,6 +269,18 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=423",
 "url": "https://gc.nh.gov/house/images/memberpics/375014.jpg"
 },
+"ocd-person/2830876f-1a4d-4332-ae2a-a97607c4e1b9": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=372557",
+"url": "https://gc.nh.gov/house/images/memberpics/372557.jpg"
+},
+"ocd-person/28d59199-5bae-46fe-99f3-ec78e330cdeb": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=376498",
+"url": "https://gc.nh.gov/house/images/memberpics/376498.jpg"
+},
+"ocd-person/28ef2003-b65a-4c46-92f1-b777498c5a00": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9871",
+"url": "https://gc.nh.gov/house/images/memberpics/408973.jpg"
+},
 "ocd-person/2a0b391a-a59d-4b7f-907b-87980c2714d8": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_shane_lindauer_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_shane_lindauer_1.jpg"
@@ -201,6 +289,14 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?member=376826",
 "url": "https://gc.nh.gov/house/images/memberpics/376826.jpg"
 },
+"ocd-person/2a474f9c-7a7d-4d4f-8c7c-73ade8e11ad8": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=8351",
+"url": "https://gc.nh.gov/house/images/memberpics/408351.jpg"
+},
+"ocd-person/2bf4a05c-14f0-4916-964b-48bdb20f4fdd": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10678",
+"url": "https://gc.nh.gov/house/images/memberpics/409188.jpg"
+},
 "ocd-person/2c42e95c-0192-4910-9fc6-8a43b58c6467": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=377070",
 "url": "https://gc.nh.gov/house/images/memberpics/377070.jpg"
@@ -208,6 +304,10 @@
 "ocd-person/2ca76c73-5db4-499b-b718-c83294b5f68e": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_mike_aylesworth_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_mike_aylesworth_1.jpg"
+},
+"ocd-person/2cc808df-0763-4807-9a67-b53a1764f84c": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10691",
+"url": "https://gc.nh.gov/house/images/memberpics/409096.jpg"
 },
 "ocd-person/2d517236-2a88-435f-bc1f-ce09de86c6f9": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_eric_bassler_1",
@@ -221,13 +321,29 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11235",
 "url": "https://gc.nh.gov/house/images/memberpics/409211.jpg"
 },
+"ocd-person/31d4d765-be08-4393-8e9a-21444cf8b411": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377163",
+"url": "https://gc.nh.gov/house/images/memberpics/377163.jpg"
+},
 "ocd-person/31e633fb-0fd5-43e8-8a18-2bd0c1d6bca9": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=9873",
 "url": "https://gc.nh.gov/house/images/memberpics/408975.jpg"
 },
+"ocd-person/31f696d4-f806-4eb3-a8ce-5b1d2a2eba93": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=376635",
+"url": "https://gc.nh.gov/house/images/memberpics/376635.jpg"
+},
+"ocd-person/3427853b-656d-4c4e-9857-acb92e08187d": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=11184",
+"url": "https://gc.nh.gov/house/images/memberpics/409298.jpg"
+},
 "ocd-person/344cb784-deed-4671-94f1-0616555296e3": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_michael_karickhoff_1027",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_michael_karickhoff_1027.jpg"
+},
+"ocd-person/34a4f745-0a57-454d-acc0-598c6fcc35ce": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10030",
+"url": "https://gc.nh.gov/house/images/memberpics/409278.jpg"
 },
 "ocd-person/3564d02c-d1d7-4c46-87b7-dbc1c5f1dc14": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_alaina_shonkwiler_1",
@@ -241,6 +357,10 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_christopher_judy_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_christopher_judy_1.jpg"
 },
+"ocd-person/35bc8d7d-92ae-41de-95eb-d515df5b9e9b": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=863",
+"url": "https://gc.nh.gov/house/images/memberpics/377259.jpg"
+},
 "ocd-person/35c51630-9b9c-411a-9b98-0842cb6093df": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=372375",
 "url": "https://gc.nh.gov/house/images/memberpics/372375.jpg"
@@ -248,6 +368,10 @@
 "ocd-person/36eee284-6fc9-4b03-9b5c-012b5fdd6995": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10781",
 "url": "https://gc.nh.gov/house/images/memberpics/409105.jpg"
+},
+"ocd-person/36fb226e-9ed4-483f-a254-141baf18d295": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=408546",
+"url": "https://gc.nh.gov/house/images/memberpics/408546.jpg"
 },
 "ocd-person/3787c84d-f615-4e9d-bac8-42f86ea308db": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=408392",
@@ -264,6 +388,10 @@
 "ocd-person/39798614-3cb2-40b7-adad-4f5c53ff59e5": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_greg_taylor_976",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_greg_taylor_976.jpg"
+},
+"ocd-person/3ab49eaa-77a6-4e6e-85a5-24812e78ae7a": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=904",
+"url": "https://gc.nh.gov/house/images/memberpics/377314.jpg"
 },
 "ocd-person/3b11dc06-256a-430c-9f75-7ebe69267e4d": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10733",
@@ -321,13 +449,29 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_jeff_raatz_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_jeff_raatz_1.jpg"
 },
+"ocd-person/433c67d6-bfdc-410e-87e2-463c93d55a17": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377257",
+"url": "https://gc.nh.gov/house/images/memberpics/377257.jpg"
+},
+"ocd-person/44b33c8b-b7ee-41e3-a7a4-601a53746e36": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=11345",
+"url": "https://gc.nh.gov/house/images/memberpics/409268.jpg"
+},
 "ocd-person/45d8ea46-0d3f-4a80-bf4e-ca016bd458a8": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_edward_delaney_988",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_edward_delaney_988.jpg"
 },
+"ocd-person/461c9024-c8c3-44a5-91d6-015a6587db5f": {
+"source": "https://gc.nh.gov/senate/members/webpages/district19.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/19.jpg"
+},
 "ocd-person/4647c4f2-f1d1-4151-a85a-74db23a7fb5d": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_lori_goss_reaves_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_lori_goss_reaves_1.jpg"
+},
+"ocd-person/464c15d2-0b67-47e6-8c0a-fc556b336d4a": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9867",
+"url": "https://gc.nh.gov/house/images/memberpics/408969.jpg"
 },
 "ocd-person/47233e65-87c6-4a8b-ba37-271c2413615d": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10900",
@@ -345,6 +489,18 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10810",
 "url": "https://gc.nh.gov/house/images/memberpics/409109.jpg"
 },
+"ocd-person/4854b313-26e5-49a3-8095-76298f96ced3": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9874",
+"url": "https://gc.nh.gov/house/images/memberpics/408976.jpg"
+},
+"ocd-person/49453d65-a175-4c22-bc1f-878d02ea3d45": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=408564",
+"url": "https://gc.nh.gov/house/images/memberpics/408564.jpg"
+},
+"ocd-person/4a80db99-34b2-4d33-995b-41d889592bf3": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=5772",
+"url": "https://gc.nh.gov/house/images/memberpics/376501.jpg"
+},
 "ocd-person/4c3783ee-340d-4891-abf6-c4dfa6a030e3": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=974",
 "url": "https://gc.nh.gov/house/images/memberpics/373142.jpg"
@@ -356,6 +512,14 @@
 "ocd-person/4c6a4d79-307b-4e5f-9d63-ba4f60a6892c": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10785",
 "url": "https://gc.nh.gov/house/images/memberpics/409086.jpg"
+},
+"ocd-person/4c78e7fc-43a2-467b-abe3-6ba04ad8853e": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=408813",
+"url": "https://gc.nh.gov/house/images/memberpics/408813.jpg"
+},
+"ocd-person/4c8bec8a-e86d-4316-8b2e-2f8c4157cae5": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=6966",
+"url": "https://gc.nh.gov/house/images/memberpics/408947.jpg"
 },
 "ocd-person/4c9685ab-f2a4-46e0-980a-699bb01d26cf": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_ragen_hatcher_1",
@@ -377,17 +541,41 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=9920",
 "url": "https://gc.nh.gov/house/images/memberpics/409020.jpg"
 },
+"ocd-person/4febed48-b7fd-4b44-98e8-fb20de52968e": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377316",
+"url": "https://gc.nh.gov/house/images/memberpics/377316.jpg"
+},
+"ocd-person/50eaea14-c7e4-4aac-890e-bda69eb86978": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9878",
+"url": "https://gc.nh.gov/house/images/memberpics/408979.jpg"
+},
 "ocd-person/51d00dd2-d18c-4d77-9ad1-710016d30448": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_vanessa_summers_231",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_vanessa_summers_231.jpg"
+},
+"ocd-person/5330ad05-ce69-47c0-9093-6286233c7a7d": {
+"source": "https://gc.nh.gov/senate/members/webpages/district02.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/02.jpg"
 },
 "ocd-person/533fb85c-c4f0-41f3-9bc6-8b1c422a9693": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=9429",
 "url": "https://gc.nh.gov/house/images/memberpics/408942.jpg"
 },
+"ocd-person/538f12b2-0914-4107-9b08-6f498e7eec66": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10913",
+"url": "https://gc.nh.gov/house/images/memberpics/409265.jpg"
+},
 "ocd-person/552456a4-62fc-4f94-a9f9-1c5dd8ebe57a": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_garrett_bascom_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_garrett_bascom_1.jpg"
+},
+"ocd-person/554fe6ba-061a-413f-b2c7-c0e10c47ad01": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10692",
+"url": "https://gc.nh.gov/house/images/memberpics/409185.jpg"
+},
+"ocd-person/568a287b-89c6-44b7-a8e6-a5188ef7f9bc": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=779",
+"url": "https://gc.nh.gov/house/images/memberpics/377174.jpg"
 },
 "ocd-person/579982ee-0c20-4345-a08d-777f6723e67c": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11425",
@@ -409,6 +597,10 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_doug_miller_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_doug_miller_1.jpg"
 },
+"ocd-person/5c985922-36b3-4d80-986d-1f9c363920f1": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9907",
+"url": "https://gc.nh.gov/house/images/memberpics/409007.jpg"
+},
 "ocd-person/5ceabc0e-ec47-41b5-b014-5eddcdc154f3": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_john_bartlett_942",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_john_bartlett_942.jpg"
@@ -417,9 +609,17 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=9865",
 "url": "https://gc.nh.gov/house/images/memberpics/408967.jpg"
 },
+"ocd-person/5db11498-80a8-4136-9c50-2c7f1a2f6826": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377267",
+"url": "https://gc.nh.gov/house/images/memberpics/377267.jpg"
+},
 "ocd-person/5e19b0fa-7bdc-4732-826c-adf5fbad4e21": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_tyler_johnson_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_tyler_johnson_1.jpg"
+},
+"ocd-person/5e1bcd9f-9dd0-46b1-8c7f-b9e84bbba8e7": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=6938",
+"url": "https://gc.nh.gov/house/images/memberpics/409190.jpg"
 },
 "ocd-person/5f8f629e-daed-4a92-ab9b-98c4127d8a0e": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_spencer_deery_1",
@@ -433,6 +633,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11328",
 "url": "https://gc.nh.gov/house/images/memberpics/409232.jpg"
 },
+"ocd-person/61d2e8f3-f2b9-4357-81af-fe982ee1821f": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9134",
+"url": "https://gc.nh.gov/house/images/memberpics/408887.jpg"
+},
 "ocd-person/620d9d69-c8fb-47ad-ad25-1c1ef75c39dd": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=806",
 "url": "https://gc.nh.gov/house/images/memberpics/377203.jpg"
@@ -444,6 +648,18 @@
 "ocd-person/62edd52b-364d-4f60-a796-107ca302fdc5": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=947",
 "url": "https://gc.nh.gov/house/images/memberpics/376930.jpg"
+},
+"ocd-person/6328e7f7-d952-4d28-98b8-75a9a6f50c8d": {
+"source": "https://gc.nh.gov/senate/members/webpages/district07.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/07.jpg"
+},
+"ocd-person/64a835c6-0e89-411f-bc32-331e246b10f0": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10700",
+"url": "https://gc.nh.gov/house/images/memberpics/409155.jpg"
+},
+"ocd-person/6554d13d-8086-437d-8b44-e5a164b34933": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10034",
+"url": "https://gc.nh.gov/house/images/memberpics/409264.jpg"
 },
 "ocd-person/6629fcea-f482-4e63-872d-d2f8734502ca": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_bradford_barrett_1",
@@ -469,9 +685,25 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_la_keisha_jackson_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_la_keisha_jackson_1.jpg"
 },
+"ocd-person/6c90e0a1-d9d5-488c-a9a3-898ca5b0f9a4": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=408749",
+"url": "https://gc.nh.gov/house/images/memberpics/408749.jpg"
+},
 "ocd-person/6d4386a3-50ff-437f-bf9e-50faea1fd774": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10765",
 "url": "https://gc.nh.gov/house/images/memberpics/409070.jpg"
+},
+"ocd-person/6d43b165-fda9-4918-a2b7-ad66940062a0": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=408925",
+"url": "https://gc.nh.gov/house/images/memberpics/408925.jpg"
+},
+"ocd-person/6dfd683a-1f79-49db-95a9-07f4f9898a22": {
+"source": "https://gc.nh.gov/senate/members/webpages/district22.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/22.jpg"
+},
+"ocd-person/6e2bc564-5cd1-4f96-a265-4753b7f12ee1": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=901",
+"url": "https://gc.nh.gov/house/images/memberpics/377253.jpg"
 },
 "ocd-person/6f592f37-cac8-4bf0-b12c-3a86f9b444dc": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10347",
@@ -493,6 +725,14 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=9425",
 "url": "https://gc.nh.gov/house/images/memberpics/408930.jpg"
 },
+"ocd-person/72264eda-ca33-468c-bc9d-f745c55bce68": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=11452",
+"url": "https://gc.nh.gov/house/images/memberpics/409276.jpg"
+},
+"ocd-person/72ef654a-277a-4309-b0ae-08fee715af2c": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9896",
+"url": "https://gc.nh.gov/house/images/memberpics/408996.jpg"
+},
 "ocd-person/7403f289-e044-47ad-b594-05d174ec486e": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_danny_lopez_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_danny_lopez_1.jpg"
@@ -500,6 +740,10 @@
 "ocd-person/74acd892-bd86-453a-8a48-87954ad68c19": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_randy_novak_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_randy_novak_1.jpg"
+},
+"ocd-person/74d3b542-b2d0-426f-9835-0de12d5e4895": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10780",
+"url": "https://gc.nh.gov/house/images/memberpics/409174.jpg"
 },
 "ocd-person/7580d002-efd7-461a-80ee-06c82ab0db71": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_michelle_davis_1",
@@ -517,6 +761,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?member=376127",
 "url": "https://gc.nh.gov/house/images/memberpics/376127.jpg"
 },
+"ocd-person/77304532-17fb-4b2c-aed6-213a435e4a46": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=408613",
+"url": "https://gc.nh.gov/house/images/memberpics/408613.jpg"
+},
 "ocd-person/77ca15e6-ebe1-4ef5-8bc9-ed3dff861f38": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=408615",
 "url": "https://gc.nh.gov/house/images/memberpics/408615.jpg"
@@ -528,6 +776,10 @@
 "ocd-person/7aea558c-2623-446e-9870-9ee2b8fe5e47": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_scott_baldwin_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_scott_baldwin_1.jpg"
+},
+"ocd-person/7cc1d333-efac-47fb-a109-98113c762790": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9910",
+"url": "https://gc.nh.gov/house/images/memberpics/409010.jpg"
 },
 "ocd-person/7daef9db-7675-4d8e-8e78-b943a24fd5b7": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_alex_zimmerman_1",
@@ -541,6 +793,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=856",
 "url": "https://gc.nh.gov/house/images/memberpics/377303.jpg"
 },
+"ocd-person/7ec573c3-d961-4d08-a71c-d239490b5c1a": {
+"source": "https://gc.nh.gov/senate/members/webpages/district16.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/16.jpg"
+},
 "ocd-person/7ef7472f-0bda-4708-9239-76adeca1e87e": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=376807",
 "url": "https://gc.nh.gov/house/images/memberpics/376807.jpg"
@@ -548,6 +804,18 @@
 "ocd-person/8015d8e4-78cd-41a5-93f9-f6a704910c2f": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10670",
 "url": "https://gc.nh.gov/house/images/memberpics/409062.jpg"
+},
+"ocd-person/81a14b0b-f5dd-4e7a-b500-c9dc0a56c2be": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=375692",
+"url": "https://gc.nh.gov/house/images/memberpics/375692.jpg"
+},
+"ocd-person/8297edd2-5298-4cef-b2ab-75d4f9fa5a31": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=11314",
+"url": "https://gc.nh.gov/house/images/memberpics/409302.jpg"
+},
+"ocd-person/84f79859-fef0-441d-80bb-5edeafc70e78": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=376991",
+"url": "https://gc.nh.gov/house/images/memberpics/376991.jpg"
 },
 "ocd-person/84fef36b-d3a0-4bb1-9458-7e7b165a51ff": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10783",
@@ -569,6 +837,14 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?member=376139",
 "url": "https://gc.nh.gov/house/images/memberpics/376139.jpg"
 },
+"ocd-person/8698b473-ea4e-4126-8766-a2b5b5878702": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=408808",
+"url": "https://gc.nh.gov/house/images/memberpics/408808.jpg"
+},
+"ocd-person/86b31d04-3a4b-4199-b10e-27bd337f0a34": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=376166",
+"url": "https://gc.nh.gov/house/images/memberpics/376166.jpg"
+},
 "ocd-person/86b7914b-08e6-4ac7-bcd6-b4afa4dceb09": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_vernon_smith_230",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_vernon_smith_230.jpg"
@@ -581,9 +857,17 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_timothy_obrien_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_timothy_obrien_1.jpg"
 },
+"ocd-person/88428a5a-4af6-40b8-a4ff-c2ea283b758f": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9905",
+"url": "https://gc.nh.gov/house/images/memberpics/409005.jpg"
+},
 "ocd-person/8b2a92f1-4b70-4dfc-8f4f-789aca1b5e8b": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_renee_pack_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_renee_pack_1.jpg"
+},
+"ocd-person/8c0d6811-045b-46ca-91c6-86e360249246": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10706",
+"url": "https://gc.nh.gov/house/images/memberpics/409131.jpg"
 },
 "ocd-person/8c8f7869-329e-4063-ab55-30e4eca00529": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_james_buck_124",
@@ -593,6 +877,14 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_cherrish_pryor_990",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_cherrish_pryor_990.jpg"
 },
+"ocd-person/8dc59c94-caba-41b2-a6ba-6bca0f595118": {
+"source": "https://gc.nh.gov/senate/members/webpages/district09.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/09.jpg"
+},
+"ocd-person/8e013e93-3dd2-4530-a42f-d9ba62ea5f04": {
+"source": "https://gc.nh.gov/senate/members/webpages/district10.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/10.jpg"
+},
 "ocd-person/8efd1438-4fbb-4e6a-ab55-73222f232022": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11407",
 "url": "https://gc.nh.gov/house/images/memberpics/409213.jpg"
@@ -601,6 +893,14 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_chris_jeter_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_chris_jeter_1.jpg"
 },
+"ocd-person/8f685697-5fb0-4966-8cd0-ad3059650f8d": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9860",
+"url": "https://gc.nh.gov/house/images/memberpics/408962.jpg"
+},
+"ocd-person/9089a509-1f26-4770-adc6-199ed716e692": {
+"source": "https://gc.nh.gov/senate/members/webpages/district08.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/08.jpg"
+},
 "ocd-person/91572a47-dcdf-4be5-8fec-99630da33a39": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_ron_alting_538",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_ron_alting_538.jpg"
@@ -608,6 +908,14 @@
 "ocd-person/915a097c-1280-478b-b200-0903e323e9e5": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=8314",
 "url": "https://gc.nh.gov/house/images/memberpics/408314.jpg"
+},
+"ocd-person/91c36b59-79ca-4370-b855-43c3d1c78b61": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10716",
+"url": "https://gc.nh.gov/house/images/memberpics/409184.jpg"
+},
+"ocd-person/925608b2-8d23-4186-85f6-4c50f334374d": {
+"source": "https://gc.nh.gov/senate/members/webpages/district24.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/24.jpg"
 },
 "ocd-person/93179238-e90a-433f-bafb-72333aa7c9ef": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10704",
@@ -629,6 +937,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=9923",
 "url": "https://gc.nh.gov/house/images/memberpics/409023.jpg"
 },
+"ocd-person/9839219c-e885-4957-99e8-01ebb78583de": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=968",
+"url": "https://gc.nh.gov/house/images/memberpics/376994.jpg"
+},
 "ocd-person/98849cb4-9559-40c1-bd56-414eaef4e22a": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_jennifer_meltzer_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_jennifer_meltzer_1.jpg"
@@ -636,6 +948,10 @@
 "ocd-person/98feacbe-3be5-407e-a437-66d65a836a5e": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_sue_errington_866",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_sue_errington_866.jpg"
+},
+"ocd-person/9d10ccec-b571-4eea-b025-9ed7634b6516": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=408388",
+"url": "https://gc.nh.gov/house/images/memberpics/408388.jpg"
 },
 "ocd-person/9e0a9394-7bcc-451a-9ae1-439248598eae": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10782",
@@ -657,6 +973,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?member=377087",
 "url": "https://gc.nh.gov/house/images/memberpics/377087.jpg"
 },
+"ocd-person/a0a8c9d8-1f27-4d28-a249-8a5856ea5c05": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377258",
+"url": "https://gc.nh.gov/house/images/memberpics/377258.jpg"
+},
 "ocd-person/a0b2ce58-2c2d-4b71-a9e2-7b8ae153d53f": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_susan_glick_1048",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_susan_glick_1048.jpg"
@@ -673,13 +993,25 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_christine_campbell_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_christine_campbell_1.jpg"
 },
+"ocd-person/a365b40c-5682-4627-ae84-764e7da7219e": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10620",
+"url": "https://gc.nh.gov/house/images/memberpics/409169.jpg"
+},
 "ocd-person/a48f9631-3436-4445-b8fc-87c143f373cd": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_lonnie_randolph_160",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_lonnie_randolph_160.jpg"
 },
+"ocd-person/a56b0587-b57f-4dbb-a977-ba82c714a379": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10653",
+"url": "https://gc.nh.gov/house/images/memberpics/409170.jpg"
+},
 "ocd-person/a5c26055-cf9f-4d9c-979a-f8964c48c4da": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_greg_goode_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_greg_goode_1.jpg"
+},
+"ocd-person/a6790cd1-6b7a-48f9-b48c-b298929578a4": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=531",
+"url": "https://gc.nh.gov/house/images/memberpics/376668.jpg"
 },
 "ocd-person/a67ee82c-450c-49ed-8862-f58e34a3dfbb": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_kyle_miller_1",
@@ -729,17 +1061,37 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_wendy_mcnamara_1046",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_wendy_mcnamara_1046.jpg"
 },
+"ocd-person/ac414b7c-45dc-48b6-9530-eaa8e80b124f": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9117",
+"url": "https://gc.nh.gov/house/images/memberpics/408878.jpg"
+},
 "ocd-person/ac6ce16b-a462-4727-8e4b-724c7c19e58c": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=502",
 "url": "https://gc.nh.gov/house/images/memberpics/376553.jpg"
+},
+"ocd-person/acb20216-f193-42e1-9304-2b1d3572e61d": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=7144",
+"url": "https://gc.nh.gov/house/images/memberpics/407144.jpg"
 },
 "ocd-person/acd45b79-7930-459f-8118-70b9574ba481": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_randy_maxwell_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_randy_maxwell_1.jpg"
 },
+"ocd-person/ae3d6133-98b5-444e-b95e-2edc2f5302dc": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=376841",
+"url": "https://gc.nh.gov/house/images/memberpics/376841.jpg"
+},
+"ocd-person/b089786f-4435-4822-a7d6-3725cca787bf": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377251",
+"url": "https://gc.nh.gov/house/images/memberpics/377251.jpg"
+},
 "ocd-person/b0df7728-b702-4448-b36e-e09cdacbd16d": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11426",
 "url": "https://gc.nh.gov/house/images/memberpics/409229.jpg"
+},
+"ocd-person/b12abcbf-fbbe-4464-854e-6960b024e62a": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377023",
+"url": "https://gc.nh.gov/house/images/memberpics/377023.jpg"
 },
 "ocd-person/b14568dd-d9f5-4557-8ccd-0d000c231650": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10762",
@@ -761,6 +1113,14 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11218",
 "url": "https://gc.nh.gov/house/images/memberpics/409250.jpg"
 },
+"ocd-person/b4735fd9-309f-40b0-a554-c646dde34fc1": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377271",
+"url": "https://gc.nh.gov/house/images/memberpics/377271.jpg"
+},
+"ocd-person/b50abef6-0b19-4d5c-97c9-f757f3b571ad": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377007",
+"url": "https://gc.nh.gov/house/images/memberpics/377007.jpg"
+},
 "ocd-person/b51774f3-49ab-4d3f-b103-683491aa57c4": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11392",
 "url": "https://gc.nh.gov/house/images/memberpics/409214.jpg"
@@ -781,6 +1141,10 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_nick_mckinley_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_nick_mckinley_1.jpg"
 },
+"ocd-person/b5f897f3-cce8-43b0-a130-f98d0d88da8e": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=920",
+"url": "https://gc.nh.gov/house/images/memberpics/377269.jpg"
+},
 "ocd-person/b6be97c1-d574-443d-b493-224dcb6e2a7f": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_vaneta_becker_228",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_vaneta_becker_228.jpg"
@@ -796,6 +1160,14 @@
 "ocd-person/b89dda18-b7c5-4184-b6d9-0bff9bed045e": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10702",
 "url": "https://gc.nh.gov/house/images/memberpics/409065.jpg"
+},
+"ocd-person/b99b0bbb-4710-43c7-a6b5-0e04524eedf0": {
+"source": "https://gc.nh.gov/senate/members/webpages/district12.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/12.jpg"
+},
+"ocd-person/b9b6f587-2395-497d-8f04-dfaae1b3d7f4": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10726",
+"url": "https://gc.nh.gov/house/images/memberpics/409156.jpg"
 },
 "ocd-person/ba72879f-42bd-4735-a3e0-d5edd0358f98": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_fady_qaddoura_1",
@@ -829,6 +1201,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?member=408479",
 "url": "https://gc.nh.gov/house/images/memberpics/408479.jpg"
 },
+"ocd-person/c20b7693-7f2c-4646-af7f-d57518edd1a4": {
+"source": "https://gc.nh.gov/senate/members/webpages/district21.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/21.jpg"
+},
 "ocd-person/c2c98fe8-fef2-4d38-93f6-9eff4d591bed": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_james_tomes_1041",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_james_tomes_1041.jpg"
@@ -837,9 +1213,17 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10037",
 "url": "https://gc.nh.gov/house/images/memberpics/409248.jpg"
 },
+"ocd-person/c344ed7a-6fea-4f17-9c48-4e27d67bebc8": {
+"source": "https://gc.nh.gov/senate/members/webpages/district03.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/03.jpg"
+},
 "ocd-person/c3c9bb99-9512-4bec-be04-d8b29ea96f3e": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=377307",
 "url": "https://gc.nh.gov/house/images/memberpics/377307.jpg"
+},
+"ocd-person/c4122c6a-ed23-492e-b813-59a0fed1ec86": {
+"source": "https://gc.nh.gov/senate/members/webpages/district17.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/17.jpg"
 },
 "ocd-person/c46f0617-3009-41d2-97e3-a51004d83430": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11171",
@@ -861,6 +1245,14 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_matthew_pierce_708",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_matthew_pierce_708.jpg"
 },
+"ocd-person/c67b2f9d-8f52-4ce4-b613-781763f0bfe4": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=11350",
+"url": "https://gc.nh.gov/house/images/memberpics/409284.jpg"
+},
+"ocd-person/c715d154-3822-42b6-ab75-73181ac7be0a": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=8408",
+"url": "https://gc.nh.gov/house/images/memberpics/408408.jpg"
+},
 "ocd-person/c85e3c8a-f2b9-40d5-a830-7c59a1328bf4": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10352",
 "url": "https://gc.nh.gov/house/images/memberpics/409056.jpg"
@@ -877,6 +1269,10 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_robb_greene_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_robb_greene_1.jpg"
 },
+"ocd-person/cd3ca080-a00e-4ad2-a5c4-897d8939c32b": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10887",
+"url": "https://gc.nh.gov/house/images/memberpics/409219.jpg"
+},
 "ocd-person/ce051501-985a-4008-913f-38b1b05351c6": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11194",
 "url": "https://gc.nh.gov/house/images/memberpics/409216.jpg"
@@ -888,6 +1284,10 @@
 "ocd-person/ce2c81c3-e2d6-4394-b960-8787d896bfe5": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_ed_charbonneau_919",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_ed_charbonneau_919.jpg"
+},
+"ocd-person/cf24defe-6df3-49f3-88ca-c6774b144f19": {
+"source": "https://gc.nh.gov/senate/members/webpages/district04.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/04.jpg"
 },
 "ocd-person/d01b6bbc-9c5e-4479-afd6-3e7410946367": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_edward_clere_984",
@@ -908,6 +1308,14 @@
 "ocd-person/d2667b82-c381-495d-b533-c70a9ae92ec0": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_todd_huston_1114",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_todd_huston_1114.jpg"
+},
+"ocd-person/d347f91a-d60c-48a2-b78b-8e387e7b38a1": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=2458",
+"url": "https://gc.nh.gov/house/images/memberpics/801430.jpg"
+},
+"ocd-person/d3c437bd-532d-458b-961f-4f6dccec1e4b": {
+"source": "https://gc.nh.gov/senate/members/webpages/district23.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/23.jpg"
 },
 "ocd-person/d3dab509-1268-4b4f-b363-98932002bf2e": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=375829",
@@ -937,6 +1345,10 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_kyle_walker_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_kyle_walker_1.jpg"
 },
+"ocd-person/da5fb901-d16d-430f-b5cb-7ab556f8d4ee": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=408359",
+"url": "https://gc.nh.gov/house/images/memberpics/408359.jpg"
+},
 "ocd-person/da8afc87-2b9a-4544-8fb9-2f03f426a451": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_dale_devon_1108",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_dale_devon_1108.jpg"
@@ -945,6 +1357,18 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10640",
 "url": "https://gc.nh.gov/house/images/memberpics/409116.jpg"
 },
+"ocd-person/db4dc6cd-8c68-487f-a1e3-dd80995ba786": {
+"source": "https://gc.nh.gov/senate/members/webpages/district15.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/15.jpg"
+},
+"ocd-person/db63311e-bd1c-454a-8d9f-7e89cf645a72": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=11192",
+"url": "https://gc.nh.gov/house/images/memberpics/409262.jpg"
+},
+"ocd-person/dbf39ca6-e569-4078-b150-f63c51784d80": {
+"source": "https://gc.nh.gov/senate/members/webpages/district18.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/18.jpg"
+},
 "ocd-person/dc07e0d2-7372-46c2-967c-878ec522879d": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_chris_garten_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_chris_garten_1.jpg"
@@ -952,6 +1376,10 @@
 "ocd-person/dcba8890-86e8-4a0c-a4a5-77b2fa98a267": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_john_prescott_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_john_prescott_1.jpg"
+},
+"ocd-person/de206392-deba-4ecf-96a3-33494c415417": {
+"source": "https://gc.nh.gov/senate/members/webpages/district05.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/05.jpg"
 },
 "ocd-person/de8891e6-5b3f-4fb5-8c5d-63ab84c70e59": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=408299",
@@ -985,9 +1413,21 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_joanna_king_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_joanna_king_1.jpg"
 },
+"ocd-person/e2f9dd7e-b221-4cf0-b7de-5daa70658669": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=374470",
+"url": "https://gc.nh.gov/house/images/memberpics/374470.jpg"
+},
+"ocd-person/e325954b-c90e-4b1e-aadb-3f5cc7ec1671": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377187",
+"url": "https://gc.nh.gov/house/images/memberpics/377187.jpg"
+},
 "ocd-person/e3cfa300-8d75-4217-9cc4-371aca7f77dd": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_cindy_ledbetter_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_cindy_ledbetter_1.jpg"
+},
+"ocd-person/e44fbca0-a34c-4b73-aaa6-872b471b9031": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10667",
+"url": "https://gc.nh.gov/house/images/memberpics/409129.jpg"
 },
 "ocd-person/e4588f99-2084-4b0f-9260-f73a8f6aeb62": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_cory_criswell_1",
@@ -996,6 +1436,10 @@
 "ocd-person/e4ac4259-d405-4839-af31-6c409719065c": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10677",
 "url": "https://gc.nh.gov/house/images/memberpics/409061.jpg"
+},
+"ocd-person/e6443187-eb51-42eb-8bd7-349ed0ba9641": {
+"source": "https://gc.nh.gov/senate/members/webpages/district06.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/06.jpg"
 },
 "ocd-person/e657ef2c-bfc3-4a08-99fe-4456be3bfe2a": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=377289",
@@ -1009,9 +1453,25 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_tony_isa_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_tony_isa_1.jpg"
 },
+"ocd-person/e7f37a7a-0f05-4fd3-944d-be2c41cc200b": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10641",
+"url": "https://gc.nh.gov/house/images/memberpics/409187.jpg"
+},
+"ocd-person/e849b9fb-0e1d-4ed5-b684-2a6b3520be6a": {
+"source": "https://gc.nh.gov/senate/members/webpages/district01.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/01.jpg"
+},
+"ocd-person/e94c1d98-5454-40a2-8293-ee0998fee8ca": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=375453",
+"url": "https://gc.nh.gov/house/images/memberpics/375453.jpg"
+},
 "ocd-person/ea2c35cb-7071-43de-8dc6-e91756d03f11": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_ben_smaltz_1118",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_ben_smaltz_1118.jpg"
+},
+"ocd-person/ea8d6a3b-8312-4ffe-a85a-e8a9776ec560": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10694",
+"url": "https://gc.nh.gov/house/images/memberpics/409150.jpg"
 },
 "ocd-person/ea9905ae-ca94-4184-853c-d7d622dd46ee": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_alex_burton_1",
@@ -1025,9 +1485,21 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_dave_heine_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_dave_heine_1.jpg"
 },
+"ocd-person/edcefea3-7cd4-4128-92ef-b22bc4a7c0b4": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=376869",
+"url": "https://gc.nh.gov/house/images/memberpics/376869.jpg"
+},
+"ocd-person/ef41a7dd-a84f-47db-b794-2a6c6be48771": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=377147",
+"url": "https://gc.nh.gov/house/images/memberpics/377147.jpg"
+},
 "ocd-person/efa78779-f35e-49fb-8b6b-5cccd00c870a": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_karen_engleman_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_karen_engleman_1.jpg"
+},
+"ocd-person/f1292af8-a209-4ff7-87b5-086acddcc10e": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=10832",
+"url": "https://gc.nh.gov/house/images/memberpics/409291.jpg"
 },
 "ocd-person/f1571a79-9c64-42b2-82d2-ec9f512722eb": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_chris_may_1",
@@ -1041,13 +1513,25 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_andrea_hunley_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_andrea_hunley_1.jpg"
 },
+"ocd-person/f3e949ce-6d98-4826-bbca-08039cea4ea4": {
+"source": "https://gc.nh.gov/senate/members/webpages/district13.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/13.jpg"
+},
 "ocd-person/f47878eb-66fe-4d01-92ea-4d3190c6183c": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=376657",
 "url": "https://gc.nh.gov/house/images/memberpics/376657.jpg"
 },
+"ocd-person/f67d5fcc-0dac-4bf0-b1ab-b63f73162d0b": {
+"source": "https://gc.nh.gov/house/members/member.aspx?member=376984",
+"url": "https://gc.nh.gov/house/images/memberpics/376984.jpg"
+},
 "ocd-person/f96a072d-9add-44b0-8028-0ec057f31f52": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=676",
 "url": "https://gc.nh.gov/house/images/memberpics/377068.jpg"
+},
+"ocd-person/fa004123-5b0b-4019-8f74-8c43570c388c": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9999",
+"url": "https://gc.nh.gov/house/images/memberpics/409182.jpg"
 },
 "ocd-person/facb5409-244f-4381-8452-e6a1078bb1c5": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=377079",
@@ -1082,7 +1566,5 @@
 "url": "https://gc.nh.gov/house/images/memberpics/409110.jpg"
 }
 },
-"review": [
-"- NH Charlie Foote (`charlie-foote`): photo didn't load: https://gc.nh.gov/house/images/memberpics/409096.jpg"
-]
+"review": []
 }
