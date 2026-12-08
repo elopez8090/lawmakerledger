@@ -1,4 +1,4 @@
-# New York committee matching review (2026-12-07)
+# New York committee matching review (2026-12-08)
 
 Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer_id,action[add|remove],note).
 
