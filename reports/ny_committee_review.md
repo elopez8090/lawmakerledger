@@ -1,4 +1,4 @@
-# New York committee matching review (2026-12-10)
+# New York committee matching review (2026-12-11)
 
 Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer_id,action[add|remove],note).
 
@@ -17,7 +17,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 ## Committees counted by name match only (not on the BOE candidate list) - spot check these
 
 - Ari Brown (lower, district 20): Eric Ari Brown For Assembly (382266)
-- Chris Tague (lower, district 102): Friends of Chris Tague 2026 (527663)
+- Chris Tague (lower, district 102): Friends of Chris Tague (527663)
 - Gary Pretlow (lower, district 89): Friends Of James Gary Pretlow (19923)
 - George Alvarez (lower, district 78): George Alvarez for NY 2026 (456157); George Alvarez for NY (382267)
 - Jeffrey Dinowitz (lower, district 81): Assemblyman Jeffrey Dinowitz 2024 (309170)
@@ -71,7 +71,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Chris Eachus (lower, district 99): Eachus For Assembly (382458); Eachus for Assembly 99 (456165)
 - Chris Friend (lower, district 124): Committee To Elect Christopher S. Friend (4914)
 - Chris Ryan (upper, district 50): Chris Ryan for CNY (403928); Chris Ryan for CNY 26 (445987)
-- Chris Tague (lower, district 102): Friends of Chris Tague (414335); Friends of Chris Tague 2026 (527663)
+- Chris Tague (lower, district 102): Friends of Chris Tague (414335); Friends of Chris Tague (527663)
 - Claire Valdez (lower, district 37): Claire for Queens 2026 (445966)
 - Clyde Vanel (lower, district 33): Elect Vanel (275)
 - Cordell Cleare (upper, district 30): Cleare for New York (414451)
@@ -226,7 +226,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Steve Chan (upper, district 17): Steve Chan for NY Senate (414540); CHAN26 (496606)
 - Steve Hawley (lower, district 139): Hawley for NY (414279)
 - Steve Otis (lower, district 91): Friends Of Steve Otis (14718)
-- Steve Rhoads (upper, district 5): Steve Rhoads for Senate 2026 (445867)
+- Steve Rhoads (upper, district 5): Steve Rhoads for Senate (445867)
 - Steve Stern (lower, district 10): Friends of Steve Stern 2024 (414578); Friends of Steve Stern (538532)
 - Steven Raga (lower, district 30): Raga for New York (404044)
 - Toby Stavisky (upper, district 11): Friends of Toby Stavisky 2024 (371929); Friends of Toby Stavisky 2026 (445875)

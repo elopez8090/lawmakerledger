@@ -1,4 +1,4 @@
-# New York financial disclosure links review (2026-12-03)
+# New York financial disclosure links review (2026-12-11)
 
 Fixes go in pipeline/overrides/ny_disclosures.csv (legislator_slug,url,action[add|remove],note).
 
