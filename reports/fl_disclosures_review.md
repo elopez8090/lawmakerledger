@@ -1,4 +1,4 @@
-# Florida financial disclosure review (2026-12-04)
+# Florida financial disclosure review (2026-12-12)
 
 Fixes: pipeline/overrides/fl_disclosures.csv (legislator_slug,filer_user_id,action,note).
 
@@ -157,7 +157,7 @@ Fixes: pipeline/overrides/fl_disclosures.csv (legislator_slug,filer_user_id,acti
 - Nick DiCeglie (upper 18, `nick-diceglie`): 2025 net worth $4,956,671.90; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1068020
 - Omar Blanco (lower 115, `omar-blanco`): 2025 net worth $1,635,678.02; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1084441
 - Patt Maney (lower 4, `patt-maney`): 2025 net worth $2,482,389.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1067888
-- Paula Stark (lower 47, `paula-stark`): 2025 net worth $497,900.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1088689
+- Paula Stark (lower 47, `paula-stark`): 2026 net worth $494,900.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1122392
 - Peggy Gossett-Seidman (lower 91, `peggy-gossett-seidman`): 2025 net worth $28,306,366.34; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1086641
 - RaShon Young (lower 40, `rashon-young`): no net worth read (7 filings)
 - Rachel Plakon (lower 36, `rachel-plakon`): 2025 net worth $4,093,097.00; assets listed $0.00; liabilities $0.00 — https://disclosure.floridaethics.gov/Report/PrintForm/?filingId=1083535
