@@ -1,4 +1,4 @@
-# Florida campaign money review (2026-12-11)
+# Florida campaign money review (2026-12-13)
 
 Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add|remove],note).
 
