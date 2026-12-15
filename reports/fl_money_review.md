@@ -1,4 +1,4 @@
-# Florida campaign money review (2026-12-13)
+# Florida campaign money review (2026-12-15)
 
 Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add|remove],note).
 
@@ -112,7 +112,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Kiyan Michael: $12,859.06 from 22 contributions; account Michael, Kiyan Helen (REP)(STR)
 - Kristen Arrington: $44,100.00 from 50 contributions; account Arrington, Kristen Aston (DEM)(STS)
 - LaVon Bracy Davis: $16,350.00 from 19 contributions; account Bracy Davis, LaVon  (DEM)(STS)
-- Leonard Spencer: $169,893.02 from 366 contributions; account Spencer, Leonard  (DEM)(STR)
+- Leonard Spencer: $190,758.28 from 373 contributions; account Spencer, Leonard  (DEM)(STR)
 - Linda Chaney: $267,336.71 from 230 contributions; account Chaney, Linda  (REP)(STR)
 - Lindsay Cross: $72,781.35 from 300 contributions; account Cross, Lindsay  (DEM)(STR)
 - Lisa Dunkley: $30,858.20 from 25 contributions; account Dunkley, Lisa  (DEM)(STR)
