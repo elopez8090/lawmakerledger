@@ -1,4 +1,4 @@
-# New York committee matching review (2026-12-17)
+# New York committee matching review (2026-12-19)
 
 Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer_id,action[add|remove],note).
 
@@ -167,7 +167,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - MaryJane Shimsky (lower, district 92): Shimsky 4 Assembly (382487); Shimsky for Assembly 2026 (456300)
 - Matt Simpson (lower, district 114): Friends of Matt Simpson (21930)
 - Matt Slater (lower, district 94): Friends of Matt Slater 2026 (456155)
-- Micah Lasher (lower, district 69): Friends of Micah Lasher (496527); Micah Lasher for Assembly (414290)
+- Micah Lasher (lower, district 69): Micah Lasher for Assembly (414290); Friends of Micah Lasher (496527)
 - Michael Benedetto (lower, district 82): Benedetto for the Bronx (371608)
 - Michael Cashman (lower, district 115): Cashman for Assembly (538816)
 - Michael Durso (lower, district 9): Friends of Michael Durso (13466)
