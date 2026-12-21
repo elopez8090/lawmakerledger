@@ -1,13 +1,60 @@
-# Official photo review (2026-12-14)
+# Official photo review (2026-12-21)
 
 - NH: 243 of 406 legislators have an official photo
 - IN: 114 of 150 legislators have an official photo
 - OK: 124 of 146 legislators have an official photo
-- LA: 141 of 141 legislators have an official photo
+- LA: 140 of 141 legislators have an official photo
 - MI: 135 of 148 legislators have an official photo
 
-## Not used - check by hand (35)
+## Not used - check by hand (82)
 
+- NH Kevin Avard (`kevin-avard`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district12.aspx
+- NH Dan Innis (`dan-innis`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district07.aspx
+- NH Tim Lang (`tim-lang`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district02.aspx
+- NH Tim McGough (`tim-mcgough`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district11.aspx
+- NH Keith Murphy (`keith-murphy`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district16.aspx
+- NH Denise Ricciardi (`denise-ricciardi`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district09.aspx
+- NH Cindy Rosenwald (`cindy-rosenwald`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district13.aspx
+- NH Victoria Sullivan (`victoria-sullivan`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district18.aspx
+- NH Ruth Ward (`ruth-ward`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district08.aspx
+- IN Wes Bennett (`wes-bennett`): no member with this chamber, district and last name in the IGA list
+- IN Racheal Bleicher (`racheal-bleicher`): no member with this chamber, district and last name in the IGA list
+- IN David Boyd (`david-boyd`): no member with this chamber, district and last name in the IGA list
+- IN Lauren Cole (`lauren-cole`): no member with this chamber, district and last name in the IGA list
+- IN Will Colteryahn (`will-colteryahn`): no member with this chamber, district and last name in the IGA list
+- IN Paula Davis (`paula-davis`): no member with this chamber, district and last name in the IGA list
+- IN Scott Fluhr (`scott-fluhr`): no member with this chamber, district and last name in the IGA list
+- IN Lindsay Gramlich (`lindsay-gramlich`): no member with this chamber, district and last name in the IGA list
+- IN Sara Gullion (`sara-gullion`): no member with this chamber, district and last name in the IGA list
+- IN Shelly Henry (`shelly-henry`): no member with this chamber, district and last name in the IGA list
+- IN Jarren Hurt (`jarren-hurt`): no member with this chamber, district and last name in the IGA list
+- IN Amy Kippenbrock (`amy-kippenbrock`): no member with this chamber, district and last name in the IGA list
+- IN Ryan Kominakis (`ryan-kominakis`): no member with this chamber, district and last name in the IGA list
+- IN Misti Meehan (`misti-meehan`): no member with this chamber, district and last name in the IGA list
+- IN Nick Neal (`nick-neal`): no member with this chamber, district and last name in the IGA list
+- IN Amy Oliver (`amy-oliver`): no member with this chamber, district and last name in the IGA list
+- IN John Reed (`john-reed`): no member with this chamber, district and last name in the IGA list
+- IN Randy Retter (`randy-retter`): no member with this chamber, district and last name in the IGA list
+- IN Eva Rosberg (`eva-rosberg`): no member with this chamber, district and last name in the IGA list
+- IN Tiffany Stoner (`tiffany-stoner`): no member with this chamber, district and last name in the IGA list
+- IN Kellie Streeter (`kellie-streeter`): no member with this chamber, district and last name in the IGA list
+- IN Kim Townsend (`kim-townsend`): no member with this chamber, district and last name in the IGA list
+- IN Alex Wait (`alex-wait`): no member with this chamber, district and last name in the IGA list
+- IN Jo Yocum (`jo-yocum`): no member with this chamber, district and last name in the IGA list
+- IN Natasha Baker (`natasha-baker`): no member with this chamber, district and last name in the IGA list
+- IN Michelle Davis (`michelle-davis`): no member with this chamber, district and last name in the IGA list
+- IN Jeff Ellington (`jeff-ellington`): no member with this chamber, district and last name in the IGA list
+- IN Blake Fiechter (`blake-fiechter`): no member with this chamber, district and last name in the IGA list
+- IN Kerry Forestal (`kerry-forestal`): no member with this chamber, district and last name in the IGA list
+- IN Gabrianna Gratzol (`gabrianna-gratzol`): no member with this chamber, district and last name in the IGA list
+- IN Scott Houldieson (`scott-houldieson`): no member with this chamber, district and last name in the IGA list
+- IN Allissa Impink (`allissa-impink`): no member with this chamber, district and last name in the IGA list
+- IN Julie McGill (`julie-mcgill`): no member with this chamber, district and last name in the IGA list
+- IN Kristina Moorhead (`kristina-moorhead`): no member with this chamber, district and last name in the IGA list
+- IN Chris Parker (`chris-parker`): no member with this chamber, district and last name in the IGA list
+- IN Tracey Powell (`tracey-powell`): no member with this chamber, district and last name in the IGA list
+- IN Jay Starkey (`jay-starkey`): no member with this chamber, district and last name in the IGA list
+- LA Greg Carroll (`greg-carroll`): no official photo for this seat and name (the legislature's list may show a different member)
 - MI Peter Herzberg (`peter-herzberg`): no official photo for this seat and name (the legislature's list may show a different member)
 - MI Tim Kelly (`tim-kelly`): no official photo for this seat and name (the legislature's list may show a different member)
 - MI Mike McFall (`mike-mcfall`): no official photo for this seat and name (the legislature's list may show a different member)
