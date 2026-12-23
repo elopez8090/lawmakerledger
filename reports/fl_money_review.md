@@ -1,4 +1,4 @@
-# Florida campaign money review (2026-12-21)
+# Florida campaign money review (2026-12-23)
 
 Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add|remove],note).
 
@@ -84,7 +84,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - John Lowndes: $369,031.95 from 877 contributions; account Lowndes, John  (DEM)(STS)
 - John Snyder: $192,701.11 from 239 contributions; account Snyder, John  (REP)(STR)
 - Jon Albert: $158,165.62 from 165 contributions; account Albert, Jonathan  (REP)(STR)
-- Jon Fay: $278,855.62 from 435 contributions; account Fay, Jon  (REP)(STR)
+- Jon Fay: $277,855.62 from 434 contributions; account Fay, Jon  (REP)(STR)
 - Jon Maples: $1,198,734.79 from 695 contributions; account Maples, Jon  (REP)(STR)
 - Jonathan Martin: $15,100.00 from 18 contributions; account Martin, Jonathan  (REP)(STS)
 - Jordan Varnadore: $163,066.05 from 254 contributions; account Varnadore, Jordan  (REP)(STR)
@@ -130,7 +130,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Nick Pachota: $356,187.20 from 404 contributions; account Pachota, Nick  (REP)(STR)
 - Nik Dean: $59,400.15 from 89 contributions; account Dean, Nik  (DEM)(STR)
 - Octavio Hernandez: $4,822.45 from 66 contributions; account Hernandez, Octavio E. (DEM)(STR)
-- Omar Blanco: $270,775.28 from 219 contributions; account Blanco, Omar  (REP)(STR)
+- Omar Blanco: $275,275.28 from 224 contributions; account Blanco, Omar  (REP)(STR)
 - Patt Maney: $157,959.27 from 191 contributions; account Maney, Patt  (REP)(STR)
 - Peggy Gossett-Seidman: $280,839.51 from 173 contributions; account Gossett-Seidman, Peggy  (REP)(STR)
 - RaShon Young: $113,077.04 from 778 contributions; account Young, RaShon  (DEM)(STR)

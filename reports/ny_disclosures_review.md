@@ -5,8 +5,9 @@ Fixes go in pipeline/overrides/ny_disclosures.csv (legislator_slug,url,action[ad
 ## Statements matching more than one legislator - not shown (0)
 
 
-## Legislators with no statements found (0)
+## Legislators with no statements found (1)
 
+- Frank Jereis (lower 90, `frank-jereis`)
 
 ## Matches (statement names as filed, for spot checks)
 
@@ -19,7 +20,6 @@ Fixes go in pipeline/overrides/ny_disclosures.csv (legislator_slug,url,action[ad
 - Amanda Septimo (lower 84, `amanda-septimo`): 6 statements, 2020-2025; filed as: Septimo, Amanda / Septimo, Amanda (2022) / Septimo, Amanda (2023) / Septimo, Amanda (2024) / Septimo, Amanda FDS (2025)
 - Amy Paulin (lower 88, `amy-paulin`): 14 statements, 2012-2025; filed as: 2012 Paulin, Amy FDS / 2013 Paulin, Amy FDS / 2014 Paulin, Amy FDS / 2015 Paulin, Amy FDS / 2016 Paulin, Amy FDS / 2017 Paulin, Amy FDS / 2018 Paulin, Amy FDS / 2019 Paulin, Amy FDS / 2020 Paulin, Amy FDS / 2021 Paulin, Amy FDS / 2022 Paulin, Amy R. FDS / 2023 Paulin, Amy R. FDS / 2024 Paulin, Amy R. FDS / Paulin, Amy R. FDS (2025)
 - Andrea Bailey (lower 133, `andrea-bailey`): 2 statements, 2024-2025; filed as: Bailey, Andrea (2024) / Bailey, Andrea K. FDS (2025)
-- Andrea Stewart-Cousins (upper 35, `andrea-stewart-cousins`): 14 statements, 2012-2025; filed as: 2012 Stewart-Cousins, Andrea FDS / 2013 Stewart-Cousins, Andrea FDS / 2014 Stewart-Cousins, Andrea FDS / 2015 Stewart-Cousins, Andrea FDS / 2016 Stewart-Cousins, Andrea FDS / 2017 Stewart-Cousins, Andrea FDS / 2018 Stewart-Cousins, Andrea FDS / 2019 Stewart-Cousins, Andrea FDS / 2020 Stewart-Cousins, Andrea FDS Amended / 2021 Stewart-Cousins, Andrea FDS / 2022 Stewart-Cousins, Andrea FDS / 2023 Stewart-Cousins, Andrea FDS / 2024 Stewart-Cousins, Andrea FDS / Stewart-Cousins, Andrea FDS (2025)
 - Andrew Gounardes (upper 26, `andrew-gounardes`): 9 statements, 2018-2025; filed as: Gounardes, Andrew S. / Gounardes, Andrew S. (2022 / Gounardes, Andrew S. (2022) / Gounardes, Andrew S. (2023) / Gounardes, Andrew S. (2024) / Gounardes, Andrew S. FDS (2025)
 - Andrew Hevesi (lower 28, `andrew-hevesi`): 14 statements, 2012-2025; filed as: 2012 Hevesi, Andrew FDS / 2013 Hevesi, Andrew FDS / 2014 Hevesi, Andrew FDS / 2015 Hevesi, Andrew FDS / 2016 Hevesi, Andrew FDS / 2017 Hevesi, Andrew FDS / 2018 Hevesi, Andrew FDS / 2019 Hevesi, Andrew FDS / 2020 Hevesi, Andrew FDS / 2021 Hevesi, Andrew FDS / 2022 Hevesi, Andrew FDS / 2023 Hevesi, Andrew FDS / 2024 Hevesi, Andrew FDS / Hevesi, Andrew FDS (2025)
 - Andrew Lanza (upper 24, `andrew-lanza`): 14 statements, 2012-2025; filed as: 2012 Lanza, Andrew J. FDS / 2013 Lanza, Andrew J. FDS / 2014 Lanza, Andrew J. FDS / 2015 Lanza, Andrew J. FDS / 2016 Lanza, Andrew J. FDS / 2017 Lanza, Andrew J. FDS / 2018 Lanza, Andrew J. FDS / 2019 Lanza, Andrew J. FDS / 2020 Lanza, Andrew J. FDS / 2021 Lanza, Andrew J. FDS / Lanza, Andrew (2022) / Lanza, Andrew (2023) / Lanza, Andrew (2024) / Lanza, Andrew J. FDS (2025)
@@ -161,7 +161,6 @@ Fixes go in pipeline/overrides/ny_disclosures.csv (legislator_slug,url,action[ad
 - Misha Novakhov (lower 45, `misha-novakhov`): 4 statements, 2022-2025; filed as: Novakhov, Michael (2022) / Novakhov, Michael (2023) / Novakhov, Michael (2024) / Novakhov, Michael FDS (2025)
 - Monica Martinez (upper 4, `monica-martinez`): 6 statements, 2018-2025; filed as: Martinez, Monica / Martinez, Monica R. (2022) / Martinez, Monica R. (2023) / Martinez, Monica R. (2024) / Martinez, Monica R. FDS (2025)
 - Monique Chandler-Waterman (lower 58, `monique-chandler-waterman`): 5 statements, 2021-2025; filed as: Chandler-Waterman, Monique / Chandler-Waterman, Monique (2022) / Chandler-Waterman, Monique (2023) / Chandler-Waterman, Monique (2024) / Chandler-Waterman, Monique FDS (2025)
-- Nader Sayegh (lower 90, `nader-sayegh`): 8 statements, 2018-2025; filed as: Sayegh, Nader J. / Sayegh, Nader J. (2022) / Sayegh, Nader J. (2023) / Sayegh, Nader J. (2024) / Sayegh, Nader J. FDS (2025)
 - Nathalia Fernández (upper 34, `nathalia-fernandez`): 9 statements, 2017-2025; filed as: Fernandez, Nathalia / Fernandez, Nathalia (2022) / Fernandez, Nathalia (2023) / Fernandez, Nathalia (2024) / Fernandez, Nathalia FDS (2025)
 - Nikki Lucas (lower 60, `nikki-lucas`): 5 statements, 2021-2025; filed as: Lucas, Nikki / Lucas, Nikki (2022) / Lucas, Nikki (2023) / Lucas, Nikki (2024) / Lucas, Nikki FDS (2025)
 - Nily Rozic (lower 25, `nily-rozic`): 14 statements, 2012-2025; filed as: 2012 Rozic, Nily FDS / 2013 Rozic, Nily FDS / 2014 Rozic, Nily FDS / 2015 Rozic, Nily FDS / 2016 Rozic, Nily FDS / 2017 Rozic, Nily FDS / 2018 Rozic, Nily FDS / 2019 Rozic, Nily FDS / 2020 Rozic, Nily FDS / 2021 Rozic, Nily FDS / 2022 Rozic, Nily FDS / 2023 Rozic, Nily FDS / 2024 Rozic, Nily FDS / Rozic, Nily FDS (2025)

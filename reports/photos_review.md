@@ -1,12 +1,12 @@
 # Official photo review (2026-12-21)
 
-- NH: 133 of 409 legislators have an official photo
+- NH: 133 of 424 legislators have an official photo
 - IN: 113 of 150 legislators have an official photo
-- OK: 124 of 146 legislators have an official photo
+- OK: 141 of 149 legislators have an official photo
 - LA: 140 of 141 legislators have an official photo
 - MI: 135 of 148 legislators have an official photo
 
-## Not used - check by hand (82)
+## Not used - check by hand (68)
 
 - NH Kevin Avard (`kevin-avard`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district12.aspx
 - NH Dan Innis (`dan-innis`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district07.aspx
@@ -68,25 +68,11 @@
 - MI Karen Whitsett (`karen-whitsett`): no official photo for this seat and name (the legislature's list may show a different member)
 - MI Jennifer Wortz (`jennifer-wortz`): no official photo for this seat and name (the legislature's list may show a different member)
 - MI Mai Xiong (`mai-xiong`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Brad Boles (`brad-boles`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Chad Caldwell (`chad-caldwell`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Eddy Dempsey (`eddy-dempsey`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Scott Fetgatter (`scott-fetgatter`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Toni Hasenbeck (`toni-hasenbeck`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Brian Hill (`brian-hill`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Justin Humphrey (`justin-humphrey`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Chris Kannady (`chris-kannady`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Dell Kerbs (`dell-kerbs`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Mark Lepak (`mark-lepak`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Ken Luttrell (`ken-luttrell`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK T.J. Marti (`t-j-marti`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Cyndi Munson (`cyndi-munson`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Mike Osburn (`mike-osburn`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK John Pfeiffer (`john-pfeiffer`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Eric Roberts (`eric-roberts`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Marilyn Stark (`marilyn-stark`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Mark Tedford (`mark-tedford`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Kevin West (`kevin-west`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Tammy West (`tammy-west`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Max Wolfley (`max-wolfley`): no official photo for this seat and name (the legislature's list may show a different member)
-- OK Rande Worthen (`rande-worthen`): no official photo for this seat and name (the legislature's list may show a different member)
+- OK Chaunté Gilmore (`chaunte-gilmore`): no official photo for this seat and name (the legislature's list may show a different member)
+- OK Curtis Erwin (`curtis-erwin`): no official photo for this seat and name (the legislature's list may show a different member)
+- OK Aaron Forst (`aaron-forst`): no official photo for this seat and name (the legislature's list may show a different member)
+- OK Tyler Herring (`tyler-herring`): no official photo for this seat and name (the legislature's list may show a different member)
+- OK Jon Painter (`jon-painter`): no official photo for this seat and name (the legislature's list may show a different member)
+- OK Rick Vernon (`rick-vernon`): no official photo for this seat and name (the legislature's list may show a different member)
+- OK Jessica Winegeart (`jessica-winegeart`): no official photo for this seat and name (the legislature's list may show a different member)
+- OK Justin Wood (`justin-wood`): no official photo for this seat and name (the legislature's list may show a different member)

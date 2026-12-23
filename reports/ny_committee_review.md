@@ -1,4 +1,4 @@
-# New York committee matching review (2026-12-22)
+# New York committee matching review (2026-12-23)
 
 Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer_id,action[add|remove],note).
 
@@ -18,6 +18,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 
 - Ari Brown (lower, district 20): Eric Ari Brown For Assembly (382266)
 - Chris Tague (lower, district 102): Friends of Chris Tague (527663)
+- Frank Jereis (lower, district 90): Frank Jereis for Assembly (580741)
 - Gary Pretlow (lower, district 89): Friends Of James Gary Pretlow (19923)
 - George Alvarez (lower, district 78): George Alvarez for NY 2026 (456157); George Alvarez for NY (382267)
 - Jeffrey Dinowitz (lower, district 81): Assemblyman Jeffrey Dinowitz 2024 (309170)
@@ -41,7 +42,6 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Amanda Septimo (lower, district 84): Friends Of Amanda Septimo (21816)
 - Amy Paulin (lower, district 88): Friends Of Amy Paulin (1527)
 - Andrea Bailey (lower, district 133): Friends of AKB (414282)
-- Andrea Stewart-Cousins (upper, district 35): Friends of Andrea Stewart-Cousins (414606); Friends Of Andrea Stewart-Cousins (7493)
 - Andrew Gounardes (upper, district 26): Andrew Gounardes For State Senate (382355); Andrew Gounardes for State Senate 2026 (456326); Andrew For New York (6977)
 - Andrew Hevesi (lower, district 28): Hevesi For Assembly (19535)
 - Andrew Lanza (upper, district 24): Andrew Lanza for Staten Island (15204); ANDREW LANZA FOR STATEN ISLAND (591155)
@@ -94,6 +94,7 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Emily Gallagher (lower, district 50): Emily Gallagher for the Fighting 50th (445873)
 - Emérita Torres (lower, district 85): Emerita Torres for Assembly (425348)
 - Erik Dilan (lower, district 54): Friends of Erik M. Dilan (308895); Dilan For Assembly (16501)
+- Frank Jereis (lower, district 90): Frank Jereis for Assembly (580741)
 - Gabriella Romero (lower, district 109): Friends of Gabriella Romero (496517); Friends of Gabriella for the 109th (414457)
 - Gary Pretlow (lower, district 89): Friends Of James Gary Pretlow (19923)
 - George Alvarez (lower, district 78): George Alvarez for NY 2026 (456157); George Alvarez for NY (382267)
@@ -179,7 +180,6 @@ Fix anything here in pipeline/overrides/ny_committees.csv (legislator_slug,filer
 - Misha Novakhov (lower, district 45): Reelect Michael for New York (414569); Michael for Re-Election 2026 (528178)
 - Monica Martinez (upper, district 4): Monica for NY (382292); Monica for NY 2026 (456367)
 - Monique Chandler-Waterman (lower, district 58): Monique for NY (186339); Friends of Monique (591690)
-- Nader Sayegh (lower, district 90): Friends of Nader Sayegh (414597); Friends of Nader Sayegh (445930)
 - Nikki Lucas (lower, district 60): Friends of Nikki Lucas (216495)
 - Nily Rozic (lower, district 25): Friends Of Nily (2678)
 - Noah Burroughs (lower, district 18): Friends of Noah Burroughs (414542); Friends of Noah Burroughs 2026 (580678)
