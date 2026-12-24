@@ -1,6 +1,6 @@
 # Official photo review (2026-12-21)
 
-- NH: 133 of 424 legislators have an official photo
+- NH: 132 of 424 legislators have an official photo
 - IN: 113 of 150 legislators have an official photo
 - OK: 141 of 149 legislators have an official photo
 - LA: 140 of 141 legislators have an official photo
