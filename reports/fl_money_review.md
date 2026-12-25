@@ -1,4 +1,4 @@
-# Florida campaign money review (2026-12-23)
+# Florida campaign money review (2026-12-25)
 
 Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add|remove],note).
 
@@ -19,7 +19,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Alexis Calatayud: $1,062,524.13 from 807 contributions; account Calatayud, Alexis Maria (REP)(STS)
 - Allison Tant: $497,261.00 from 1190 contributions; account Tant, Allison  (DEM)(STR)
 - Amy Trask: $66,203.76 from 756 contributions; account Trask, Amy  (DEM)(STR)
-- Ana Maria Rodriguez: $555,168.16 from 385 contributions; account Rodriguez, Ana Maria (REP)(STS)
+- Ana Maria Rodriguez: $555,668.16 from 386 contributions; account Rodriguez, Ana Maria (REP)(STS)
 - Anthony Bonna: $285,305.83 from 636 contributions; account Bonna, Anthony  (REP)(STR)
 - Anthony Nieves: $12,224.00 from 96 contributions; account Nieves, Anthony  (DEM)(STR)
 - Ashley Gantt: $130,089.52 from 216 contributions; account Gantt, Ashley Viola (DEM)(STS)
