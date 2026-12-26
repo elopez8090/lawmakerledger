@@ -1,4 +1,4 @@
-# Florida financial disclosure review (2026-12-19)
+# Florida financial disclosure review (2026-12-26)
 
 Fixes: pipeline/overrides/fl_disclosures.csv (legislator_slug,filer_user_id,action,note).
 
