@@ -1,22 +1,14 @@
-# Official photo review (2026-12-21)
+# Official photo review (2026-12-28)
 
-- NH: 132 of 424 legislators have an official photo
+- NH: 142 of 424 legislators have an official photo
 - IN: 113 of 150 legislators have an official photo
 - OK: 141 of 149 legislators have an official photo
 - LA: 140 of 141 legislators have an official photo
 - MI: 135 of 148 legislators have an official photo
 
-## Not used - check by hand (68)
+## Not used - check by hand (60)
 
-- NH Kevin Avard (`kevin-avard`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district12.aspx
-- NH Dan Innis (`dan-innis`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district07.aspx
-- NH Tim Lang (`tim-lang`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district02.aspx
-- NH Tim McGough (`tim-mcgough`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district11.aspx
-- NH Keith Murphy (`keith-murphy`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district16.aspx
-- NH Denise Ricciardi (`denise-ricciardi`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district09.aspx
-- NH Cindy Rosenwald (`cindy-rosenwald`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district13.aspx
-- NH Victoria Sullivan (`victoria-sullivan`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district18.aspx
-- NH Ruth Ward (`ruth-ward`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district08.aspx
+- NH Tim Morehouse (`tim-morehouse`): no official member page link
 - IN Wes Bennett (`wes-bennett`): no member with this chamber, district and last name in the IGA list
 - IN Racheal Bleicher (`racheal-bleicher`): no member with this chamber, district and last name in the IGA list
 - IN David Boyd (`david-boyd`): no member with this chamber, district and last name in the IGA list

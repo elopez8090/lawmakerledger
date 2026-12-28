@@ -1,5 +1,5 @@
 {
-"fetched_at": "2026-12-21T19:14:07Z",
+"fetched_at": "2026-12-28T20:13:53Z",
 "photos": {
 "ocd-person/00964fc0-dd57-44c3-87bf-b6d5bbc34560": {
 "source": "https://gc.nh.gov/senate/members/webpages/district14.aspx",
@@ -53,6 +53,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10741",
 "url": "https://gc.nh.gov/house/images/memberpics/409144.jpg"
 },
+"ocd-person/09523f28-3ff4-4ec0-ab75-d198c2c27db3": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=8830",
+"url": "https://gc.nh.gov/house/images/memberpics/408833.jpg"
+},
 "ocd-person/0ac05fa7-143f-4ae9-8ac8-99de42d21779": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=9089",
 "url": "https://gc.nh.gov/house/images/memberpics/408861.jpg"
@@ -92,6 +96,10 @@
 "ocd-person/12a4df88-7cf2-453c-9cb8-dc5d4a2f6b55": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_jack_jordan_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_jack_jordan_1.jpg"
+},
+"ocd-person/1460a81a-b66f-45a4-aee4-276e01ae50cb": {
+"source": "https://gc.nh.gov/senate/members/webpages/district16.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/16.jpg?v=36f20d68"
 },
 "ocd-person/14936ed1-5203-4f3e-be18-4243f1fff521": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=9294",
@@ -213,6 +221,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?member=376635",
 "url": "https://gc.nh.gov/house/images/memberpics/376635.jpg"
 },
+"ocd-person/33534375-b589-4b4c-8d51-57c0f963b377": {
+"source": "https://gc.nh.gov/senate/members/webpages/district09.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/09.jpg?v=36f20d68"
+},
 "ocd-person/3427853b-656d-4c4e-9857-acb92e08187d": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=11184",
 "url": "https://gc.nh.gov/house/images/memberpics/409298.jpg"
@@ -269,6 +281,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?member=408274",
 "url": "https://gc.nh.gov/house/images/memberpics/408274.jpg"
 },
+"ocd-person/3f7bd748-4ad3-4c94-a586-c024d3dfd280": {
+"source": "https://gc.nh.gov/senate/members/webpages/district12.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/12.jpg?v=36f20d68"
+},
 "ocd-person/3ffd7496-524f-40b6-92d8-0e932f002a90": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=679",
 "url": "https://gc.nh.gov/house/images/memberpics/377071.jpg"
@@ -308,10 +324,6 @@
 "ocd-person/4825494b-dbbb-44f4-a4a7-dee1df0a87ae": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10810",
 "url": "https://gc.nh.gov/house/images/memberpics/409109.jpg"
-},
-"ocd-person/4854b313-26e5-49a3-8095-76298f96ced3": {
-"source": "https://gc.nh.gov/house/members/member.aspx?pid=9874",
-"url": "https://gc.nh.gov/house/images/memberpics/408976.jpg"
 },
 "ocd-person/49453d65-a175-4c22-bc1f-878d02ea3d45": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=408564",
@@ -360,6 +372,10 @@
 "ocd-person/51d00dd2-d18c-4d77-9ad1-710016d30448": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_vanessa_summers_231",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_vanessa_summers_231.jpg"
+},
+"ocd-person/52316ac7-b096-45f1-ba78-0faa6dad4f66": {
+"source": "https://gc.nh.gov/senate/members/webpages/district18.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/18.jpg?v=36f20d68"
 },
 "ocd-person/552456a4-62fc-4f94-a9f9-1c5dd8ebe57a": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_garrett_bascom_1",
@@ -413,6 +429,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10700",
 "url": "https://gc.nh.gov/house/images/memberpics/409155.jpg"
 },
+"ocd-person/6575c4bc-c463-4c7e-aced-43b36088d740": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=9055",
+"url": "https://gc.nh.gov/house/images/memberpics/408959.jpg"
+},
 "ocd-person/6835c75a-05e6-44d8-9d8b-7ee4559892b2": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_jeffrey_thompson_529",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_jeffrey_thompson_529.jpg"
@@ -428,6 +448,10 @@
 "ocd-person/6bc40502-e00f-4b16-8c1d-9f5a613a4e88": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_gregory_porter_115",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_gregory_porter_115.jpg"
+},
+"ocd-person/6bd6083a-9b98-479d-8714-b82893878e8e": {
+"source": "https://gc.nh.gov/senate/members/webpages/district07.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/07.jpg?v=36f20d68"
 },
 "ocd-person/6c8d86c3-4157-4673-a7d9-524c9d49f859": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_la_keisha_jackson_1",
@@ -541,6 +565,10 @@
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=9905",
 "url": "https://gc.nh.gov/house/images/memberpics/409005.jpg"
 },
+"ocd-person/8a0b843a-c82b-473f-9bb9-d864e8d90414": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=7705",
+"url": "https://gc.nh.gov/house/images/memberpics/409197.jpg"
+},
 "ocd-person/8b2a92f1-4b70-4dfc-8f4f-789aca1b5e8b": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_renee_pack_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_renee_pack_1.jpg"
@@ -561,6 +589,10 @@
 "source": "https://gc.nh.gov/senate/members/webpages/district24.aspx",
 "url": "https://gc.nh.gov/senate/images/senators/24.jpg?v=b35bb954"
 },
+"ocd-person/92b62a3f-15ef-4cd6-9073-14d32a3eb74b": {
+"source": "https://gc.nh.gov/senate/members/webpages/district11.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/11.jpg?v=36f20d68"
+},
 "ocd-person/947e2e2b-04eb-4f92-9f83-aef8760517e0": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=377093",
 "url": "https://gc.nh.gov/house/images/memberpics/377093.jpg"
@@ -580,6 +612,10 @@
 "ocd-person/9e0a9394-7bcc-451a-9ae1-439248598eae": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=10782",
 "url": "https://gc.nh.gov/house/images/memberpics/409114.jpg"
+},
+"ocd-person/9e7cdf38-e30b-4178-9da2-24a3ad34dc46": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=499",
+"url": "https://gc.nh.gov/house/images/memberpics/376541.jpg"
 },
 "ocd-person/a028512b-5d61-4d23-9e28-dec7038577d6": {
 "source": "https://gc.nh.gov/house/members/member.aspx?member=408822",
@@ -602,7 +638,7 @@
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_blake_doriot_1.jpg"
 },
 "ocd-person/a1852031-32a0-4f94-95b8-57ddcc5ab576": {
-"source": "https://gc.nh.gov/house/members/member.aspx?pid=10910",
+"source": "https://gc.nh.gov/house/members/member.aspx?member=409085",
 "url": "https://gc.nh.gov/house/images/memberpics/409085.jpg"
 },
 "ocd-person/a2b2e61b-e27c-4ead-8c81-6703ea817037": {
@@ -685,6 +721,10 @@
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_aaron_freeman_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_aaron_freeman_1.jpg"
 },
+"ocd-person/b64e4978-0a90-477d-9039-5c2825c18992": {
+"source": "https://gc.nh.gov/senate/members/webpages/district02.aspx",
+"url": "https://gc.nh.gov/senate/images/senators/02.jpg?v=36f20d68"
+},
 "ocd-person/b6be97c1-d574-443d-b493-224dcb6e2a7f": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_vaneta_becker_228",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_vaneta_becker_228.jpg"
@@ -752,6 +792,10 @@
 "ocd-person/c553dcc6-1c2c-49d8-be04-e89e4d123d8b": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_mark_spencer_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/senate/legislator_mark_spencer_1.jpg"
+},
+"ocd-person/c5e0ac90-3639-40f6-9d02-c67e25bf675d": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=617",
+"url": "https://gc.nh.gov/house/images/memberpics/376917.jpg"
 },
 "ocd-person/c62fca24-e8c3-4f87-95dd-cb52a3d58c05": {
 "source": "https://gc.nh.gov/house/members/member.aspx?pid=9293",
@@ -852,6 +896,10 @@
 "ocd-person/df749cfb-56e8-482f-bf4b-183a1fb52594": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_stephen_bartels_1",
 "url": "https://iga.in.gov/images/legislators/124/2026/house/legislator_stephen_bartels_1.jpg"
+},
+"ocd-person/dfa84366-3323-4ae8-9a1a-cc10f852a347": {
+"source": "https://gc.nh.gov/house/members/member.aspx?pid=11083",
+"url": "https://gc.nh.gov/house/images/memberpics/409198.jpg"
 },
 "ocd-person/e0aaea95-033f-49d8-9be6-3875fc3b8efe": {
 "source": "https://iga.in.gov/legislative/2026/legislators/legislator_earl_harris_1",
@@ -963,15 +1011,7 @@
 }
 },
 "review": [
-"- NH Kevin Avard (`kevin-avard`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district12.aspx",
-"- NH Dan Innis (`dan-innis`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district07.aspx",
-"- NH Tim Lang (`tim-lang`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district02.aspx",
-"- NH Tim McGough (`tim-mcgough`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district11.aspx",
-"- NH Keith Murphy (`keith-murphy`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district16.aspx",
-"- NH Denise Ricciardi (`denise-ricciardi`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district09.aspx",
-"- NH Cindy Rosenwald (`cindy-rosenwald`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district13.aspx",
-"- NH Victoria Sullivan (`victoria-sullivan`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district18.aspx",
-"- NH Ruth Ward (`ruth-ward`): member page doesn't show the name: https://gc.nh.gov/senate/members/webpages/district08.aspx",
+"- NH Tim Morehouse (`tim-morehouse`): no official member page link",
 "- IN Wes Bennett (`wes-bennett`): no member with this chamber, district and last name in the IGA list",
 "- IN Racheal Bleicher (`racheal-bleicher`): no member with this chamber, district and last name in the IGA list",
 "- IN David Boyd (`david-boyd`): no member with this chamber, district and last name in the IGA list",
