@@ -1,4 +1,4 @@
-# Florida campaign money review (2026-12-28)
+# Florida campaign money review (2026-12-30)
 
 Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add|remove],note).
 
@@ -20,7 +20,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Allison Tant: $497,261.00 from 1190 contributions; account Tant, Allison  (DEM)(STR)
 - Amy Trask: $66,203.76 from 756 contributions; account Trask, Amy  (DEM)(STR)
 - Ana Maria Rodriguez: $555,668.16 from 386 contributions; account Rodriguez, Ana Maria (REP)(STS)
-- Anthony Bonna: $285,305.83 from 636 contributions; account Bonna, Anthony  (REP)(STR)
+- Anthony Bonna: $285,224.89 from 638 contributions; account Bonna, Anthony  (REP)(STR)
 - Anthony Nieves: $12,224.00 from 96 contributions; account Nieves, Anthony  (DEM)(STR)
 - Ashley Gantt: $130,089.52 from 216 contributions; account Gantt, Ashley Viola (DEM)(STS)
 - Ashley Herrmann: $27,022.30 from 457 contributions; account Herrmann, Ashley Elizabeth (DEM)(STR)
@@ -88,7 +88,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Jon Maples: $1,198,734.79 from 695 contributions; account Maples, Jon  (REP)(STR)
 - Jonathan Martin: $15,100.00 from 18 contributions; account Martin, Jonathan  (REP)(STS)
 - Jordan Varnadore: $163,066.05 from 254 contributions; account Varnadore, Jordan  (REP)(STR)
-- Jose Alvarez: $116,263.50 from 159 contributions; account Alvarez, Jose  (DEM)(STR)
+- Jose Alvarez: $110,263.50 from 159 contributions; account Alvarez, Jose  (DEM)(STR)
 - Juan Porras: $87,781.91 from 108 contributions; account Porras, Juan Carlos (REP)(STR)
 - Judson Sapp: $132,328.76 from 165 contributions; account Sapp, Judson  (REP)(STR)
 - Karen Gonzalez Pittman: $340,332.91 from 326 contributions; account Gonzalez Pittman, Karen  (REP)(STR)
@@ -112,7 +112,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Lisa Dunkley: $30,858.20 from 25 contributions; account Dunkley, Lisa  (DEM)(STR)
 - Lucia Báez-Geller: $133,809.17 from 1651 contributions; account Baez-Geller, Lucia  (DEM)(STR)
 - Luis Salazar: $126,994.36 from 1190 contributions; account Salazar, Luis  (DEM)(STR)
-- Luis Viera: $196,597.34 from 642 contributions; account Viera, Luis  (DEM)(STR)
+- Luis Viera: $196,587.34 from 641 contributions; account Viera, Luis  (DEM)(STR)
 - Mack Bernard: $54,215.00 from 66 contributions; account Bernard, Mack  (DEM)(STS)
 - Marie Woodson: $36,322.48 from 48 contributions; account Woodson, Marie  (DEM)(STR)
 - Marshall Rawson: $176,940.29 from 826 contributions; account Rawson, Marshall  (REP)(STR)
@@ -150,7 +150,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Samuel Vilchez Santiago: $205,277.74 from 909 contributions; account Vilchez Santiago, Samuel  (DEM)(STR)
 - Shane Abbott: $185,232.31 from 208 contributions; account Abbott, Shane  (REP)(STR)
 - Stan McClain: $40,359.09 from 56 contributions; account McClain, Stan  (REP)(STS)
-- Susan Frantz: $204,147.91 from 278 contributions; account Frantz, Susan  (REP)(STR)
+- Susan Frantz: $203,147.91 from 279 contributions; account Frantz, Susan  (REP)(STR)
 - Tae Edmonds: $125,200.00 from 148 contributions; account Edmonds, Jervonte "Tae" (DEM)(STR)
 - Taylor Yarkosky: $236,595.53 from 270 contributions; account Yarkosky, Taylor  (REP)(STR)
 - Terrance Freeman: $255,465.46 from 291 contributions; account Freeman, Terrance  (REP)(STR)
