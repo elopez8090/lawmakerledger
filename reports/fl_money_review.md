@@ -1,4 +1,4 @@
-# Florida campaign money review (2026-12-30)
+# Florida campaign money review (2026-12-31)
 
 Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add|remove],note).
 
@@ -64,7 +64,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - Fentrice Driskell: $332,118.90 from 1057 contributions; account Driskell, Fentrice  (DEM)(STS) / Driskell, Fentrice DeNell (DEM)(STS)
 - Fiona McFarland: $384,325.89 from 270 contributions; account McFarland, Fiona  (REP)(STR)
 - Gallop Franklin: $100,145.00 from 129 contributions; account Franklin, Gallop P (DEM)(STR) / Franklin, Gallop P. (DEM)(STR)
-- Gloria Romero Roses: $284,592.22 from 1086 contributions; account Romero Roses, Gloria  (DEM)(STR)
+- Gloria Romero Roses: $284,442.22 from 1087 contributions; account Romero Roses, Gloria  (DEM)(STR)
 - Ileana Garcia: $410,357.61 from 182 contributions; account Garcia, Ileana  (REP)(STS)
 - J.J. Grow: $256,125.82 from 404 contributions; account Grow, J.J.  (REP)(STR)
 - Jackie Randall: $33,171.29 from 355 contributions; account Randall, Jacquelyn "Jackie" (DEM)(STR)
@@ -105,7 +105,7 @@ Fixes: pipeline/overrides/fl_money.csv (legislator_slug,account_label,action[add
 - LaVon Bracy Davis: $16,350.00 from 19 contributions; account Bracy Davis, LaVon  (DEM)(STS)
 - Lauren Book: $407,195.55 from 479 contributions; account Book, Lauren  (DEM)(STS)
 - Lauren Melo: $344,395.04 from 431 contributions; account Melo, Lauren Uhlich (REP)(STS)
-- Leonard Spencer: $190,758.28 from 373 contributions; account Spencer, Leonard  (DEM)(STR)
+- Leonard Spencer: $190,752.56 from 371 contributions; account Spencer, Leonard  (DEM)(STR)
 - Liesa Priddy: $254,839.13 from 403 contributions; account Priddy, Liesa  (REP)(STR)
 - Linda Chaney: $267,336.71 from 230 contributions; account Chaney, Linda  (REP)(STR)
 - Lindsay Polega-Quigley: $191,896.91 from 663 contributions; account Polega-Quigley, Lindsay  (DEM)(STR)
